@@ -62,14 +62,10 @@ logo) yüksek çözünürlükte üretilmiş, arka planı şeffaf hâle getirilmi
 ## Güncellemeler (TİD-Genç, Kaynaklar, formlar)
 
 **Yeni sayfalar**
-- `tid-genc.html` — Genç İstatistikçiler Birimi: kuruluş duyurusu, başvuru çağrısı, WhatsApp katılım formu.
+- `tid-genc.html` — Genç İstatistikçiler Birimi: kuruluş duyurusu, başvuru çağrısı.
 - `kaynaklar.html` — 24 üniversitenin İstatistik Bölümleri tablosu + faydalı bağlantılar (TÜİK, EuroStat, Resmî İstatistik Portalı, DergiPark). Footer'dan erişilir.
 
-**WhatsApp katılım formu (önemli)**
-TİD-Genç sayfasındaki "WhatsApp Grubuna Katıl" formu **Netlify Forms** ile çalışır:
-- Site **Netlify'da** yayınlanınca form otomatik algılanır; gönderimler Netlify panelinde **Forms** sekmesinde birikir.
-- **E-posta bildirimi için:** Netlify → Site → **Forms → Form notifications → Add notification → Email** → `info@turkistatistik.org` girilmelidir. Böylece her katılım isteği e-posta olarak gelir.
-- Not: Yerel önizlemede (python http.server) veya Netlify dışı bir hostta form gönderimi e-posta atmaz.
+> Not: WhatsApp grubu duyurusu/katılım formu, grup TİD'e ait olmadığı için kaldırılmıştır.
 
 **Üyelik / başvuru bağlantıları**
 - e-Devlet "Dernek Üyelik Başvurusu": https://www.turkiye.gov.tr/icisleri-dernek-uyelik-basvurusu
