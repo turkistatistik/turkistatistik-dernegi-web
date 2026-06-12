@@ -18,8 +18,8 @@
   --shadow-lg:   0 10px 34px rgba(22, 52, 92, .14);
   --radius:      14px;
   --maxw:        1140px;
-  --serif:       "Georgia", "PT Serif", "Times New Roman", serif;
-  --sans:        "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --serif:       "Spectral", Georgia, "Times New Roman", serif;
+  --sans:        "Source Sans 3", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
 }
 
 * { box-sizing: border-box; }
