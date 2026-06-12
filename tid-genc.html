@@ -60,27 +60,70 @@
     </div>
   </section>
 
-  <!-- ============ KATILIM ============ -->
+  <!-- ============ KATILIM / BAŞVURU ============ -->
   <section class="section section--alt">
     <div class="container">
       <div class="section-head">
-        <h2>Aramıza Katıl</h2>
-        <p>İstatistik dünyasında sadece bir gözlemci değil, sürecin bir parçası olmak isteyen genç meslektaşlarımızı bekliyoruz.</p>
+        <h2>Aramıza Katıl 🚀</h2>
+        <p>İstatistik dünyasında sadece bir gözlemci değil, sürecin yöneticisi olmaya hazır mısın? Birimimizin geleceğini şekillendirecek Yürütme Kurulunda yerini almak veya Aday Üye olarak ağımıza dâhil olmak için başvurularımız açıldı.</p>
       </div>
       <div class="grid grid--2" style="max-width:860px; margin:0 auto;">
         <article class="card">
-          <h3>Aday Üyelik</h3>
-          <p>Mesleki gelişim, ağ kurma ve topluluk katılımı için aday üye olarak birimimizin ağına dahil olabilirsiniz.</p>
+          <h3>📊 Aday Üyelik</h3>
+          <p>Mesleki gelişim, ağ kurma ve topluluk katılımı için aday üye olarak birimimizin ağına dâhil olabilirsiniz.</p>
+          <a class="card-link" href="https://lnkd.in/dWAm8jgj" target="_blank" rel="noopener">Aday Üyelik Başvurusu</a>
         </article>
         <article class="card">
-          <h3>Yürütme Kurulu</h3>
+          <h3>🧑🏼‍💼 Yürütme Kurulu</h3>
           <p>Stratejik karar alma ve yönetim süreçlerinde aktif rol almak isteyenler için Yürütme Kurulu başvuruları yapılmaktadır.</p>
+          <a class="card-link" href="https://lnkd.in/dxvtEpMQ" target="_blank" rel="noopener">Yürütme Kurulu Başvurusu</a>
         </article>
       </div>
-      <div class="text-center" style="margin-top:36px;">
-        <p class="muted">Güncel başvuru çağrıları ve formlar için LinkedIn sayfamızı takip edin.</p>
+      <p class="muted text-center" style="margin-top:22px;">Liyakat ve enerjiyle, hep beraber! Güncel başvuru çağrıları için LinkedIn sayfamızı takip edin.</p>
+      <div class="text-center" style="margin-top:14px;">
         <a class="btn btn--primary" href="https://www.linkedin.com/showcase/tidgenc/" target="_blank" rel="noopener">TİD-Genç LinkedIn</a>
+        <a class="btn btn--ghost" href="https://www.turkiye.gov.tr/icisleri-dernek-uyelik-basvurusu" target="_blank" rel="noopener">e-Devlet ile Üyelik Başvurusu</a>
         <a class="btn btn--ghost" href="iletisim.html">İletişim</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHATSAPP GRUBU ============ -->
+  <section class="section">
+    <div class="container split">
+      <div class="prose">
+        <span class="eyebrow">📱 Yeni</span>
+        <h2 class="mt-0">WhatsApp Grubumuz Kuruldu!</h2>
+        <p>Genç istatistikçiler arasında iletişimi güçlendirmek, duyuruları hızlıca paylaşmak ve birbirimizden haberdar olmak için <strong>TİD-Genç WhatsApp grubumuzu</strong> kurduk.</p>
+        <p>Gruba katılmak isteyen genç meslektaşlarımız yandaki kısa formu doldurabilir. Talebiniz bize ulaştığında davet bağlantısı e-posta ile paylaşılacaktır.</p>
+        <p class="muted">Sorularınız için: <a href="mailto:info@turkistatistik.org">info@turkistatistik.org</a></p>
+      </div>
+      <div class="card">
+        <h3 class="mt-0">WhatsApp Grubuna Katıl</h3>
+        <p class="muted" style="margin-bottom:16px;">Bilgilerinizi bırakın; davet bağlantısını e-posta ile gönderelim.</p>
+        <!-- Netlify Forms: form bilgileri info@turkistatistik.org adresine e-posta olarak iletilir
+             (Netlify panel → Forms → Notifications → e-posta tanımlanmalı). -->
+        <form name="whatsapp-katilim" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="whatsapp-katilim">
+          <p style="display:none"><label>Bu alanı boş bırakın: <input name="bot-field"></label></p>
+          <div class="field">
+            <label for="wad">Ad Soyad</label>
+            <input type="text" id="wad" name="Ad Soyad" required>
+          </div>
+          <div class="field">
+            <label for="weposta">E-posta</label>
+            <input type="email" id="weposta" name="E-posta" required>
+          </div>
+          <div class="field">
+            <label for="wtel">Telefon (WhatsApp)</label>
+            <input type="tel" id="wtel" name="Telefon" placeholder="05xx xxx xx xx" required>
+          </div>
+          <div class="field">
+            <label for="wkurum">Üniversite / Kurum</label>
+            <input type="text" id="wkurum" name="Üniversite/Kurum">
+          </div>
+          <button type="submit" class="btn btn--primary">Katılım İsteği Gönder</button>
+        </form>
       </div>
     </div>
   </section>
@@ -115,6 +158,7 @@
           <li><a href="etkinlikler.html">Etkinlikler</a></li>
           <li><a href="tid-genc.html">TİD-Genç</a></li>
           <li><a href="uyelik.html">Üyelik</a></li>
+          <li><a href="kaynaklar.html">Kaynaklar</a></li>
           <li><a href="iletisim.html">İletişim</a></li>
         </ul>
       </div>

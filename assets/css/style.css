@@ -317,3 +317,15 @@ form textarea { resize: vertical; min-height: 130px; }
 .text-center { text-align: center; }
 .mt-0 { margin-top: 0; }
 .muted { color: var(--muted); }
+
+/* ===========================================================
+   Tablo (İstatistik Bölümleri) + bağlantı kartları
+   =========================================================== */
+.table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); }
+.dept-table { width: 100%; border-collapse: collapse; font-size: .95rem; background: #fff; }
+.dept-table th, .dept-table td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--border); }
+.dept-table thead th { background: var(--blue-darker); color: #fff; font-family: var(--sans); font-weight: 600; }
+.dept-table tbody tr:hover { background: var(--blue-50); }
+.dept-table td:first-child { color: var(--muted); width: 46px; }
+.dept-table a { font-weight: 600; }
+.link-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }

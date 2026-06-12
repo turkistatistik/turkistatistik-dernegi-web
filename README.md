@@ -56,3 +56,25 @@ ardından tarayıcıda **http://localhost:8000** adresini açın.
 ## Logolar
 `assets/img/` içindeki PNG'ler, Downloads klasöründeki kaynak PDF'lerden (amblem + yatay/dikey
 logo) yüksek çözünürlükte üretilmiş, arka planı şeffaf hâle getirilmiştir.
+
+---
+
+## Güncellemeler (TİD-Genç, Kaynaklar, formlar)
+
+**Yeni sayfalar**
+- `tid-genc.html` — Genç İstatistikçiler Birimi: kuruluş duyurusu, başvuru çağrısı, WhatsApp katılım formu.
+- `kaynaklar.html` — 24 üniversitenin İstatistik Bölümleri tablosu + faydalı bağlantılar (TÜİK, EuroStat, Resmî İstatistik Portalı, DergiPark). Footer'dan erişilir.
+
+**WhatsApp katılım formu (önemli)**
+TİD-Genç sayfasındaki "WhatsApp Grubuna Katıl" formu **Netlify Forms** ile çalışır:
+- Site **Netlify'da** yayınlanınca form otomatik algılanır; gönderimler Netlify panelinde **Forms** sekmesinde birikir.
+- **E-posta bildirimi için:** Netlify → Site → **Forms → Form notifications → Add notification → Email** → `info@turkistatistik.org` girilmelidir. Böylece her katılım isteği e-posta olarak gelir.
+- Not: Yerel önizlemede (python http.server) veya Netlify dışı bir hostta form gönderimi e-posta atmaz.
+
+**Üyelik / başvuru bağlantıları**
+- e-Devlet "Dernek Üyelik Başvurusu": https://www.turkiye.gov.tr/icisleri-dernek-uyelik-basvurusu
+- TİD-Genç başvuru formları (LinkedIn kısa linkleri — zamanla değişebilir): Aday Üyelik `lnkd.in/dWAm8jgj`, Yürütme Kurulu `lnkd.in/dxvtEpMQ`
+- Aidat IBAN: TR37 0006 4000 0014 2190 7105 37 (Türkiye İş Bankası, Beşevler/Ankara). Güncel aidat tutarı dernekten teyit edilmeli.
+
+**Sosyal medya (tüm sayfalarda tutarlı)**
+Facebook grubu · Instagram (turkistatistikdernk) · LinkedIn (company/turk-istatistik-dernegi) · TİD-Genç LinkedIn (showcase/tidgenc).
