@@ -1,0 +1,46 @@
+---
+import Sayfa from '../layouts/Sayfa.astro';
+import { dosya } from '../i18n';
+---
+
+<Sayfa
+  sayfa="tid-genc"
+  baslik="TİD-Genç"
+  aciklama="Türk İstatistik Derneği Genç İstatistikçiler Birimi: aday üyelik ve Yürütme Kurulu başvuruları."
+>
+  <div class="genc-ust">
+    <div class="sar">
+      <h1>TİD-Genç</h1>
+      <p>Genç İstatistikçiler Birimi, farklı üniversitelerdeki istatistik öğrencilerini ulusal bir ağda bir araya getirmek için Türk İstatistik Derneği bünyesinde kuruldu.</p>
+    </div>
+  </div>
+  <div class="sar">
+    <div class="bolum genc-basvuru">
+      <section>
+        <h2>Aday üye olun</h2>
+        <p>Aday üye olan lisans öğrencileri birimin etkinliklerine katılabilir, mezun olduktan sonra da asli üyeliğe geçebilir.</p>
+        <a class="dugme" href="https://docs.google.com/forms/d/e/1FAIpQLScHIO3HM0YAOfz4iB1qPuh_tJzHokOAtBN_eyUJ4E0syJ0twg/viewform" target="_blank" rel="noopener">Aday üyelik formu</a>
+      </section>
+      <section>
+        <h2>Yürütme Kurulunda görev alın</h2>
+        <p>Birimin yönetiminde yer almak istiyorsanız Yürütme Kuruluna başvurabilirsiniz.</p>
+        <a class="dugme" href="https://lnkd.in/dxvtEpMQ" target="_blank" rel="noopener">Yürütme Kurulu başvurusu</a>
+      </section>
+    </div>
+    <div class="bolum genc-basvuru">
+      <section>
+        <h2>İletişim</h2>
+        <ul class="duz">
+          <li><a href="mailto:genc@turkistatistik.org.tr">genc@turkistatistik.org.tr</a></li>
+          <li><a href="mailto:onder.akkaya@turkistatistik.org.tr">onder.akkaya@turkistatistik.org.tr</a></li>
+          <li><a href="https://www.linkedin.com/showcase/tidgenc/" target="_blank" rel="noopener">LinkedIn'de TİD-Genç</a></li>
+          <li><a href="https://www.instagram.com/tidgenc/" target="_blank" rel="noopener">Instagram'da TİD-Genç</a></li>
+        </ul>
+      </section>
+      <figure class="duz">
+        <img class="afis" src={dosya('assets/img/tid-genc.jpg')} width="340" height="425" loading="lazy" alt="TİD-Genç kuruluş duyurusu">
+        <figcaption>Birimin kuruluş duyurusu</figcaption>
+      </figure>
+    </div>
+  </div>
+</Sayfa>

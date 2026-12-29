@@ -1,0 +1,316 @@
+# Tüzüğün tam metni. Kaynak: public/assets/belgeler/tid-tuzuk.pdf
+maddeler:
+  - no: 1
+    baslik: "Ad"
+    bolum:
+      - p: "Derneğin adı “Türk İstatistik Derneği”dir."
+      - p: "Merkezi Ankara’da bulunan “İstatistik Derneği”nin kurulmasına izin verilmesi; Dışişleri Bakanlığı’nın görüşüne dayanan İçişleri Bakanlığı’nın 24/9/1990 tarihli ve 245707 sayılı yazısı üzerine, Dernekler Kanunu’na göre, Bakanlar Kurulu’nca 3/10/1990 tarihinde kararlaştırılmıştır."
+      - p: "“İstatistik Derneği” adının başına Bakanlar Kurulu’nun 06/12/1992 tarih ve 92/3875 sayılı kararı ile “Türk” sözcüğü eklenerek “Türk İstatistik Derneği” adını almıştır."
+  - no: 2
+    baslik: "Merkez"
+    bolum:
+      - p: "Derneğin Merkezi Ankara’dadır. Ayrıca yurt çapında birçok ilde temsilcilikler açabilir. Derneğin şubesi açılmayacaktır."
+  - no: 3
+    baslik: "Amaç"
+    bolum:
+      - p: "Derneğin Amaçları:"
+      - madde:
+          - "İstatistik ve olasılık disiplinlerinin gelişmesini, ilerlemesini ve yurt içinde yaygınlaşmasını sağlamak,"
+          - "Ülkemizde ekonomik, sosyal ve teknolojik alanlarda istatistik ve olasılık disiplinlerinin ve istatistikçilerin katkısını artırmaya çalışmak,"
+          - "Orta ve yüksek öğretimde İstatistik ve olasılık eğitiminin çekiciliğini, etkinliğini, düzeyini ve verimini artırıcı girişimlerde bulunmak,"
+          - "İstatistik ve olasılıkla uğraşanlar arasında mesleki dayanışmayı sağlamak,"
+          - "Benzer amaçlarla kurulmuş olan dernek ve istatistik derleyen ulusal ve uluslararası kuruluşlarla işbirliği yapmak ve bu örgütlere katılmak,"
+          - "Ülkede istatistik ve olasılık çalışmalarını değerlendirecek bir kamuoyu oluşmasına çalışmak,"
+          - "İstatistik ve olasılık alanındaki araştırmaları özendirmek,"
+          - "Uygulama alanında bir birlik yaratmak,"
+          - "İstatistik alanındaki gelişmeleri yakından izlemek için uluslararası beraberlik veya işbirliği yapılması amacıyla, 5253 sayılı Dernekler Kanunu ile 4721 sayılı Türk Medeni Kanunu çerçevesinde, gerektiğinde yurt dışında faaliyet göstermek,"
+          - "İstatistikçiler arasında birlik ve dayanışmayı sağlamak, meslek sorunlarının çözülmesi ve mesleki gelişmenin sağlanması için bilimsel araştırma ve yayın çalışması yapmak, haklarını yurt çıkarları doğrultusunda savunmaktır. Türk İstatistiğinin dünya istatistiği ile etkileşiminin en üst hedeflere ulaşması temel bir stratejidir."
+          - "İstatistik ve olasılık ile ilgili konularda ulusal ve uluslararası seviyelerde araştırma ve çalışmalar yapmak, istatistikçileri ve toplumu bilgilendirici, eğitici ve geliştirici kurs, seminer, konferans, kongre, fuar, çalıştay, atölye çalışmaları, webinar ve panel gibi eğitim, tanıtım, araştırma ve benzeri çalışmaları düzenlemek,"
+          - "Derneği ve Dernek üyelerini ilgilendiren konularda doğabilecek idari ve yargısal uyuşmazlıklarda taraf olmak, dava açmak, açılan davalara katılmak,"
+          - "Tüzük amacının gerçekleştirilmesi için ihtiyaç duyulan gelirleri temin etmek amacıyla iktisadi, ticari ve sanayi işletmeleri kurmak ve işletmek,"
+          - "Amacın gerçekleştirilmesi için gerek görülmesi durumunda yurt içinde ve yurt dışında vakıf kurmak, federasyon kurmak, platform oluşturmak veya kurulu bir federasyona veya platforma katılmak, gerekli izin alınarak derneklerin kurabileceği tesisleri kurmak,"
+          - "Basın yayınla ilgili yasalara uygun olarak kitap, dergi, kaset, CD, broşür ve kongre tutanakları ve benzeri her türlü yazılı ve dijital doküman basmak ve yaymak amacıyla yayınevi kurmak ve işletmek,"
+          - "Gerekli izinler alınmak şartıyla yardım toplama faaliyetlerinde bulunmak ve yurt içinden ve yurt dışından bağış kabul etmek,"
+          - "Gerekli görülen yerlerde temsilcilikler açmak."
+          - "Dernek amacı gereği, kamu yararına çalışan bir kuruluştur. Bu niteliği uyarınca Derneğin bütün çalışma ve etkinlikleri kamu yararı sağlamaya yönelik olarak yürütülür ve Derneğin gelirleri de zorunlu giderler dışında, tümüyle kamu yararına uygun amaç ve etkinlikler için kullanılır ve harcanır. Derneğin “kamu yararına çalışan Dernek” sayılması için gerekli başvuru ve işlemler yapılır."
+  - no: 4
+    baslik: "Çalışma Biçimi ve Konuları"
+    bolum:
+      - p: "Dernek bu amaçları, başta bilimsel toplantılar, konferanslar, seminerler, sempozyumlar, yarışmalar düzenleyerek, sergiler ve kitaplıklar açarak; veri bankaları ve ağ sistemleri kurarak; kitap, dergi ve bültenler yayınlamak olmak üzere yasal mevzuat çerçevesinde Dernek Genel Kurulu veya Yönetim Kurulunca gerekli görülen yöntemleri uygulayarak gerçekleştirmeye çalışır."
+  - no: 5
+    baslik: "Kurucular"
+    bolum:
+      - p: "Derneğin kurucuları şunlardır;"
+      - kisiler:
+          - ad: "Prof. Dr. Fikri AKDENİZ"
+            gorev: "Çukurova Üniversitesi Öğretim Üyesi"
+          - ad: "Prof. Dr. Mustafa AKGÜL"
+            gorev: "Bilkent Üniversitesi Öğretim Üyesi"
+          - ad: "Prof. Dr. Merih CELASUN"
+            gorev: "Orta Doğu Teknik Üniversitesi Öğretim Üyesi"
+          - ad: "Prof. Dr. Haluk CİLLOV"
+            gorev: "İstanbul Üniversitesi Emekli Öğretim Üyesi"
+          - ad: "Prof. Dr. Uluğ ÇAPAR"
+            gorev: "Bilkent Üniversitesi Öğretim Üyesi"
+          - ad: "Prof. Dr. Orhan GÜVENEN"
+            gorev: "Devlet İstatistik Enstitüsü Başkanı, Bilkent Üniversitesi Öğretim Üyesi"
+          - ad: "Prof. Dr. Cevdet KOÇAK"
+            gorev: "İstanbul Teknik Üniversitesi Öğretim Üyesi"
+          - ad: "Prof. Dr. Ceyhan İNAL"
+            gorev: "Hacettepe Üniversitesi Öğretim Üyesi"
+          - ad: "Prof. Dr. Tosun TERZİOĞLU"
+            gorev: "Orta Doğu Teknik Üniversitesi Öğretim Üyesi"
+          - ad: "Prof. Dr. Yalçın TUNCER"
+            gorev: "Orta Doğu Teknik Üniversitesi Öğretim Üyesi"
+  - no: 6
+    baslik: "Üyelik"
+    bolum:
+      - p: "Derneğin asli ve fahri olmak üzere iki türlü üyesi vardır."
+  - no: 7
+    baslik: "Asli Üyelik"
+    bolum:
+      - p: "Asli üyelik şartları, üyeliğe engel olan durumlar ve üyeliğe kabul şekli aşağıya çıkartılmıştır."
+      - madde:
+          - "Asli üyelerin Derneğe giriş şartları şunlardır:"
+      - sayi:
+          - "Medeni haklara sahip ve 18 yaşını bitirmiş olmak,"
+          - "İstatistik ve olasılık dalında yüksek öğrenim görmüş olmak veya fen, mühendislik, beşerî, idari ve sosyal bilimler dallarında en az lisans derecesine sahip olup, istatistiği meslek gereği kullanıyor olmak,"
+          - "Derneğin üyelik formunu doldurup imzalayarak vermektir. (Bu fişi imzalayıp verenler Derneğin tüzük hükümlerini ve tüm Dernek iç düzenlemelerini kabul etmiş sayılırlar.)"
+      - madde:
+          - "Üyeliğin kesinleşmesi yönetim kurulunca yapılacak inceleme sonunda alınacak kabul kararına bağlıdır. Yazılı olarak yapılan başvuru Derneğe ulaştığı tarihten itibaren en çok otuz gün içinde karara bağlanır ve sonuç yazıyla başvuru sahibine bildirilir."
+          - "Affa uğramış olsalar bile şu kimseler asli üye olamaz:"
+      - sayi:
+          - "Zimmet, ihtilas, irtikap, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, inancı kötüye kullanma, dolanlı iflas gibi yüz kızartıcı suçlar ile istimal ve istihlak kaçakçılığı suçları ve resmi ihale ve alım satımlara fesat karıştırma suçlarından biriyle mahkûm olanlar,"
+          - "Türk Ceza Kanunu’nun 4. kısmının 4. bölümünde yazılı suçlardan veya bu suçların işlenmesini aleni olarak tahrik etmek suçlarından biriyle mahkûm olanlar."
+          - "Türk Ceza Kanunu’nun 216. maddesinde yazılı, halkı sınıf, ırk dil, mezhep veya bölge farklılığı gözetilerek kin ve düşmanlığa açıkça tahrik etme suçlarıyla aynı kanunun 197 vd. maddelerinde yazılı kalpazanlık suçlarından biriyle mahkûm olanlar."
+  - no: 8
+    baslik: "Fahri Üyelik"
+    bolum:
+      - p: "Fahri üyeler 7. maddenin (c) fıkrası kapsamı dışında kalan kişilerden, Derneğe maddi, manevi yardımda bulunan ve Dernek amaçları doğrultusunda çaba gösterenler arasından Yönetim Kurulu’nun teklifi ve Genel Kurul’un kabulü ile seçilirler."
+  - no: 9
+    baslik: "Aidat"
+    bolum:
+      - p: "Üye aidatı Genel Kurul tarafından belirlenir. Fahri üyeler istedikleri takdirde aidat verebilirler."
+  - no: 10
+    baslik: "Üyelik Hakkı"
+    bolum:
+      - p: "Hiç kimse Derneğe üye olmaya veya Dernekte üye kalmaya zorlanamaz."
+      - p: "Üyeler eşit haklara sahiptirler. Fahri üyelerin oy hakkı yoktur."
+      - p: "Genel kurullara katılma hakkı olan her üyenin bir oy hakkı vardır, bunu bizzat kullanırlar."
+  - no: 11
+    baslik: "Üyeliğin sona Ermesi"
+    bolum:
+      - p: "Dernek üyeliği, üyelikten ayrılma ya da üyelikten çıkarılma nedeniyle sona erer."
+      - harf:
+          - "Üyelikten Çıkma: Her üye Dernekten istifa hakkına sahiptir. Bu hak, Dernek Yönetim Kurulu’na yazıyla başvurmakla kullanılır."
+        ilk: 1
+      - p: "İstifa eden üyeler, istifaları tarihine kadar olan süreye ait aidatlarını ödemekle yükümlüdürler."
+      - p: "Bu suretle istifa edenlerden Derneğe tekrar üye olmak isteyenler çıktıkları tarihten itibaren geçen süreye ait birikmiş aidatlarını toptan ve peşin ödemeleri şartıyla, eski üyelik numarasıyla kabul edilebilirler."
+      - harf:
+          - "Üyelikten Çıkarılma: Dernekler Kanunu’nun ve Dernek Tüzüğü’nün ilgili maddelerinde yazılı nedenlerle üyelik niteliklerini kaybettikleri belgelerle sabit olanların veya sebepsiz ve mazeretsiz olarak iki yıllık aidatlarını, yazılı ihtara rağmen ödemeyenlerin üyelik sıfatları ilgili Yönetim Kurulu kararı ile sona erdirilir."
+        ilk: 2
+      - p: "Dernekten çıkan veya çıkarılan üye, varsa Derneğe ait bilgi ve belgeleri Derneğe geri vermekle yükümlüdür. Peşin vermiş olduğu aidat üzerinde bir hak iddia edemez."
+  - no: 12
+    baslik: "Derneğin Organları"
+    bolum:
+      - p: "Deneğin üç organı vardır:"
+      - harf:
+          - "Genel Kurul,"
+          - "Yönetim Kurulu,"
+          - "Denetleme Kurulu."
+        ilk: 1
+  - no: 13
+    baslik: "Genel Kurulun Teşekkülü, Görev ve Yetkileri"
+    bolum:
+      - p: "Genel Kurul, Derneğin asli üyelerinden kurulur ve aşağıda yazı hususlar Genel Kurulca görüşülüp karara bağlanır:"
+      - harf:
+          - "Organların seçimi,"
+          - "Dernek tüzüğünde değişiklik yapılması,"
+          - "Yönetim ve Denetim Kurulları raporlarını görüşülüp, Yönetim Kurulunun ibra edilmesi,"
+          - "Yönetim Kurulunca hazırlanan bütçenin görüşülüp aynen veya değiştirilerek kabul edilmesi,"
+          - "Derneğin uluslararası faaliyette bulunması, yurt dışındaki dernek ve kuruluşlara üye olarak katılması veya bunlardan ayrılması,"
+          - "Derneğin feshi,"
+          - "Mevzuatla veya tüzük hükümleriyle Genel Kurulca yapılması öngörülmüş olan görevlerin yerine getirilmesi ve yetkilerin kullanılması."
+        ilk: 1
+  - no: 14
+    baslik: "Genel Kurul Toplantıları"
+    bolum:
+      - p: "Genel Kurul olağan ve olağanüstü biçimlerde toplanır."
+      - harf:
+          - "Olağan Genel Kurul üç yılda bir, merkezin bulunduğu veya yönetim kurulunca belirlenecek yerde Ekim ayı içinde üyelerin bizzat katılımı ile ve/veya ilgili mevzuat hükümlerine uygun olarak elektronik ortamda toplanır."
+          - "Olağanüstü Genel Kurul: Yönetim ve Denetleme Kurullarının gerekli gördükleri hallerde yahut Dernek üyelerinin beşte birinin yazılı istekleri üzerine toplanır. Yönetim kurulunca bir ay içinde çağırma yapılmadığı takdirde gerekli mevzuat hükümleri uygulanır."
+        ilk: 1
+  - no: 15
+    baslik: "Toplantıya Çağırma Yöntemi"
+    bolum:
+      - p: "Yönetim Kurulu, Dernek tüzüğüne göre Genel Kurula katılma hakkı bulunan üyelerin listesini düzenler. Genel Kurula katılacak üyeler en az 15 gün önceden, günü saati, yeri ve gündemi günlük bir gazetede veya Derneğin internet sitesinde ilan edilmek veya yazılı veya elektronik posta ya da kısa mesaj ile bildirilmek suretiyle toplantıya çağırılır. Bu çağrıda, çoğunluk sağlanamaması sebebiyle toplantı yapılamazsa, ikinci toplantının hangi gün yapılacağı da belirtilir. İlk toplantı günü ile ikinci toplantı arasında bırakılacak zaman yedi günden az, altmış günden fazla olamaz."
+      - p: "Toplantı (yeterli çoğunluk sağlanamaması dışında) başka bir sebeple geri bırakılırsa, bu durum, geri bırakma sebepleri de belirtilmek suretiyle, ilk toplantı için yapılan çağrı usulüne uyun olarak üyelere duyurulur. İkinci toplantının geri bırakma tarihinden itibaren en geç altı ay içinde yapılması zorunludur. Üyeler ikinci toplantıya, 1. fıkrada belirtilen esaslara göre yeniden çağırılır."
+      - p: "Genel Kurul toplantısı bir defadan fazla geri bırakılamaz."
+  - no: 16
+    baslik: "Toplantı Yeter Sayısı"
+    bolum:
+      - p: "Genel Kurul, Dernek tüzüğüne göre Genel kurula katılma hakkı bulunan üyelerin yarısından bir fazlasının katılmasıyla toplanır."
+      - p: "İlk toplantıda yeterli sayı sağlanamazsa, ikinci toplantıda çoğunluk aranmaz. Ancak bu ikinci toplantıya katılan üye sayısı Dernek denetleme ve yönetim kurulları üye tam sayısı toplamının iki katından az olamaz."
+  - no: 17
+    baslik: "Toplantı Yöntemi ve Toplantıların Elektronik Ortamda Yapılması"
+    bolum:
+      - p: "Genel Kurul toplantıları ilanda belirtilen gün, saat ve yerde yapılır."
+      - madde:
+          - "Toplantı Yöntemi"
+      - p: "Genel kurul, katılma hakkı bulunan üyelerin salt çoğunluğunun, tüzük değişikliği ve Derneğin feshi hallerinde ise üçte ikisinin (2/3’ünün) katılımıyla toplanır; çoğunluğun sağlanamaması sebebiyle toplantının ertelenmesi durumunda ikinci toplantıda çoğunluk aranmaz. Ancak bu ikinci toplantıya katılan üye sayısı Dernek denetleme ve yönetim kurulları üye tam sayısı toplamının iki katından az olamaz."
+      - p: "Genel kurula katılma hakkı bulunan üyelerin listesi toplantı yerinde hazır bulundurulur. Toplantı yerine girecek üyelerin resmi makamlarca verilmiş kimlik belgeleri, yönetim kurulu üyeleri veya yönetim kurulunca görevlendirilecek görevliler tarafından kontrol edilir. Üyeler, yönetim kurulunca düzenlenen listedeki adları karşısına imza koyarak toplantı yerine girerler."
+      - p: "Toplantı yeter sayısı sağlanmışsa durum bir tutanakla tespit edilir ve toplantı yönetim kurulu başkanı veya görevlendireceği yönetim kurulu üyelerinden biri tarafından açılır. Toplantı yeter sayısı sağlanamaması halinde de yönetim kurulunca bir tutanak düzenlenir."
+      - p: "Açılıştan sonra, toplantıyı yönetmek üzere bir divan başkanı ve yeteri kadar yazman üye seçilerek divan heyeti oluşturulur."
+      - p: "Dernek organlarının seçimi için yapılacak oylamalarda, oy kullanan üyelerin divan heyetine kimliklerini göstermeleri ve hazirun listesindeki isimlerinin karşılarını imzalamaları zorunludur."
+      - p: "Toplantının yönetimi ve güvenliğinin sağlanması divan başkanına aittir."
+      - p: "Genel kurulda her üyenin bir oy hakkı vardır; üye oyunu şahsen kullanmak zorundadır."
+      - p: "Toplantıda görüşülen konular ve alınan kararlar bir tutanağa yazılır ve divan başkanı ile yazmanlar tarafından birlikte imzalanır. Toplantı sonunda, tutanak ve diğer belgeler yeni seçilen yönetim kurulu asli üyelerine veya onların görevlendirecekleri kişilere teslim edilir."
+      - madde:
+          - "Genel Kurul ve Yönetim Kurulu Toplantılarının Elektronik Ortamda Yapılması"
+      - p: "Dernek, Genel Kurul ve Yönetim Kurulu toplantılarını elektronik ortamda da yapabilir. Dernek, elektronik ortamda yapılacak genel kurul ve yönetim kurulu toplantılarını ilgili Bakanlık Bilgi Teknolojileri Genel Müdürlüğü tarafından uygun görülüp onaylanan elektronik sistemler üzerinden yapabilir. Söz konusu sistemlere işlenecek veriler, 6698 sayılı Kişisel Verilerin Korunması Kanununun ilgili hükümlerine uygun olarak işlenir ve muhafaza edilir."
+      - p: "Genel kurul yapılmasına ilişkin alınan yönetim kurulu kararında ve genel kurul ilanında genel kurulun hangi yöntemle yapılacağı belirtilir. Elektronik ortamda alınacak yönetim kurulu kararları fiziksel ortamda tutulan yönetim kurulu karar defterinden ayrı olarak tarih ve sıra sayısı ile elektronik ortamda saklanır."
+      - p: "Mevzuatta ve işbu tüzükte yer alan genel kurul ve yönetim kurulu toplantılarının fiziki ortamda gerçekleştirilmesine yönelik bütün usul ve esaslar elektronik ortamda yapılan toplantılar için de geçerlidir. Elektronik ortamda gerçekleştirilen toplantılara ilişkin her türlü bilgi, belge ve kayıt dernek tarafından muhafaza edilir."
+      - p: "Elektronik ortamda yapılacak dernek genel kurul veya yönetim kurulu toplantılarına katılacak üyeler sisteme, güvenli elektronik imza veya iki faktörlü kimlik doğrulama sistemi kullanarak giriş yapmak zorundadırlar."
+      - p: "Kullanılacak elektronik sistemlerin, fiziki ortamda yapılan toplantılardaki divan oluşturma, oylama, söz alma, önerge verebilme ve benzeri tüm işlemlerin elektronik ortamda da yapılabilmesini sağlayan tasarım, yedekleme ve mevzuata uygun arşivleme kapasitesine; yetkisiz erişimlere ve saldırılara karşı gerekli ağ ve sistem güvenliğine sahip olması sağlanır."
+  - no: 18
+    baslik: "Toplantıda Görüşülecek Hususlar"
+    bolum:
+      - p: "Genel Kurulda yalnız gündemde yer alan konular görüşülür. Ancak toplantıda hazır bulunan üyelerin en az onda biri tarafından görüşülmesi istenen hususların gündeme alınması zorunludur."
+  - no: 19
+    baslik: "Seçim Yöntemi"
+    bolum:
+      - p: "Genel kurulda seçimler, aşağıdaki ilkelere tabidir."
+      - harf:
+          - "Yönetim ve Denetleme kurulları ayrı ayrı ve üç yıl için seçilir."
+          - "Genel Kurulda aksine bir karar alınmamışsa Yönetim ve Denetleme kurulları seçimleri gizli oylama ile, diğer konulardaki kararlar ise açık oylama ile yapılır."
+        ilk: 1
+      - p: "Yönetim ve Denetleme kurullarının seçimleri gizli oylama ile yapılması halinde zarfların atılması için, toplantı salonunda, Genel Kurul Başkanlık Divanınca mühürlenmiş oy sandığı bulundurulur. Oylar Kurul Başkanlık Divanınca mühürlenmiş, aynı nitelikteki zarflara konulup kapatıldıktan sonra oy sandığına atılması suretiyle kullanılır. Kurul Başkanlık Divanında mühürlü oy liste, pusula ve zarflarından başkaları geçerli değildir. Oy sahipleri oylarını gizli verirler, bunların tasnifleri açık yapılır. Oy tasnifi ile görevli olanlar sandıklardan çıkan liste veya pusulalardaki adlara verilmiş olan oy sayısını, pusula veya listelerden geçerli olmayanlarını da göstererek bir tutanakla saptarlar."
+      - p: "Eşit oy alanlar arasında ad çekme yoluna gidilir ve tutanakta bunun sonucu da gösterilir. Adaylardan isteyenler Genel Kurul Başkanının izniyle kendilerini Genel Kurula tanıtabilirler."
+  - no: 20
+    baslik: "Genel Kurul Kararlarının ve Seçim Sonuçlarının İlanı ve Bildirimi"
+    bolum:
+      - p: "Genel Kurul toplantı tutanağı başkanlık divanınca imzalanarak kararlara esas ekler, tutanak ve puan listeleri ile birlikte seçilen yönetim kuruluna verilir. Genel Kurulca alınan kararlar, Dernek merkezinin salonunda ilan tahtasına asılmak veya elektronik ya da basılı olarak yayınlamak suretiyle üyelere ve herkese duyurulur."
+      - p: "Seçimleri izleyen kırk beş gün içinde, genel kurul tutanağı ve ekleri ile (Yönetim ve Denetleme kurullarının asli ve yedek üyelerinin ad ve soyadları, meslekleri ve uyrukları gibi bilgileri içeren) Genel Kurul Sonuç Bildirim Formu doldurularak, Başkan tarafından imzalandıktan sonra merkezin bulunduğu yerin mülki idare amirliğine bildirilir."
+  - no: 21
+    baslik: "Başkanın Görev ve Yetkileri"
+    bolum:
+      - p: "Başkan yönetim kurulu toplantılarına başkanlık eder, Dernek Kanunu ve bu tüzük ilkelerinin tanıdığı yetkileri kullanır."
+      - p: "Resmi ve özel kurum ve kuruluşlarda, Dernek adına konuşmalar yapar, Derneğin bütün işlerini, çalışmaları düzenler. Yönetim kurulunca alınan karları yerine getirir."
+      - p: "Acele ve önemli işler nedeniyle Başkan, yönetim kurulunu her zaman toplantıya çağırabilir."
+      - p: "Başkan Dernek adına olan yazışmaları imzalar."
+      - p: "Başkanın, ölüm ve diğer herhangi bir sebeple sürekli olarak görevinden ayrılması halinde başkan yardımcısı, ilk Yönetim Kurulu toplantısına kadar geçerli olmak üzere başkanlık görevini yürütür. Yönetim kurulu ilk toplantısında kendi üyeleri arasından birini gizli oyla başkan olarak seçer."
+  - no: 22
+    baslik: "Yönetim Kurulunun Kuruluşu, Görev ve Yetkileri"
+    bolum:
+      - p: "Yönetim Kurulunun kuruluşu, görev ve yetkileri aşağıdaki şekilde düzenlenmiştir:"
+      - harf:
+          - "Kuruluş: Yönetim Kurulu, Genel kurulca seçilen on sekiz üyeden oluşur, bunlardan en çok oy alan dokuzu asıl, geri kalan dokuzu yedek üyedir. Yönetim kurulu, seçimden sonraki ilk toplantısında bir kararla görev bölüşümü yaparak başkan, başkan yardımcısı, sekreter, sayman ve üyeleri belirler."
+        ilk: 1
+      - p: "Ölüm, istifa, mazeret ve diğer zorunluluklarla meydana gelen asli üyeliklerdeki boşluklar, aldıkları oy çokluğu sırasına göre, başkan tarafından yedek üyelerle doldurulur."
+      - p: "Yönetim Kurulu, en az üç ayda bir olmak üzere, aralarında kararlaştıracakları günde, asli üye tam sayısının yarısından bir fazlası bulunmak suretiyle toplanır."
+      - p: "Kararlar çoğunlukla alınır, ancak bu çoğunluk kurul üyeleri tam sayısının yarısından aşağı olamaz. Mazeretsiz ve taahhütlü yazılı çağrıya rağmen iki toplantıya katılmayanlar yönetim kurulu üyeliğinden çekilmiş sayılır."
+      - harf:
+          - "Görev ve Yetkileri:"
+        ilk: 2
+      - sayi:
+          - "Derneği temsil eder, bu yetkisini tüzüğün 21. maddesi uyarınca başkan aracılığı ile kullanır."
+          - "Kendi dönemine ait çalışma raporu ile gelecek döneme ait bütçeyi hazırlayarak Genel Kurula sunar."
+          - "Genel Kurulca verilen kararları uygular."
+          - "Derneğe üye olma istekleri hakkında karar verir."
+          - "Aidatın ve Derneğe ait başka gelirlerin vaktinde tahsiline ve gelir kaynaklarının geliştirilmesine çalışır."
+          - "Genel Kurul ve yönetim kurulu kararlarının ilgili karar defterine düzenli olarak kaydını sağlar."
+          - "Giderleri ve harcamaları genel kurulca onaylanan bütçeye göre yürütür. Gerektiğinde bölüm ve maddeler arasında aktarmalar yapar."
+          - "Dernek faaliyetleri ile ilgili kural olarak üç kişiden az olmamak üzere özel komisyonlar kurar, ancak gerektiğinde daha az kişiyi görevlendirebilir."
+          - "Genel hükümlerde, kanun ve tüzükte öngörülen görevleri yapar ve yetkileri kullanır."
+  - no: 23
+    baslik: "Denetleme Kurulu"
+    bolum:
+      - p: "Denetleme Kurulunun kuruluşu, görev ve yetkileri aşağıdaki şekilde düzenlenmiştir:"
+      - harf:
+          - "Kuruluş: Genel Kurulca; bu kurulda bulunmak hakkına sahip üyeler arasından üçü asıl ve üçü yedek olmak üzere seçilecek altı üye, denetim kurulunu teşkil eder. Kurul asıl üyelerin seçimlerinden itibaren beş gün içinde aralarından birini gizli oyla başkan seçer. Bunun mümkün olmaması halinde Genel Kurul’da en yüksek oyu alan üye başkanlık görevini yürütür. Denetleme kurulu altı ayda bir toplantılarını Dernek merkezinde yapar. Kurul toplantılarına iki defa mazeretsiz olarak ve kurul başkanlığınca başkan yoluyla yapılan taahhütlü ve yazılı çağrıya rağmen gelmeyen üye görevinden çekilmiş sayılır."
+          - "Görev ve Yetkiler:"
+        ilk: 1
+      - sayi:
+          - "Dernek hesaplarını her zaman denetleyebilir. Kanunlar ve tüzük hükümlerine aykırı gördüğü işlemlerin durdurulması için başkana yazılı olarak başvurabilir."
+          - "Yönetim kurulunca alınacak karar uyarınca gereken denetimi yapmakla yükümlüdür."
+          - "Denetleme görevini Dernek tüzüğünde tespit edilen esas ve usullere göre altı ayı geçmeyen aralıklarla yapar ve denetleme sonuçlarını bir rapor halinde yönetim kuruluna ve toplandığında genel kurula sunar."
+  - no: 24
+    baslik: "Hesapların Kapatılması"
+    bolum:
+      - p: "Olağan genel kurul toplantılarından on beş gün önceden hesaplar kapatılır ve acil ve mecburi işler haricinde bankalardan para çekilmez."
+      - p: "Genel kurul toplantılarına kadar olan süre içinde, Dernek kasasında ödenmesi zorunlu giderleri ve Genel Kurul harcamalarını karşılayacak yeterli ihtiyat ve tedbir akçesi nakit TL olarak bulundurulabilir. Bu paradan yapılan harcamaların mahsubu yeni seçilecek yönetim kurulu tarafından yapılır."
+  - no: 25
+    baslik: "Oy Verme Yöntemi"
+    bolum:
+      - p: "Kanunda, tüzükte yahut toplantıda alınan kararla gizli yapılması öngörülen haller dışında, oylar el kaldırılarak belirtilir."
+  - no: 26
+    baslik: "Tutulacak Defterler"
+    bolum:
+      - p: "Dernekçe İşletme hesabı esasına göre aşağıdaki defterler tutulur."
+      - sayi:
+          - "Karar Defteri: Yönetim kurulu kararları tarih ve numara sırasıyla bu deftere yazılır ve kararların altı toplantıya katılan üyelerce imzalanır."
+          - "Üye Kayıt Defteri: Derneğe üye olarak girenlerin kimlik bilgileri, Derneğe giriş ve çıkış tarihleri bu deftere işlenir. Üyelerin ödedikleri giriş ve yıllık aidat miktarları bu deftere işlenebilir."
+          - "Evrak Kayıt Defteri: Gelen ve giden evraklar, tarih ve sıra numarası ile bu deftere kaydedilir. Gelen evrakın asılları ve giden evrakın kopyaları dosyalanır. Elektronik posta yoluyla gelen veya giden evraklar çıktısı alınmak suretiyle saklanır."
+          - "İşletme Hesabı Defteri: Dernek adına alınan gelirler ve yapılan giderler açık ve düzenli olarak bu deftere işlenir."
+      - p: "Bu maddede sayılan ve derneklerce tutulması zorunlu olan defterlerin İl Sivil Toplumla İlişkiler Müdürlüğü’nden veya noterden onaylı olması zorunludur."
+      - p: "Defter tutma Dernekler Yönetmeliği’nde belirtilen diğer usul ve esaslara göre yapılacaktır."
+  - no: 27
+    baslik: "Gelir Kaynakları"
+    bolum:
+      - p: "Derneğin gelir kaynakları şunlardır:"
+      - sayi:
+          - "Üyelerin verecekleri aidat ve yapacakları bağışlarla, teberrular."
+          - "Derneğe yapılan her çeşit bağış, kamu kurumları ile gerçek ve tüzel kişilerin yapacakları yardımlar."
+          - "Dernekçe bastırılacak kitap, dergi, yayın ve dokümantasyonlardan elde edilecek gelirler."
+          - "Düzenlenecek kongre, konferans ve sempozyumlarda alınacak organizasyonlar."
+          - "Borçlanma: Dernek, faaliyetlerini gerçekleştirebilmek amacıyla, bankalardan, üyelerinden ve diğer özel ve tüzel kişilerden yönetim kurulu kararıyla borç alabilir. Ancak alınacak borç bir önceki yıla ait toplam gelirini geçemez."
+  - no: 28
+    baslik: "Bütçe ve Mali Bilanço"
+    bolum:
+      - p: "Dernek yıllık gelir ve giderlerini gösterir mali bilançoları, genel kurulun toplanma ayları itibariyle, hesap işlerine bakan yönetim kurulu üyesi tarafından hazırlanarak kurula verilir."
+  - no: 29
+    baslik: "Temsilciliklerin Oluşturulması"
+    bolum:
+      - p: "Türk İstatistik Derneği gerekli görülen yerlerde yönetim kurulu kararıyla temsilcilikler açabilir."
+  - no: 30
+    baslik: "Temsilcilerin Belirlenmesi, Görev ve Yetkileri"
+    bolum:
+      - p: "Temsilcilikler Dernek merkezinin dışındaki yerlerde oluşturulur."
+      - p: "Temsilcilerin Derneği temsil edecekleri yerde veya bölgede ikamet veya çalışıyor olması ön koşuldur."
+      - p: "Dernek yönetim kurulu kararı ile biri temsilci, iki kişi de temsilci yardımcısı olmak üzere üç kişi Derneği temsil etmek üzere görevlendirilir. Temsilcilerin sorumlu olduğu yer veya bölge (yerleşim yerleri grubu) kararda ayrıca belirtilir."
+      - p: "Temsilci olarak görevlendirilen kişiler temsilciliğin adresini, ekinde yönetim kurulu kararıyla birlikte bir yazı ile görevli oldukları yerdeki en büyük mülki amirliğe yazılı olarak bildirirler."
+      - p: "Temsilciler sorumlu oldukları ilde veya bölgede yaşayan üyelerle Dernek arasında irtibatı sağlar."
+      - p: "Üyelerle toplantılar düzenler, Dernek faaliyetleri ile ilgili bilgiler verir, üyelerin taleplerini Derneğe iletir."
+      - p: "Derneğin gelişmesini sürdürebilmek amacıyla yeni üyelerin Derneğe girişinde yardımcı olur. Kendi bölgelerindeki üyelerin adreslerini bilgilerini, tutar."
+      - p: "Temsilcilere yaptıkları görev karşılığı herhangi bir ödeme yapılmaz. Ancak faaliyetler için yapılan harcamalar, (yönetim kurulunca uygun bulunması halinde) Dernekçe karşılanır."
+      - p: "Temsilcilerin çalışmalarını Yönetim Kurulu denetler, izler. Gerekli görmesi halinde görevden alabilir. Yenilerini görevlendirebilir."
+      - p: "Temsilcilik Dernek genel kurul toplantısında temsil edilmez."
+  - no: 31
+    baslik: "Derneğin Feshi ve Tasfiyesi"
+    bolum:
+      - p: "Derneğin feshine Genel Kurul karar verir."
+      - p: "Genel kurulun Derneğin feshine karar verebilmesi için, genel kurula katılma hakkına sahip bulunan Dernek üyelerinin en az üçte ikisinin toplantıda hazır bulunması şarttır."
+      - p: "İlk toplantıda bu çoğunluğun sağlanamaması halinde, İkinci toplantıya katılan üye sayısı yönetim ve denetim tam üye sayısının iki katından aşağı olamaz."
+      - p: "Feshe ilişkin kararın, toplantıda hazır bulunan üyelerin üçte iki çoğunluğu ile verilmesi zorunludur. Genel kurulda fesih oylaması açık olarak yapılır."
+      - p: "Fesih kararı verilmesi halinde son yönetim kurulu üyelerinden oluşan tasfiye kurulu, kararı takiben, Derneğin her türlü varlığını, borçlarını, alacaklarını, tapu ve banka kayıtlarını, yükümlülüklerini inceleler ve tutanak altına alır."
+      - p: "Alacakların tahsili ve borçların ödenmesinden sonra, geriye kalan varlıkları (genel kurulda nereye verileceği belirlenmemişse) Derneğin bulunduğu ildeki faaliyetine en yakın ve en fazla üyeye sahip derneğe devredilir."
+      - p: "Tasfiyede bütün işlemlerde tutanak yapılır. Tasfiye üç ay içinde tamamlanır. Tasfiye işleminin tamamlanmasından sonra bir hafta içinde durum mülki amirliğe bildirilir."
+      - p: "Derneğin defter ve diğer belgeleri tasfiyeden sora beş yıl süre ile son yönetim kurulu tarafından saklanır."
+  - no: 32
+    baslik: "Organ Üyelerinin Mali Hakları"
+    bolum:
+      - p: "Başkan ve Dernek organlarında görev alan üyelere hakkı huzur verilmez."
+      - p: "Ancak bu gibilere, katıldıkları toplantılar ve görev seyahatleri için yolluk ve zorunlu giderleri karşılığı olarak yönetim kurullarınca takdir edilecek bir ödeme yapılır. Teşkil edilen özel komisyonlar üyelerine de bu fıkra hükümleri uygulanır."
+  - no: 33
+    baslik: "Danışma Kurulu"
+    bolum:
+      - p: "Dernek faaliyetlerinin etkin ve yararlı olması, istatistik eğitiminin geliştirilmesi, üyelerin hak ve menfaatlerinin korunması ve yeni haklar elde edilmesi, gibi konularda görüşler oluşturmak üzere üniversitelerin istatistik bölüm başkanları veya kendisini temsil etmek üzere görevlendireceği kişilerle, Dernek yönetim kurulu üyelerinden katılanlar, eski yönetim kurulu başkanları, bazı faaliyetlerde deneyim kazanmış üyeler ve diğer kişilerden oluşan İstatistik Danışma Kurulu, yılda bir kez toplanır. Toplantıyı Dernek yönetim kurulu düzenler. Toplantı gündemi toplantıdan en az bir hafta önceden toplantıya katılacaklara bildirir."
+      - p: "Toplantı sonrasında görüşleri içeren rapor hazırlanır katılanlara dağıtımı yapılır. Görüş ve kararlardan gerekli ve faydalı bulunanların uygulamaya konulması için çalışmalara başlanır."
+  - no: 34
+    baslik: "Kamu Yararına Çalışma"
+    bolum:
+      - p: "Dernek 3. maddede yazılı amacı gereği, kamu yararına çalışan bir kuruluştur. Bu niteliği uyarınca Derneğin bütün çalışma ve etkinlikleri kamu yararı sağlamaya yönelik olarak yürütülür ve Derneğin gelirleri de zorunlu giderler dışında, tümüyle kamu yararına uygun amaç ve etkinlikler için kullanılır ve harcanır. Yönetim Kurulu, Derneğin “kamu yararına çalışan Dernek” sayılması için gerekli başvuruyu yapmakla yetkilidir."
+  - no: 35
+    baslik: "Hüküm Eksikliği"
+    bolum:
+      - p: "Bu tüzükte belirtilmemiş hususlarda Dernekler Kanunu, Türk Medeni Kanunu ve bu kanunlara atfen çıkartılmış Dernekler Yönetmeliği ve diğer mevzuat hükümleri uygulanır."

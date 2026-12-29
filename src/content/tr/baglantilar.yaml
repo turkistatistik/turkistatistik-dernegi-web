@@ -1,0 +1,13 @@
+maddeler:
+  - ad: "TÜİK"
+    aciklama: "Türkiye İstatistik Kurumu"
+    adres: "https://www.tuik.gov.tr/"
+  - ad: "Eurostat"
+    aciklama: "Avrupa İstatistik Ofisi"
+    adres: "https://ec.europa.eu/eurostat"
+  - ad: "Resmî İstatistik Portalı"
+    aciklama: "Resmî İstatistik Programı"
+    adres: "https://www.resmiistatistik.gov.tr/"
+  - ad: "TİD Dergisi"
+    aciklama: "DergiPark arşivi, açık erişim"
+    adres: "https://dergipark.org.tr/tr/pub/ijtsa"

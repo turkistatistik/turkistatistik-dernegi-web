@@ -1,0 +1,32 @@
+---
+import Sayfa from '../../layouts/Sayfa.astro';
+import SonSayi from '../../components/SonSayi.astro';
+import DergiArsivi from '../../components/DergiArsivi.astro';
+import { tekVeri } from '../../i18n/icerik';
+
+const { issn, sonSayi } = await tekVeri('dergi');
+---
+
+<Sayfa
+  sayfa="dergi"
+  baslik="Journal"
+  aciklama="İstatistik: Journal of the Turkish Statistical Association. The latest issue and all issues from 2002 to 2022."
+>
+  <div class="sar">
+    <div class="giris">
+      <h1>İstatistik: Journal of the Turkish Statistical Association</h1>
+      <p>The association's peer-reviewed journal (ISSN {issn}) began publication in 1998 and is currently paused.</p>
+    </div>
+    <div class="iki">
+      <section>
+        <h2>Volume {sonSayi.cilt}, issue {sonSayi.sayi} <span class="soluk">({sonSayi.tarih.en})</span></h2>
+        <SonSayi ayrintili />
+      </section>
+      <section>
+        <h2>Archive</h2>
+        <DergiArsivi />
+        <p>The articles are open access on <a href="https://dergipark.org.tr/en/pub/ijtsa" target="_blank" rel="noopener">DergiPark</a>.</p>
+      </section>
+    </div>
+  </div>
+</Sayfa>

@@ -2,3 +2,7 @@
 Thumbs.db
 *.log
 .~lock.*
+
+node_modules/
+dist/
+.astro/
