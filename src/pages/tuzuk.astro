@@ -1,0 +1,48 @@
+---
+import Sayfa from '../layouts/Sayfa.astro';
+import { tekVeri } from '../i18n/icerik';
+import { dosya } from '../i18n';
+
+const { maddeler } = await tekVeri('tuzuk');
+---
+
+<Sayfa
+  sayfa="tuzuk"
+  baslik="Tüzük"
+  aciklama="Türk İstatistik Derneği tüzüğünün 35 maddelik tam metni ve PDF'i."
+>
+  <div class="sar">
+    <div class="giris">
+      <h1>Türk İstatistik Derneği Tüzüğü</h1>
+      <p><a href={dosya('assets/belgeler/tid-tuzuk.pdf')}>Tüzüğü PDF olarak indirin</a> <span class="soluk">(14 sayfa)</span></p>
+    </div>
+    <div class="tuzuk">
+      <nav class="icindekiler" aria-label="Tüzük maddeleri">
+        <ol>
+          {maddeler.map((m) => <li><a href={`#madde-${m.no}`}><span>{m.no}</span><span>{m.baslik}</span></a></li>)}
+        </ol>
+      </nav>
+      <div>
+        {maddeler.map((m) => (
+          <section class="madde" id={`madde-${m.no}`}>
+            <h2><span>Madde {m.no}</span> {m.baslik}</h2>
+            {m.bolum.map((b) => (
+              <>
+                {b.p && <p>{b.p}</p>}
+                {b.madde && <ul>{b.madde.map((x) => <li>{x}</li>)}</ul>}
+                {b.sayi && <ol>{b.sayi.map((x) => <li>{x}</li>)}</ol>}
+                {b.harf && <ol class="harf" start={b.ilk}>{b.harf.map((x) => <li>{x}</li>)}</ol>}
+                {b.kisiler && (
+                  <table class="yigin">
+                    <thead><tr><th>Unvanı, Adı Soyadı</th><th>Mesleği</th></tr></thead>
+                    <tbody>{b.kisiler.map((k) => <tr><td>{k.ad}</td><td>{k.gorev}</td></tr>)}</tbody>
+                  </table>
+                )}
+              </>
+            ))}
+          </section>
+        ))}
+      </div>
+    </div>
+  </div>
+</Sayfa>

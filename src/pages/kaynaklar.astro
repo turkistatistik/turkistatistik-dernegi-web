@@ -1,0 +1,40 @@
+---
+import Sayfa from '../layouts/Sayfa.astro';
+import { veri } from '../i18n/icerik';
+
+const baglantilar = await veri('baglantilar');
+const bolumler = await veri('bolumler');
+---
+
+<Sayfa
+  sayfa="kaynaklar"
+  baslik="Kaynaklar"
+  aciklama="Türkiye ve KKTC'deki 24 istatistik lisans programı ile TÜİK, Eurostat ve Resmî İstatistik Portalı bağlantıları."
+>
+  <div class="sar">
+    <h1>Kaynaklar</h1>
+    <div class="iki">
+      <section>
+        <table class="yigin">
+          <caption>Türkiye ve KKTC'deki istatistik lisans programları</caption>
+          <thead><tr><th>Üniversite</th><th>Bölüm</th></tr></thead>
+          <tbody>
+            {bolumler.maddeler.map((b) => (
+              <tr><td><a href={b.adres} target="_blank" rel="noopener">{b.universite}</a></td><td>{b.bolum}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </section>
+      <div class="yan">
+        <section>
+          <h2>Resmî istatistik ve yayın</h2>
+          <ul>
+            {baglantilar.maddeler.map((b) => (
+              <li><a href={b.adres} target="_blank" rel="noopener">{b.ad}</a><br><span class="soluk">{b.aciklama}</span></li>
+            ))}
+          </ul>
+        </section>
+      </div>
+    </div>
+  </div>
+</Sayfa>

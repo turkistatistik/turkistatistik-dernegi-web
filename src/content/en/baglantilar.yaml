@@ -1,0 +1,13 @@
+maddeler:
+  - ad: "TurkStat (TÜİK)"
+    aciklama: "Turkish Statistical Institute"
+    adres: "https://www.tuik.gov.tr/"
+  - ad: "Eurostat"
+    aciklama: "Statistical office of the European Union"
+    adres: "https://ec.europa.eu/eurostat"
+  - ad: "Official Statistics Portal"
+    aciklama: "Türkiye's Official Statistics Programme"
+    adres: "https://www.resmiistatistik.gov.tr/"
+  - ad: "TSA journal"
+    aciklama: "Open access archive on DergiPark"
+    adres: "https://dergipark.org.tr/en/pub/ijtsa"

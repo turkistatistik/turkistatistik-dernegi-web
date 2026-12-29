@@ -1,0 +1,37 @@
+---
+import { render, type CollectionEntry } from 'astro:content';
+import { tarihYaz } from '../i18n/icerik';
+import { metin, type Dil } from '../i18n';
+
+interface Props {
+  etkinlikler: CollectionEntry<'etkinlikler'>[];
+  /** İlk etkinliği büyük ve renkli gösterir */
+  oneCikar?: boolean;
+}
+const { oneCikar = false } = Astro.props;
+const dil = (Astro.currentLocale ?? 'tr') as Dil;
+const satirlar = await Promise.all(
+  Astro.props.etkinlikler.map(async (e) => ({
+    ...e.data,
+    tarih: tarihYaz(e.data, dil),
+    Icerik: (await render(e)).Content,
+  })),
+);
+---
+
+<ul class="etkinlikler">
+  {satirlar.map(({ baslik, tarih, yer, baglanti, Icerik }, i) => oneCikar && i === 0 ? (
+    <li class="one-cikan">
+      <h3>{baslik}</h3>
+      <p class="kunye">{tarih}, {yer}</p>
+      <Icerik />
+      {baglanti && <a class="dugme dugme--beyaz" href={baglanti} target="_blank" rel="noopener">{metin[dil].etkinlikSitesi}</a>}
+    </li>
+  ) : (
+    <li>
+      <h3>{baglanti ? <a href={baglanti} target="_blank" rel="noopener">{baslik}</a> : baslik}</h3>
+      <p class="kunye">{tarih}, {yer}</p>
+      <Icerik />
+    </li>
+  ))}
+</ul>

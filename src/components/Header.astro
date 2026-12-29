@@ -1,0 +1,38 @@
+---
+import { tekVeri } from '../i18n/icerik';
+import { baglanti, dosya, metin, sayfaYolu, type Dil, type SayfaAdi } from '../i18n';
+
+interface Props { sayfa: SayfaAdi }
+const { sayfa } = Astro.props;
+const dil = (Astro.currentLocale ?? 'tr') as Dil;
+const t = metin[dil];
+const bilgi = await tekVeri('iletisim');
+const menu: SayfaAdi[] = ['anasayfa', 'hakkimizda', 'tuzuk', 'etkinlikler', 'dergi', 'uyelik', 'tid-genc', 'kaynaklar', 'iletisim'];
+const digerDil: Dil = dil === 'tr' ? 'en' : 'tr';
+const digerYol = sayfaYolu(sayfa, digerDil);
+const logo = dil === 'en' ? { dosya: 'logo-yatay-en.svg', genislik: 490 } : { dosya: 'logo-yatay.svg', genislik: 370 };
+---
+
+<header>
+  <div class="sar ust-satir">
+    <a class="logo" href={baglanti('anasayfa', dil)}>
+      <img src={dosya(`assets/img/${logo.dosya}`)} width={logo.genislik} height="56" alt={t.dernek}>
+    </a>
+    <div class="ust-sag">
+      <a href={`mailto:${bilgi.eposta}`}>{bilgi.eposta}</a>
+      {digerYol && <a href={digerYol} lang={digerDil} hreflang={digerDil}>{t.digerDil}</a>}
+      <a class="dugme" href={baglanti('uyelik', dil)}>{t.uyeOl}</a>
+    </div>
+    <button class="menu-dugme" aria-label={t.menuDugmesi} aria-controls="menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="menu" id="menu" aria-label={t.anaMenu}>
+    <ul class="sar">
+      {menu.map((ad) => (
+        <li><a aria-current={ad === sayfa ? 'page' : undefined} href={baglanti(ad, dil)}>{t.sayfa[ad]}</a></li>
+      ))}
+      {digerYol && <li class="dil"><a href={digerYol} lang={digerDil} hreflang={digerDil}>{t.digerDil}</a></li>}
+    </ul>
+  </nav>
+</header>

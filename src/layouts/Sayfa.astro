@@ -1,0 +1,52 @@
+---
+import '../styles/site.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { dosya, metin, sayfaYolu, type Dil, type SayfaAdi } from '../i18n';
+
+interface Props {
+  sayfa: SayfaAdi;
+  /** Sekmede görünen başlık; ana sayfada yazılmaz */
+  baslik?: string;
+  aciklama: string;
+}
+const { sayfa, baslik, aciklama } = Astro.props;
+const dil = (Astro.currentLocale ?? 'tr') as Dil;
+const tamBaslik = baslik ? `${baslik} | ${metin[dil].dernek}` : metin[dil].dernek;
+const tamAdres = (yol: string) => new URL(yol, Astro.site).href;
+const trYolu = sayfaYolu(sayfa, 'tr')!;
+const enYolu = sayfaYolu(sayfa, 'en');
+---
+
+<!DOCTYPE html>
+<html lang={dil}>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{tamBaslik}</title>
+  <meta name="description" content={aciklama}>
+  <link rel="canonical" href={tamAdres(sayfaYolu(sayfa, dil) ?? trYolu)}>
+  {enYolu && (
+    <>
+      <link rel="alternate" hreflang="tr" href={tamAdres(trYolu)}>
+      <link rel="alternate" hreflang="en" href={tamAdres(enYolu)}>
+    </>
+  )}
+  <link rel="icon" href={dosya('assets/img/favicon.ico')} sizes="any">
+  <link rel="icon" type="image/svg+xml" href={dosya('assets/img/amblem.svg')}>
+  <link rel="apple-touch-icon" href={dosya('assets/img/apple-touch-icon.png')}>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+  <Header sayfa={sayfa} />
+  <main>
+    <slot />
+  </main>
+  <Footer />
+  <script>
+    import '../scripts/site.js';
+  </script>
+</body>
+</html>

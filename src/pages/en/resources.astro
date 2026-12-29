@@ -1,0 +1,40 @@
+---
+import Sayfa from '../../layouts/Sayfa.astro';
+import { veri } from '../../i18n/icerik';
+
+const baglantilar = await veri('baglantilar', 'en');
+const bolumler = await veri('bolumler', 'en');
+---
+
+<Sayfa
+  sayfa="kaynaklar"
+  baslik="Resources"
+  aciklama="24 undergraduate statistics programmes in Türkiye and Northern Cyprus, with links to TurkStat, Eurostat and the Official Statistics Portal."
+>
+  <div class="sar">
+    <h1>Resources</h1>
+    <div class="iki">
+      <section>
+        <table class="yigin">
+          <caption>Undergraduate statistics programmes in Türkiye and Northern Cyprus (most websites are in Turkish)</caption>
+          <thead><tr><th>University</th><th>Department</th></tr></thead>
+          <tbody>
+            {bolumler.maddeler.map((b) => (
+              <tr><td><a href={b.adres} target="_blank" rel="noopener">{b.universite}</a></td><td>{b.bolum}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </section>
+      <div class="yan">
+        <section>
+          <h2>Official statistics and publications</h2>
+          <ul>
+            {baglantilar.maddeler.map((b) => (
+              <li><a href={b.adres} target="_blank" rel="noopener">{b.ad}</a><br><span class="soluk">{b.aciklama}</span></li>
+            ))}
+          </ul>
+        </section>
+      </div>
+    </div>
+  </div>
+</Sayfa>
