@@ -1,0 +1,20 @@
+---
+import { tekVeri } from '../i18n/icerik';
+import type { Dil } from '../i18n';
+
+const dil = (Astro.currentLocale ?? 'tr') as Dil;
+const { arsiv } = await tekVeri('dergi');
+const t = { tr: { yil: 'Yıl', sayi: 'Cilt (sayı)' }, en: { yil: 'Year', sayi: 'Volume (issue)' } }[dil];
+---
+
+<table class="arsiv">
+  <thead><tr><th class="dar">{t.yil}</th><th>{t.sayi}</th></tr></thead>
+  <tbody>
+    {arsiv.map((y) => (
+      <tr>
+        <td>{y.yil}</td>
+        <td>{y.sayilar.map((s) => <><a href={`https://dergipark.org.tr/${dil}/pub/ijtsa/issue/${s.no}`} target="_blank" rel="noopener">{s.ad}</a> </>)}</td>
+      </tr>
+    ))}
+  </tbody>
+</table>

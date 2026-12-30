@@ -1,0 +1,77 @@
+---
+import Sayfa from '../layouts/Sayfa.astro';
+import Kurul from '../components/Kurul.astro';
+import { tekVeri, veri } from '../i18n/icerik';
+import { baglanti } from '../i18n';
+
+const kurullar = await veri('kurullar');
+const { maddeler } = await tekVeri('tuzuk');
+const kucult = (s: string) =>
+  s.split(' ').map((k) => (k.length > 1 && k === k.toLocaleUpperCase('tr') ? k[0] + k.slice(1).toLocaleLowerCase('tr') : k)).join(' ');
+const kurucular = maddeler.flatMap((m) => m.bolum.flatMap((b) => b.kisiler ?? []));
+---
+
+<Sayfa
+  sayfa="hakkimizda"
+  baslik="Hakkımızda"
+  aciklama="Türk İstatistik Derneğinin tarihçesi, kurucuları, misyonu, vizyonu ve kurulları."
+>
+  <div class="sar iki">
+    <div>
+      <h1>Hakkımızda</h1>
+
+      <section class="bolum">
+        <h2>Tarihçe</h2>
+        <dl class="yillar">
+          <dt>1990</dt><dd>Bakanlar Kurulu, 3 Ekim'de İstatistik Derneğinin kurulmasına izin verdi.</dd>
+          <dt>1992</dt><dd>06.12.1992 tarihli ve 92/3875 sayılı Bakanlar Kurulu kararıyla ada "Türk" sözcüğü eklendi.</dd>
+          <dt>1998</dt><dd><a href={baglanti('dergi')}><em>İstatistik</em> dergisi</a> yayına başladı.</dd>
+          <dt>1999</dt><dd><a href={baglanti('etkinlikler')}>İstatistik kongrelerinin</a> ilki Belek'te yapıldı.</dd>
+          <dt>2010</dt><dd>Dernek, İstatistikçiler Derneğiyle birleşti.</dd>
+          <dt>2011</dt><dd>Kongreler uluslararası düzenlenmeye başladı.</dd>
+        </dl>
+      </section>
+
+      <section class="bolum">
+        <h2>Kurucular</h2>
+        <table class="yigin">
+          <caption class="not">Kuruluş tarihindeki görevleriyle, <a href={`${baglanti('tuzuk')}#madde-5`}>tüzüğün 5. maddesinden</a></caption>
+          <thead><tr><th>Ad</th><th>Görev</th></tr></thead>
+          <tbody>
+            {kurucular.map((k) => <tr><td class="nb">{kucult(k.ad)}</td><td>{k.gorev}</td></tr>)}
+          </tbody>
+        </table>
+      </section>
+
+      <section class="bolum metin-resmi">
+        <h2>Misyon</h2>
+        <p>Tüm bilim dalları ile uygulama alanlarında yer bulan ve karar süreçlerinin etkin bir parçası olan İstatistik Bilimi'nin, istatistikçiler dışında ehil olmayan ellerde kasıtlı veya kasıtsız olarak yanlı ve yanlış kullanımını engellemek adına; <strong>"İSTATİSTİKÇİSİZ İSTATİSTİK güvenilir değildir"</strong> gerçeğinin, toplumun tüm katmanlarında kabul görmesini sağlayacak bilinci oluşturmak.</p>
+      </section>
+
+      <section class="bolum metin-resmi">
+        <h2>Vizyon</h2>
+        <p>Bir ülkenin gelişme sürecinde nerede olduğunun en iyi göstergesi olan <strong>İSTATİSTİK BİLİNCİ</strong>'ni bireysel karardan toplumsal karar sürecinin zirvesine kadar taşımak; ulusal, uluslararası ve uluslarüstü dinamiklerde, doğru zamanda, doğru bilgi için mutlak norm olarak "istatistiği" bu zirveye yerleştirmektir.</p>
+      </section>
+    </div>
+
+    <aside class="yan">
+      <section class="kutu">
+        <dl>
+          <dt>Ad</dt><dd>Türk İstatistik Derneği (TİD)</dd>
+          <dt>İngilizce ad</dt><dd>Turkish Statistical Association</dd>
+          <dt>Kütük numarası</dt><dd>06-037-108</dd>
+        </dl>
+      </section>
+      <section>
+        <h2>Yönetim kurulu</h2>
+        {kurullar.yonetim.length > 0
+          ? <Kurul uyeler={kurullar.yonetim} />
+          : <p>Genel kurulun üç yıl için seçtiği dokuz asıl ve dokuz yedek üyeden oluşur.</p>}
+      </section>
+      <section>
+        <h2>Denetleme kurulu</h2>
+        <Kurul uyeler={kurullar.denetleme} />
+      </section>
+    </aside>
+  </div>
+</Sayfa>

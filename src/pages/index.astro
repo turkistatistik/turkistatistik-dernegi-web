@@ -1,0 +1,59 @@
+---
+import Sayfa from '../layouts/Sayfa.astro';
+import BrownHareketi from '../components/BrownHareketi.astro';
+import Etkinlikler from '../components/Etkinlikler.astro';
+import SonSayi from '../components/SonSayi.astro';
+import { etkinlikListesi, tekVeri } from '../i18n/icerik';
+import { baglanti } from '../i18n';
+
+const etkinlikler = (await etkinlikListesi()).slice(0, 4);
+const { sonSayi } = await tekVeri('dergi');
+---
+
+<Sayfa
+  sayfa="anasayfa"
+  aciklama="1990'da kurulan Türk İstatistik Derneği, 1999'dan beri istatistik kongreleri düzenleyen bilimsel meslek derneğidir."
+>
+  <div class="acilis">
+    <div class="sar">
+      <h1>İstatistikçisiz istatistik güvenilir değildir.</h1>
+      <p>1990'da kurulan <a href={baglanti('hakkimizda')}>Türk İstatistik Derneği</a>, istatistik ve olasılık alanında çalışanları bir araya getiren ve 1999'dan beri istatistik kongreleri düzenleyen bilimsel meslek derneğidir.</p>
+      <a class="dugme dugme--beyaz yalniz-telefon" href={baglanti('uyelik')}>Üye olun</a>
+    </div>
+  </div>
+
+  <section class="sar satir">
+    <div><h2>Son etkinlikler</h2></div>
+    <div>
+      <Etkinlikler etkinlikler={etkinlikler} oneCikar />
+      <p><a href={baglanti('etkinlikler')}>1999'dan bugüne kongreler</a></p>
+    </div>
+  </section>
+
+  <div class="serit">
+    <section class="sar satir">
+      <div><h2>Üyelik</h2></div>
+      <div>
+        <ul>
+          <li><a href="https://www.turkiye.gov.tr/icisleri-dernek-uyelik-basvurusu" target="_blank" rel="noopener"><span class="nb">e-Devlet'ten</span> başvuru</a></li>
+          <li><a href={baglanti('uyelik')}>Üyelik koşulları</a></li>
+          <li><a href={`${baglanti('uyelik')}#aidat`}>Aidat ve hesap bilgileri</a></li>
+          <li><a href={baglanti('tid-genc')}>Öğrenciler için TİD-Genç</a></li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+  <section class="sar satir">
+    <div>
+      <h2>Dergiden</h2>
+      <p class="soluk">Cilt {sonSayi.cilt}, sayı {sonSayi.sayi} ({sonSayi.tarih.tr})</p>
+    </div>
+    <div>
+      <SonSayi />
+      <p><a href={baglanti('dergi')}>Bütün sayılar</a></p>
+    </div>
+  </section>
+
+  <BrownHareketi />
+</Sayfa>

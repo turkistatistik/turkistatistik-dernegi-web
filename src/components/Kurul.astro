@@ -1,0 +1,6 @@
+---
+interface Props { uyeler: { ad: string; gorev?: string }[] }
+const { uyeler } = Astro.props;
+---
+
+<p>{uyeler.map((u, i) => <>{i > 0 && <br />}{u.gorev ? `${u.ad}, ${u.gorev}` : u.ad}</>)}</p>

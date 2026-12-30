@@ -1,0 +1,86 @@
+---
+import Sayfa from '../../layouts/Sayfa.astro';
+import Kurul from '../../components/Kurul.astro';
+import { veri } from '../../i18n/icerik';
+import { baglanti } from '../../i18n';
+
+const kurullar = await veri('kurullar', 'en');
+// Tüzüğün 5. maddesindeki sıra
+const kurucular = [
+  ['Fikri Akdeniz', 'Çukurova University'],
+  ['Mustafa Akgül', 'Bilkent University'],
+  ['Merih Celasun', 'Middle East Technical University'],
+  ['Haluk Cillov', 'Istanbul University (retired)'],
+  ['Uluğ Çapar', 'Bilkent University'],
+  ['Orhan Güvenen', 'President of the State Institute of Statistics; Bilkent University'],
+  ['Cevdet Koçak', 'Istanbul Technical University'],
+  ['Ceyhan İnal', 'Hacettepe University'],
+  ['Tosun Terzioğlu', 'Middle East Technical University'],
+  ['Yalçın Tuncer', 'Middle East Technical University'],
+];
+---
+
+<Sayfa
+  sayfa="hakkimizda"
+  baslik="About"
+  aciklama="History, founders, mission, vision and boards of the Turkish Statistical Association."
+>
+  <div class="sar iki">
+    <div>
+      <h1>About</h1>
+
+      <section class="bolum">
+        <h2>History</h2>
+        <dl class="yillar">
+          <dt>1990</dt><dd>On 3 October the Council of Ministers gave permission for İstatistik Derneği (Statistical Association) to be founded.</dd>
+          <dt>1992</dt><dd>The word "Türk" (Turkish) was added to the name by Council of Ministers Decree No. 92/3875 of 6 December 1992.</dd>
+          <dt>1998</dt><dd>The journal <a href={baglanti('dergi', 'en')}><em>İstatistik</em></a> began publication.</dd>
+          <dt>1999</dt><dd>The first of the <a href={baglanti('etkinlikler', 'en')}>statistics congresses</a> was held in Belek, Antalya.</dd>
+          <dt>2010</dt><dd>The association merged with İstatistikçiler Derneği (Statisticians' Association).</dd>
+          <dt>2011</dt><dd>The congresses became international.</dd>
+        </dl>
+      </section>
+
+      <section class="bolum">
+        <h2>Founders</h2>
+        <table class="yigin">
+          <caption class="not">With their positions at the time, from Article 5 of the statutes</caption>
+          <thead><tr><th>Name</th><th>Position</th></tr></thead>
+          <tbody>
+            {kurucular.map(([ad, kurum]) => <tr><td class="nb">Prof. {ad}</td><td>{kurum}</td></tr>)}
+          </tbody>
+        </table>
+      </section>
+
+      <section class="bolum metin-resmi">
+        <h2>Mission</h2>
+        <p>Statistics has a place in every branch of science and every field of application, and is an active part of decision-making. Our mission is to prevent its biased or incorrect use, deliberate or not, in the hands of unqualified people who are not statisticians, by building the awareness that will lead every level of society to accept that <strong>"STATISTICS WITHOUT STATISTICIANS is not reliable"</strong>.</p>
+      </section>
+
+      <section class="bolum metin-resmi">
+        <h2>Vision</h2>
+        <p>To carry <strong>STATISTICAL AWARENESS</strong>, the best indicator of where a country stands in its development, from individual decisions to the highest level of public decision-making; and to establish "statistics" at that level as the absolute norm for the right information at the right time, in national, international and supranational dynamics.</p>
+      </section>
+    </div>
+
+    <aside class="yan">
+      <section class="kutu">
+        <dl>
+          <dt>Name</dt><dd>Turkish Statistical Association (TSA)</dd>
+          <dt>Name in Turkish</dt><dd>Türk İstatistik Derneği (TİD)</dd>
+          <dt>Registration number</dt><dd>06-037-108</dd>
+        </dl>
+      </section>
+      <section>
+        <h2>Board of Directors</h2>
+        {kurullar.yonetim.length > 0
+          ? <Kurul uyeler={kurullar.yonetim} />
+          : <p>Nine full and nine substitute members, elected by the General Assembly for three years.</p>}
+      </section>
+      <section>
+        <h2>Board of Auditors</h2>
+        <Kurul uyeler={kurullar.denetleme} />
+      </section>
+    </aside>
+  </div>
+</Sayfa>

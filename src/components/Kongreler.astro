@@ -1,0 +1,19 @@
+---
+import { tekVeri } from '../i18n/icerik';
+import type { Dil } from '../i18n';
+
+const dil = (Astro.currentLocale ?? 'tr') as Dil;
+const { maddeler } = await tekVeri('kongreler');
+const t = {
+  tr: { baslik: 'İstatistik kongreleri, 1999’dan bugüne', no: 'Kongre', tarih: 'Tarih', yer: 'Yer', sira: (n: number) => `${n}.` },
+  en: { baslik: 'Statistics congresses since 1999', no: 'Congress', tarih: 'Date', yer: 'Place', sira: (n: number) => `${n}` },
+}[dil];
+---
+
+<table>
+  <caption>{t.baslik}</caption>
+  <thead><tr><th class="dar">{t.no}</th><th>{t.tarih}</th><th>{t.yer}</th></tr></thead>
+  <tbody>
+    {maddeler.map((k) => <tr><td>{t.sira(k.no)}</td><td>{k.tarih[dil]}</td><td>{k.yer}</td></tr>)}
+  </tbody>
+</table>

@@ -1,0 +1,55 @@
+---
+import Sayfa from '../layouts/Sayfa.astro';
+import HesapBilgileri from '../components/HesapBilgileri.astro';
+import { tekVeri } from '../i18n/icerik';
+import { baglanti } from '../i18n';
+
+const { eposta } = await tekVeri('iletisim');
+const tuzuk = baglanti('tuzuk');
+---
+
+<Sayfa
+  sayfa="uyelik"
+  baslik="Üyelik"
+  aciklama="Türk İstatistik Derneğine üyelik koşulları, e-Devlet'ten başvuru, aidat ve hesap bilgileri."
+>
+  <div class="sar">
+    <h1>Üyelik</h1>
+
+    <section class="bolum">
+      <h2>Üyelik türleri</h2>
+      <table class="yigin">
+        <thead><tr><th class="dar">Üyelik</th><th>Kimler olabilir</th><th>Nasıl olunur</th></tr></thead>
+        <tbody>
+          <tr>
+            <th class="nb">Asli üye</th>
+            <td>Medeni haklara sahip ve 18 yaşını bitirmiş olup istatistik ya da olasılık dalında yükseköğrenim görenler ile fen, mühendislik, beşerî, idari ya da sosyal bilimlerden mezun olup mesleği gereği istatistik kullananlar</td>
+            <td>Başvurular, <a href={`${tuzuk}#madde-7`}>tüzüğün 7. maddesine</a> göre yönetim kurulunca en geç 30 gün içinde karara bağlanır.</td>
+          </tr>
+          <tr>
+            <th class="nb">Aday üye</th>
+            <td>Lisans öğrencileri</td>
+            <td><a href="https://docs.google.com/forms/d/e/1FAIpQLScHIO3HM0YAOfz4iB1qPuh_tJzHokOAtBN_eyUJ4E0syJ0twg/viewform" target="_blank" rel="noopener">Aday üyelik formunu</a> dolduranların asli üyelik başvurusu, mezun olduklarında başlatılır.</td>
+          </tr>
+          <tr>
+            <th class="nb">Fahri üye</th>
+            <td>Derneğe maddi ya da manevi destek veren ve derneğin amaçları doğrultusunda çaba gösterenler</td>
+            <td>Oy hakkı olmayan fahri üyeler, <a href={`${tuzuk}#madde-8`}>tüzüğün 8. maddesine</a> göre yönetim kurulunun önerisi ve genel kurulun kabulüyle seçilir.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="bolum">
+      <h2>Asli üyelik başvurusu</h2>
+      <p>Asli üyelik başvuruları <span class="nb">e-Devlet'teki</span> "Dernek Üyelik Başvurusu" hizmetinden yapılır. <span class="nb">e-Devlet</span> şifresi tek başına yeterli olmadığından <span class="nb">e-İmzanızın</span> ya da mobil imzanızın olması gerekir.</p>
+      <a class="dugme" href="https://www.turkiye.gov.tr/icisleri-dernek-uyelik-basvurusu" target="_blank" rel="noopener">e-Devlet başvurusu</a>
+    </section>
+
+    <section class="bolum" id="aidat">
+      <h2>Aidat</h2>
+      <p>Genel kurulun belirlediği aidatın güncel tutarını {eposta} adresine yazarak öğrenebilir, ödeme dekontunuzu da aynı adrese gönderebilirsiniz.</p>
+      <HesapBilgileri />
+    </section>
+  </div>
+</Sayfa>
