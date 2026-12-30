@@ -1,6 +1,5 @@
 ---
 import Sayfa from '../layouts/Sayfa.astro';
-import BrownHareketi from '../components/BrownHareketi.astro';
 import Etkinlikler from '../components/Etkinlikler.astro';
 import SonSayi from '../components/SonSayi.astro';
 import { etkinlikListesi, tekVeri } from '../i18n/icerik';
@@ -54,6 +53,4 @@ const { sonSayi } = await tekVeri('dergi');
       <p><a href={baglanti('dergi')}>Bütün sayılar</a></p>
     </div>
   </section>
-
-  <BrownHareketi />
 </Sayfa>
