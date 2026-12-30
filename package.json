@@ -8,12 +8,18 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro check && astro build",
+    "build": "astro check && astro build && node araclar/denetle.mjs",
+    "denetle": "node araclar/denetle.mjs",
+    "dis-baglantilar": "node araclar/dis-baglantilar.mjs",
     "preview": "astro preview"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",
     "astro": "^7.5.4",
     "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "yaml": "^2.9.1"
   }
 }

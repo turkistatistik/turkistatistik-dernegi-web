@@ -1,13 +1,17 @@
 ---
+import { existsSync } from 'node:fs';
 import { dosya as adres, type Dil } from '../i18n';
 
 interface Props {
-  /** public/assets/belgeler/ içindeki dosyanın adı */
+  /** public/assets/belgeler/ içindeki dosyanın adı. Dosya konunca yer tutucu kendiliğinden bağlantıya döner. */
   dosya: string;
   ad: string;
 }
 const { dosya, ad } = Astro.props;
 const dil = (Astro.currentLocale ?? 'tr') as Dil;
+const var_ = existsSync(`public/assets/belgeler/${dosya}`);
 ---
 
-<a class="form-pdf" href={adres(`assets/belgeler/${dosya}`)}>{ad} ({dil === 'tr' ? 'PDF' : 'PDF, in Turkish'})</a>
+{var_
+  ? <a class="form-pdf" href={adres(`assets/belgeler/${dosya}`)}>{ad} ({dil === 'tr' ? 'PDF' : 'PDF, in Turkish'})</a>
+  : <span class="form-pdf soluk">{ad} (PDF), {dil === 'tr' ? 'yakında' : 'coming soon'}</span>}

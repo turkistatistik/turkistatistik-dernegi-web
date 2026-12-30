@@ -1,0 +1,54 @@
+---
+import { veri } from '../i18n/icerik';
+import { baglanti, dosya, type Dil } from '../i18n';
+import cevirPdf from '../content/tuzuk-pdf.json';
+
+const dil = (Astro.currentLocale ?? 'tr') as Dil;
+const { maddeler } = await veri('tuzuk', dil);
+const t = {
+  tr: { baslik: 'Türk İstatistik Derneği Tüzüğü', nav: 'Tüzük maddeleri', madde: 'Madde', ad: 'Unvanı, Adı Soyadı', gorev: 'Mesleği' },
+  en: { baslik: 'Statutes of the Turkish Statistical Association', nav: 'Articles of the statutes', madde: 'Article', ad: 'Title and name', gorev: 'Profession' },
+}[dil];
+---
+
+<div class="sar">
+  <div class="giris">
+    <h1>{t.baslik}</h1>
+    {dil === 'tr' ? (
+      <p><a href={dosya('assets/belgeler/tid-tuzuk.pdf')}>Tüzüğü PDF olarak indirin</a> <span class="soluk">(14 sayfa)</span></p>
+    ) : (
+      <>
+        <p><a href={dosya('assets/belgeler/tid-tuzuk-en.pdf')}>Download the translation as a PDF</a> <span class="soluk">({cevirPdf.sayfa} pages)</span></p>
+        <p class="kutu ceviri-notu">This is an unofficial translation provided for information. In case of any discrepancy, the <a href={baglanti('tuzuk', 'tr')} hreflang="tr">Turkish text</a> prevails.</p>
+      </>
+    )}
+  </div>
+  <div class="tuzuk">
+    <nav class="icindekiler" aria-label={t.nav}>
+      <ol>
+        {maddeler.map((m) => <li><a href={`#madde-${m.no}`}><span>{m.no}</span><span>{m.baslik}</span></a></li>)}
+      </ol>
+    </nav>
+    <div>
+      {maddeler.map((m) => (
+        <section class="madde" id={`madde-${m.no}`}>
+          <h2><span>{t.madde} {m.no}</span> {m.baslik}</h2>
+          {m.bolum.map((b) => (
+            <>
+              {b.p && <p>{b.p}</p>}
+              {b.madde && <ul>{b.madde.map((x) => <li>{x}</li>)}</ul>}
+              {b.sayi && <ol>{b.sayi.map((x) => <li>{x}</li>)}</ol>}
+              {b.harf && <ol class="harf" start={b.ilk}>{b.harf.map((x) => <li>{x}</li>)}</ol>}
+              {b.kisiler && (
+                <table class="yigin">
+                  <thead><tr><th>{t.ad}</th><th>{t.gorev}</th></tr></thead>
+                  <tbody>{b.kisiler.map((k) => <tr><td>{k.ad}</td><td>{k.gorev}</td></tr>)}</tbody>
+                </table>
+              )}
+            </>
+          ))}
+        </section>
+      ))}
+    </div>
+  </div>
+</div>

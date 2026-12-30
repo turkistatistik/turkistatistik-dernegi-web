@@ -1,0 +1,317 @@
+# Unofficial English translation of the statutes. The Turkish text (src/content/tr/tuzuk.yaml) prevails.
+# Türkçesiyle aynı sırada ve yapıda tutulur; derleme bunu denetler.
+maddeler:
+  - no: 1
+    baslik: "Name"
+    bolum:
+      - p: "The name of the Association is “Türk İstatistik Derneği” (Turkish Statistical Association)."
+      - p: "Permission to found “İstatistik Derneği” (Statistical Association), with its headquarters in Ankara, was granted by the Council of Ministers on 3/10/1990 under the Associations Act, upon letter No. 245707 of the Ministry of the Interior dated 24/9/1990, which was based on the opinion of the Ministry of Foreign Affairs."
+      - p: "By Council of Ministers Decree No. 92/3875 of 06/12/1992, the word “Türk” (Turkish) was added to the beginning of the name “İstatistik Derneği”, which thus became “Türk İstatistik Derneği”."
+  - no: 2
+    baslik: "Headquarters"
+    bolum:
+      - p: "The headquarters of the Association are in Ankara. It may also open representative offices in provinces throughout the country. The Association shall not open branches."
+  - no: 3
+    baslik: "Aims"
+    bolum:
+      - p: "The aims of the Association are:"
+      - madde:
+          - "To ensure the development and advancement of the disciplines of statistics and probability and their wider use within the country,"
+          - "To work to increase the contribution of the disciplines of statistics and probability, and of statisticians, in economic, social and technological fields in our country,"
+          - "To take initiatives that increase the attractiveness, effectiveness, level and efficiency of the teaching of statistics and probability in secondary and higher education,"
+          - "To ensure professional solidarity among those working in statistics and probability,"
+          - "To cooperate with associations founded for similar aims and with national and international organisations that compile statistics, and to join such organisations,"
+          - "To work towards the formation of a public opinion in the country that will appreciate work in statistics and probability,"
+          - "To encourage research in statistics and probability,"
+          - "To create unity in the field of practice,"
+          - "To operate abroad where necessary, within the framework of the Associations Act No. 5253 and the Turkish Civil Code No. 4721, for the purpose of international association or cooperation in order to follow developments in statistics closely,"
+          - "To ensure unity and solidarity among statisticians, to carry out scientific research and publishing in order to solve the problems of the profession and ensure professional development, and to defend their rights in line with the interests of the country. It is a fundamental strategy that the interaction of Turkish statistics with world statistics should reach the highest goals."
+          - "To carry out research and studies at national and international level on subjects related to statistics and probability, and to organise educational, promotional, research and similar activities that inform, educate and develop statisticians and society, such as courses, seminars, conferences, congresses, fairs, workshops, webinars and panels,"
+          - "To be a party to administrative and judicial disputes that may arise in matters concerning the Association and its members, to bring actions and to join actions that have been brought,"
+          - "To establish and operate economic, commercial and industrial enterprises in order to obtain the income needed to achieve the aims of the statutes,"
+          - "Where considered necessary to achieve the aims, to establish foundations in the country and abroad, to establish federations, to form platforms or to join an existing federation or platform, and to establish, with the necessary permission, facilities that associations may establish,"
+          - "To establish and operate a publishing house in order to print and distribute books, journals, cassettes, CDs, brochures, congress proceedings and all similar written and digital documents, in accordance with the laws on the press and publishing,"
+          - "To carry out fund-raising activities, provided that the necessary permissions are obtained, and to accept donations from within the country and abroad,"
+          - "To open representative offices where considered necessary."
+          - "By virtue of its aims, the Association is an organisation that works for the public benefit. In keeping with this character, all the work and activities of the Association are conducted so as to provide public benefit, and the income of the Association, apart from compulsory expenses, is used and spent entirely for aims and activities consistent with the public benefit. The necessary applications and procedures are carried out for the Association to be recognised as an “association working for the public benefit”."
+  - no: 4
+    baslik: "Manner and Subjects of Work"
+    bolum:
+      - p: "The Association works to achieve these aims by applying the methods considered necessary by its General Assembly or Board of Directors within the framework of the legislation in force, primarily by organising scientific meetings, conferences, seminars, symposia and competitions; by opening exhibitions and libraries; by establishing data banks and network systems; and by publishing books, journals and bulletins."
+  - no: 5
+    baslik: "Founders"
+    bolum:
+      - p: "The founders of the Association are:"
+      - kisiler:
+          - ad: "Prof. Dr. Fikri AKDENİZ"
+            gorev: "Faculty member, Çukurova University"
+          - ad: "Prof. Dr. Mustafa AKGÜL"
+            gorev: "Faculty member, Bilkent University"
+          - ad: "Prof. Dr. Merih CELASUN"
+            gorev: "Faculty member, Middle East Technical University"
+          - ad: "Prof. Dr. Haluk CİLLOV"
+            gorev: "Retired faculty member, Istanbul University"
+          - ad: "Prof. Dr. Uluğ ÇAPAR"
+            gorev: "Faculty member, Bilkent University"
+          - ad: "Prof. Dr. Orhan GÜVENEN"
+            gorev: "President of the State Institute of Statistics; faculty member, Bilkent University"
+          - ad: "Prof. Dr. Cevdet KOÇAK"
+            gorev: "Faculty member, Istanbul Technical University"
+          - ad: "Prof. Dr. Ceyhan İNAL"
+            gorev: "Faculty member, Hacettepe University"
+          - ad: "Prof. Dr. Tosun TERZİOĞLU"
+            gorev: "Faculty member, Middle East Technical University"
+          - ad: "Prof. Dr. Yalçın TUNCER"
+            gorev: "Faculty member, Middle East Technical University"
+  - no: 6
+    baslik: "Membership"
+    bolum:
+      - p: "The Association has two kinds of member: full and honorary."
+  - no: 7
+    baslik: "Full Membership"
+    bolum:
+      - p: "The conditions for full membership, the circumstances that prevent membership and the manner of admission are set out below."
+      - madde:
+          - "The conditions for admission of full members to the Association are:"
+      - sayi:
+          - "To have civil rights and to have completed the age of 18,"
+          - "To have received higher education in statistics or probability, or to hold at least a bachelor’s degree in science, engineering, the humanities, administrative or social sciences and to use statistics as a requirement of one’s profession,"
+          - "To complete, sign and submit the membership form of the Association. (Those who sign and submit this form are deemed to have accepted the provisions of the statutes and all the internal regulations of the Association.)"
+      - madde:
+          - "Membership becomes final upon a decision of admission taken by the Board of Directors after examination. A decision is taken on a written application within thirty days at most from the date on which it reaches the Association, and the result is notified to the applicant in writing."
+          - "The following may not become full members, even if they have been pardoned:"
+      - sayi:
+          - "Those convicted of an infamous offence such as embezzlement, misappropriation, extortion by a public official, bribery, theft, fraud, forgery, breach of trust or fraudulent bankruptcy, of smuggling offences relating to use and consumption, or of rigging official tenders, purchases or sales,"
+          - "Those convicted of one of the offences set out in Chapter 4 of Part 4 of the Turkish Criminal Code, or of publicly inciting the commission of these offences."
+          - "Those convicted of the offence, set out in Article 216 of the Turkish Criminal Code, of openly inciting the public to hatred and hostility on the basis of differences of class, race, language, sect or region, or of one of the offences of counterfeiting set out in Articles 197 et seq. of the same Code."
+  - no: 8
+    baslik: "Honorary Membership"
+    bolum:
+      - p: "Honorary members are elected, on the proposal of the Board of Directors and with the acceptance of the General Assembly, from among persons who fall outside the scope of paragraph (c) of Article 7 and who give material or moral support to the Association and work in line with its aims."
+  - no: 9
+    baslik: "Membership Fee"
+    bolum:
+      - p: "The membership fee is set by the General Assembly. Honorary members may pay a fee if they wish."
+  - no: 10
+    baslik: "Right of Membership"
+    bolum:
+      - p: "No one may be compelled to become or to remain a member of the Association."
+      - p: "Members have equal rights. Honorary members have no right to vote."
+      - p: "Each member entitled to attend the General Assembly has one vote, which they cast in person."
+  - no: 11
+    baslik: "Termination of Membership"
+    bolum:
+      - p: "Membership of the Association ends by withdrawal or by expulsion."
+      - harf:
+          - "Withdrawal from membership: Every member has the right to resign from the Association. This right is exercised by applying in writing to the Board of Directors of the Association."
+        ilk: 1
+      - p: "Members who resign are obliged to pay their membership fees for the period up to the date of their resignation."
+      - p: "Those who have resigned in this way and wish to rejoin the Association may be admitted with their former membership number, provided that they pay in a single advance payment the accumulated fees for the period since the date on which they left."
+      - harf:
+          - "Expulsion from membership: The membership of those who are shown by documents to have lost the qualifications for membership for reasons set out in the relevant articles of the Associations Act and the statutes of the Association, or who, without reason or excuse, fail to pay two years’ membership fees despite a written warning, is terminated by a decision of the Board of Directors."
+        ilk: 2
+      - p: "A member who leaves or is expelled from the Association is obliged to return any information and documents belonging to the Association. They may not claim any right to fees paid in advance."
+  - no: 12
+    baslik: "Organs of the Association"
+    bolum:
+      - p: "The Association has three organs:"
+      - harf:
+          - "The General Assembly,"
+          - "The Board of Directors,"
+          - "The Board of Auditors."
+        ilk: 1
+  - no: 13
+    baslik: "Composition, Duties and Powers of the General Assembly"
+    bolum:
+      - p: "The General Assembly is composed of the full members of the Association, and the following matters are discussed and decided by the General Assembly:"
+      - harf:
+          - "Election of the organs,"
+          - "Amendment of the statutes of the Association,"
+          - "Discussion of the reports of the Boards of Directors and Auditors and discharge of the Board of Directors,"
+          - "Discussion of the budget prepared by the Board of Directors and its adoption as it stands or as amended,"
+          - "International activity by the Association, and its joining as a member, or leaving, associations and organisations abroad,"
+          - "Dissolution of the Association,"
+          - "Performance of the duties and exercise of the powers assigned to the General Assembly by legislation or by the statutes."
+        ilk: 1
+  - no: 14
+    baslik: "Meetings of the General Assembly"
+    bolum:
+      - p: "The General Assembly holds ordinary and extraordinary meetings."
+      - harf:
+          - "The Ordinary General Assembly meets once every three years, in October, at the place of the headquarters or at a place determined by the Board of Directors, with members attending in person and/or electronically in accordance with the provisions of the relevant legislation."
+          - "The Extraordinary General Assembly meets where the Boards of Directors and Auditors consider it necessary or upon the written request of one fifth of the members of the Association. If the Board of Directors does not call the meeting within one month, the provisions of the relevant legislation apply."
+        ilk: 1
+  - no: 15
+    baslik: "Procedure for Calling the Meeting"
+    bolum:
+      - p: "The Board of Directors draws up the list of members entitled to attend the General Assembly under the statutes of the Association. The members who are to attend are called to the meeting at least 15 days in advance, by announcing the day, time, place and agenda in a daily newspaper or on the website of the Association, or by notifying them in writing, by email or by text message. The call also states the day on which the second meeting will be held if the meeting cannot take place for lack of a quorum. The time between the first and second meetings may not be less than seven days or more than sixty days."
+      - p: "If the meeting is postponed for any reason other than the lack of a quorum, this is announced to the members, with the reasons for the postponement, in accordance with the procedure used to call the first meeting. The second meeting must be held within six months at the latest from the date of postponement. Members are called again to the second meeting according to the principles set out in paragraph 1."
+      - p: "A meeting of the General Assembly may not be postponed more than once."
+  - no: 16
+    baslik: "Quorum"
+    bolum:
+      - p: "The General Assembly meets with the attendance of one more than half of the members entitled to attend it under the statutes of the Association."
+      - p: "If a quorum is not reached at the first meeting, no majority is required at the second. However, the number of members attending this second meeting may not be less than twice the total number of full-strength members of the boards of auditors and directors of the Association."
+  - no: 17
+    baslik: "Meeting Procedure and Holding Meetings Electronically"
+    bolum:
+      - p: "Meetings of the General Assembly are held on the day and at the time and place stated in the announcement."
+      - madde:
+          - "Meeting procedure"
+      - p: "The General Assembly meets with the attendance of an absolute majority of the members entitled to attend, or of two thirds (2/3) of them for amendment of the statutes and dissolution of the Association; if the meeting is postponed for lack of a majority, no majority is required at the second meeting. However, the number of members attending this second meeting may not be less than twice the total number of full-strength members of the boards of auditors and directors of the Association."
+      - p: "The list of members entitled to attend the General Assembly is kept available at the place of the meeting. The identity documents, issued by official authorities, of members entering the place of the meeting are checked by members of the Board of Directors or by persons assigned by the Board. Members enter the place of the meeting after signing next to their names on the list drawn up by the Board of Directors."
+      - p: "If the quorum has been reached, this is recorded in minutes and the meeting is opened by the president of the Board of Directors or by a member of the Board assigned by the president. If the quorum is not reached, minutes are likewise drawn up by the Board of Directors."
+      - p: "After the opening, a presiding committee is formed to conduct the meeting by electing a chair and a sufficient number of clerks."
+      - p: "In votes for the election of the organs of the Association, members who vote must show their identity documents to the presiding committee and sign next to their names on the attendance list."
+      - p: "The chair of the presiding committee is responsible for conducting the meeting and ensuring its security."
+      - p: "Each member has one vote in the General Assembly; members must cast their votes in person."
+      - p: "The matters discussed and decisions taken at the meeting are recorded in minutes, which are signed jointly by the chair of the presiding committee and the clerks. At the end of the meeting, the minutes and other documents are handed over to the newly elected full members of the Board of Directors or to persons assigned by them."
+      - madde:
+          - "Holding meetings of the General Assembly and the Board of Directors electronically"
+      - p: "The Association may also hold meetings of the General Assembly and the Board of Directors electronically. The Association may hold such meetings through electronic systems considered suitable and approved by the Directorate General of Information Technologies of the relevant Ministry. The data processed in these systems are processed and stored in accordance with the relevant provisions of the Personal Data Protection Act No. 6698."
+      - p: "The method by which the General Assembly will be held is stated in the decision of the Board of Directors to hold it and in its announcement. Decisions of the Board of Directors taken electronically are kept electronically with their date and serial number, separately from the decision book of the Board of Directors kept in physical form."
+      - p: "All the procedures and principles in legislation and in these statutes for holding meetings of the General Assembly and the Board of Directors in person also apply to meetings held electronically. All information, documents and records relating to meetings held electronically are kept by the Association."
+      - p: "Members attending meetings of the General Assembly or the Board of Directors held electronically must log in to the system using a secure electronic signature or a two-factor authentication system."
+      - p: "It is ensured that the electronic systems used have the design, backup and legally compliant archiving capacity to allow all the procedures of meetings held in person, such as forming the presiding committee, voting, taking the floor and submitting motions, to be carried out electronically as well, and that they have the necessary network and system security against unauthorised access and attacks."
+  - no: 18
+    baslik: "Matters to Be Discussed at the Meeting"
+    bolum:
+      - p: "Only the matters on the agenda are discussed at the General Assembly. However, matters that at least one tenth of the members present at the meeting ask to be discussed must be placed on the agenda."
+  - no: 19
+    baslik: "Election Procedure"
+    bolum:
+      - p: "Elections at the General Assembly are subject to the following principles."
+      - harf:
+          - "The Boards of Directors and Auditors are elected separately and for three years."
+          - "Unless the General Assembly decides otherwise, elections of the Boards of Directors and Auditors are held by secret ballot and decisions on other matters are taken by open vote."
+        ilk: 1
+      - p: "Where the elections of the Boards of Directors and Auditors are held by secret ballot, a ballot box sealed by the Presiding Committee of the General Assembly is kept in the meeting hall for the envelopes. Votes are cast by placing them in identical envelopes sealed by the Presiding Committee and dropping the closed envelopes into the ballot box. Only voting lists, ballot papers and envelopes sealed by the Presiding Committee are valid. Voters cast their votes in secret; the votes are counted openly. Those assigned to count the votes record in minutes the number of votes given to the names on the lists or ballot papers taken from the boxes, also indicating the invalid ballot papers or lists."
+      - p: "Lots are drawn between those who receive equal votes, and the result is also shown in the minutes. Candidates who wish may introduce themselves to the General Assembly with the permission of its chair."
+  - no: 20
+    baslik: "Announcement and Notification of General Assembly Decisions and Election Results"
+    bolum:
+      - p: "The minutes of the General Assembly meeting are signed by the presiding committee and given to the elected Board of Directors together with the annexes on which the decisions are based, the records and the lists of scores. The decisions taken by the General Assembly are announced to the members and the public by posting them on the notice board in the hall of the headquarters of the Association or by publishing them electronically or in print."
+      - p: "Within forty-five days of the elections, the minutes of the General Assembly and their annexes, together with the completed General Assembly Results Notification Form (containing information such as the names, professions and nationalities of the full and substitute members of the Boards of Directors and Auditors), are signed by the President and submitted to the civil administrative authority of the place where the headquarters are located."
+  - no: 21
+    baslik: "Duties and Powers of the President"
+    bolum:
+      - p: "The President chairs the meetings of the Board of Directors and exercises the powers granted by the Associations Act and the principles of these statutes."
+      - p: "The President speaks on behalf of the Association in public and private institutions and organisations, and organises all the affairs and work of the Association. The President carries out the decisions taken by the Board of Directors."
+      - p: "The President may call the Board of Directors to a meeting at any time for urgent and important matters."
+      - p: "The President signs correspondence on behalf of the Association."
+      - p: "If the President permanently leaves office through death or for any other reason, the vice-president carries out the duties of president until the first meeting of the Board of Directors. At its first meeting, the Board of Directors elects one of its members as president by secret ballot."
+  - no: 22
+    baslik: "Composition, Duties and Powers of the Board of Directors"
+    bolum:
+      - p: "The composition, duties and powers of the Board of Directors are as follows:"
+      - harf:
+          - "Composition: The Board of Directors consists of eighteen members elected by the General Assembly; the nine who receive the most votes are full members and the remaining nine are substitute members. At its first meeting after the election, the Board of Directors allocates duties by a decision and determines the president, vice-president, secretary, treasurer and members."
+        ilk: 1
+      - p: "Vacancies in full membership arising from death, resignation, excuse or other necessity are filled by the president with substitute members in order of the number of votes they received."
+      - p: "The Board of Directors meets at least once every three months, on a day agreed among its members, with the attendance of one more than half of the total number of full members."
+      - p: "Decisions are taken by majority, but this majority may not be less than half of the total number of members of the board. Those who fail to attend two meetings without an excuse and despite a written call by registered letter are deemed to have withdrawn from membership of the Board of Directors."
+      - harf:
+          - "Duties and Powers:"
+        ilk: 2
+      - sayi:
+          - "It represents the Association and exercises this power through the president in accordance with Article 21 of the statutes."
+          - "It prepares the activity report for its own term and the budget for the coming term and submits them to the General Assembly."
+          - "It implements the decisions taken by the General Assembly."
+          - "It decides on requests for membership of the Association."
+          - "It works to collect membership fees and other income of the Association on time and to develop sources of income."
+          - "It ensures that the decisions of the General Assembly and the Board of Directors are duly recorded in the relevant decision book."
+          - "It manages expenses and expenditure in accordance with the budget approved by the General Assembly. Where necessary, it makes transfers between sections and items."
+          - "It sets up special commissions relating to the activities of the Association, as a rule of not fewer than three persons, but may assign fewer persons where necessary."
+          - "It performs the duties and exercises the powers provided for in general provisions, in law and in the statutes."
+  - no: 23
+    baslik: "Board of Auditors"
+    bolum:
+      - p: "The composition, duties and powers of the Board of Auditors are as follows:"
+      - harf:
+          - "Composition: The Board of Auditors is formed by six members, three full and three substitute, elected by the General Assembly from among the members entitled to serve on this board. Within five days of their election, the full members of the board elect one of their number as chair by secret ballot. If this is not possible, the member who received the most votes at the General Assembly acts as chair. The Board of Auditors holds its meetings at the headquarters of the Association every six months. A member who fails to attend meetings of the board twice, without an excuse and despite a written call by registered letter made by the chair of the board, is deemed to have withdrawn from office."
+          - "Duties and Powers:"
+        ilk: 1
+      - sayi:
+          - "It may audit the accounts of the Association at any time. It may apply to the president in writing for the suspension of transactions that it considers contrary to law or the provisions of the statutes."
+          - "It is obliged to carry out the necessary audit in accordance with the decision to be taken by the Board of Directors."
+          - "It carries out its audit duty according to the principles and procedures laid down in the statutes of the Association, at intervals not exceeding six months, and submits the results of the audit in a report to the Board of Directors and, when it meets, to the General Assembly."
+  - no: 24
+    baslik: "Closing of Accounts"
+    bolum:
+      - p: "Accounts are closed fifteen days before ordinary meetings of the General Assembly, and no money is withdrawn from banks except for urgent and compulsory matters."
+      - p: "In the period up to the meeting of the General Assembly, a sufficient reserve may be held in cash, in Turkish lira, in the safe of the Association to meet compulsory expenses and the expenditure of the General Assembly. Expenditure from this money is settled by the newly elected Board of Directors."
+  - no: 25
+    baslik: "Voting Procedure"
+    bolum:
+      - p: "Except where a secret ballot is provided for by law, by the statutes or by a decision taken at the meeting, votes are cast by a show of hands."
+  - no: 26
+    baslik: "Books to Be Kept"
+    bolum:
+      - p: "The Association keeps the following books on the operating account basis."
+      - sayi:
+          - "Decision Book: The decisions of the Board of Directors are entered in this book in order of date and number, and the decisions are signed by the members attending the meeting."
+          - "Membership Register: The identity details of those who join the Association as members and the dates on which they join and leave are entered in this book. The amounts of entrance and annual fees paid by members may be entered in this book."
+          - "Document Register: Incoming and outgoing documents are recorded in this book with their date and serial number. The originals of incoming documents and copies of outgoing documents are filed. Documents received or sent by email are kept as printouts."
+          - "Operating Account Book: The income received and expenses incurred on behalf of the Association are entered clearly and regularly in this book."
+      - p: "The books listed in this article that associations are obliged to keep must be certified by the Provincial Directorate for Relations with Civil Society or by a notary."
+      - p: "Books are kept according to the other procedures and principles set out in the Regulation on Associations."
+  - no: 27
+    baslik: "Sources of Income"
+    bolum:
+      - p: "The sources of income of the Association are:"
+      - sayi:
+          - "Membership fees paid and donations and contributions made by members."
+          - "All kinds of donations made to the Association, and support from public institutions and natural and legal persons."
+          - "Income from books, journals, publications and documentation printed by the Association."
+          - "Organisations to be received at the congresses, conferences and symposia held."
+          - "Borrowing: In order to carry out its activities, the Association may borrow from banks, its members and other private and legal persons by a decision of the Board of Directors. However, the amount borrowed may not exceed the total income of the previous year."
+  - no: 28
+    baslik: "Budget and Financial Balance Sheet"
+    bolum:
+      - p: "The financial balance sheets showing the annual income and expenses of the Association are prepared by the member of the Board of Directors responsible for accounts, as of the months in which the General Assembly meets, and submitted to the board."
+  - no: 29
+    baslik: "Establishment of Representative Offices"
+    bolum:
+      - p: "Türk İstatistik Derneği may open representative offices where considered necessary by a decision of the Board of Directors."
+  - no: 30
+    baslik: "Appointment, Duties and Powers of Representatives"
+    bolum:
+      - p: "Representative offices are established in places other than that of the headquarters of the Association."
+      - p: "It is a precondition that representatives live or work in the place or region where they will represent the Association."
+      - p: "By a decision of the Board of Directors of the Association, three persons, one as representative and two as deputy representatives, are assigned to represent the Association. The place or region (group of settlements) for which the representatives are responsible is also stated in the decision."
+      - p: "Those assigned as representatives notify the highest civil administrative authority of the place where they are assigned of the address of the representative office by a letter, with the decision of the Board of Directors attached."
+      - p: "Representatives maintain contact between the Association and the members living in the province or region for which they are responsible."
+      - p: "They organise meetings with members, give information about the activities of the Association and convey the requests of members to the Association."
+      - p: "They help new members to join the Association so that it can continue to develop. They keep the addresses and details of the members in their region."
+      - p: "No payment is made to representatives for their work. However, expenditure on activities is met by the Association (where approved by the Board of Directors)."
+      - p: "The Board of Directors supervises and monitors the work of representatives. It may remove them from office where it considers this necessary. It may assign new ones."
+      - p: "Representative offices are not represented at the General Assembly of the Association."
+  - no: 31
+    baslik: "Dissolution and Liquidation of the Association"
+    bolum:
+      - p: "The dissolution of the Association is decided by the General Assembly."
+      - p: "For the General Assembly to be able to decide on the dissolution of the Association, at least two thirds of the members of the Association entitled to attend the General Assembly must be present at the meeting."
+      - p: "If this majority is not reached at the first meeting, the number of members attending the second meeting may not be less than twice the total number of members of the boards of directors and auditors."
+      - p: "The decision on dissolution must be taken by a two-thirds majority of the members present at the meeting. The vote on dissolution at the General Assembly is held openly."
+      - p: "If dissolution is decided, a liquidation committee made up of the members of the last Board of Directors examines, following the decision, all the assets, debts, receivables, land registry and bank records and obligations of the Association and records them in minutes."
+      - p: "After receivables have been collected and debts paid, the remaining assets (if the General Assembly has not determined to whom they are to be given) are transferred to the association in the province of the Association that is closest to it in activity and has the most members."
+      - p: "Minutes are drawn up for all liquidation procedures. Liquidation is completed within three months. The civil administrative authority is notified within one week of the completion of the liquidation."
+      - p: "The books and other documents of the Association are kept by the last Board of Directors for five years after liquidation."
+  - no: 32
+    baslik: "Financial Rights of Members of the Organs"
+    bolum:
+      - p: "No attendance fee is paid to the President or to members who serve in the organs of the Association."
+      - p: "However, a payment determined by the board of directors is made to such persons for travel and compulsory expenses in respect of the meetings they attend and the official journeys they make. The provisions of this paragraph also apply to members of the special commissions set up."
+  - no: 33
+    baslik: "Advisory Board"
+    bolum:
+      - p: "The Statistics Advisory Board meets once a year to form opinions on matters such as making the activities of the Association effective and useful, developing statistics education, and protecting the rights and interests of members and obtaining new rights. It is made up of the heads of the statistics departments of universities or persons assigned to represent them, those members of the Board of Directors of the Association who take part, former presidents of the Board of Directors, members who have gained experience in certain activities, and other persons. The meeting is organised by the Board of Directors of the Association. The agenda is notified to those who will attend at least one week before the meeting."
+      - p: "After the meeting, a report containing the opinions is prepared and distributed to those who attended. Work is begun to put into practice those opinions and decisions considered necessary and useful."
+  - no: 34
+    baslik: "Working for the Public Benefit"
+    bolum:
+      - p: "By virtue of its aims set out in Article 3, the Association is an organisation that works for the public benefit. In keeping with this character, all the work and activities of the Association are conducted so as to provide public benefit, and the income of the Association, apart from compulsory expenses, is used and spent entirely for aims and activities consistent with the public benefit. The Board of Directors is authorised to make the necessary application for the Association to be recognised as an “association working for the public benefit”."
+  - no: 35
+    baslik: "Matters Not Provided For"
+    bolum:
+      - p: "In matters not specified in these statutes, the provisions of the Associations Act, the Turkish Civil Code, the Regulation on Associations issued with reference to these laws and other legislation apply."

@@ -17,9 +17,12 @@ Sık değişen bilgiler `src/content/` içinde, kod bilgisi gerektirmeyen dosyal
 | `tr/etkinlikler/*.md` | Etkinlikler, her biri ayrı dosya. En yeni dördü ana sayfada görünür, birincisi büyük başlıkla öne çıkar |
 | `tr/kurullar.yaml` | Yönetim ve denetleme kurulu üyeleri |
 | `tr/tuzuk.yaml` | Tüzüğün tam metni; PDF'i `public/assets/belgeler/tid-tuzuk.pdf` |
+| `en/tuzuk.yaml` | Tüzüğün resmî olmayan İngilizce çevirisi, Türkçesiyle aynı yapıda; PDF'i `tid-tuzuk-en.pdf` |
 | `kongreler.yaml` | 1999'dan beri istatistik kongreleri |
 | `dergi.yaml` | Derginin son sayısı ve arşivi (DergiPark numaralarıyla) |
 | `tr/bolumler.yaml` | Üniversitelerin istatistik bölümleri |
+| `sozluk.yaml` | İstatistik terimleri sözlüğü, iki dilde; PDF'leri `public/assets/belgeler/tid-sozluk.pdf` ve `tid-sozluk-en.pdf`, terimler değişince onlar da yeniden üretilir |
+| | Her terimin iki dilde kendi sayfası da bu dosyadan oluşur (`/sozluk/…`, `/en/glossary/…`). `sitemap.xml` ve `llms.txt` derlemede kendiliğinden güncellenir |
 | `tr/baglantilar.yaml` | Kaynaklar sayfasındaki bağlantılar |
 | `iletisim.yaml` | E-posta, sosyal medya, banka hesabı |
 
@@ -45,7 +48,18 @@ Sayfaların kendi metinleri `src/pages/`, ortak başlık ve alt bilgi `src/compo
 
 ## Başvuru formları
 Üyelik ve TİD-Genç sayfalarındaki belgeler `public/assets/belgeler/` içindedir: `asli-uyelik-formu.pdf`, `aday-uyelik-formu.pdf`,
-`uyelik-kvkk-aydinlatma-metni.pdf`. Yeni sürüm aynı adla üzerine yazılır.
+`uyelik-kvkk-aydinlatma-metni.pdf`. Yeni sürüm aynı adla üzerine yazılır. Yürütme Kurulu başvuru formunun PDF'i henüz yoktur,
+yerinde "yakında" yazar; `yurutme-kurulu-basvuru-formu.pdf` adıyla konunca kendiliğinden bağlantıya döner.
+
+## Otomatik denetimler
+`npm run build` siteyi derledikten sonra denetler (`araclar/denetle.mjs`). Hata bulursa derleme durur, site yayımlanmaz:
+- Site haritası sayfalarla birebir aynı mı, `robots.txt` ve `llms.txt` doğru mu
+- Kırık iç bağlantı, eksik başlık, açıklama veya görsel açıklaması var mı
+- Her sayfanın öbür dilde karşılığı var mı
+- Sözlükte yinelenen terim var mı, PDF'ler güncel mi
+
+GitHub bunu her PR'da çalıştırır (`.github/workflows/denetim.yml`). Pazartesi günleri dış bağlantılar da denenir;
+elle denemek için `npm run dis-baglantilar`.
 
 ## İngilizce sürüm
 Türkçe adresler aynı kalır, İngilizce sayfalar `/en/` altında yayımlanır. Bir sayfayı eklemek için:

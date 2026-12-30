@@ -1,22 +1,25 @@
 ---
 import Logo from './Logo.astro';
 import { tekVeri } from '../i18n/icerik';
-import { baglanti, metin, sayfaYolu, type Dil, type SayfaAdi } from '../i18n';
+import { baglanti, metin, type Dil, type SayfaAdi } from '../i18n';
 
-interface Props { sayfa: SayfaAdi }
-const { sayfa } = Astro.props;
+interface Props {
+  sayfa: SayfaAdi;
+  /** Sayfanın öbür dildeki adresi */
+  digerYol: string | null;
+}
+const { sayfa, digerYol } = Astro.props;
 const dil = (Astro.currentLocale ?? 'tr') as Dil;
 const t = metin[dil];
 const bilgi = await tekVeri('iletisim');
 const menu: SayfaAdi[] = ['anasayfa', 'hakkimizda', 'tuzuk', 'etkinlikler', 'dergi', 'uyelik', 'tid-genc', 'kaynaklar', 'iletisim'];
 const digerDil: Dil = dil === 'tr' ? 'en' : 'tr';
-const digerYol = sayfaYolu(sayfa, digerDil);
 ---
 
 <header>
   <div class="sar ust-satir">
     <a class:list={['logo', { 'logo--birim': sayfa === 'tid-genc' }]} href={baglanti('anasayfa', dil)}>
-      <Logo sayfa={sayfa} birimEsigi={408} />
+      <Logo sayfa={sayfa} yandaki={116} />
     </a>
     <div class="ust-sag">
       <a href={`mailto:${bilgi.eposta}`}>{bilgi.eposta}</a>

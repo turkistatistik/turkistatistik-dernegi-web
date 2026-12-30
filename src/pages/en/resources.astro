@@ -1,9 +1,11 @@
 ---
 import Sayfa from '../../layouts/Sayfa.astro';
 import { veri } from '../../i18n/icerik';
+import { baglanti } from '../../i18n';
 
 const baglantilar = await veri('baglantilar', 'en');
 const bolumler = await veri('bolumler', 'en');
+const icindekiler = [['sozluk', 'Glossary'], ['programlar', 'Undergraduate programmes'], ['resmi-istatistik', 'Official statistics and publications']];
 ---
 
 <Sayfa
@@ -13,22 +15,32 @@ const bolumler = await veri('bolumler', 'en');
 >
   <div class="sar">
     <h1>Resources</h1>
-    <div class="iki">
-      <section>
-        <table class="yigin">
-          <caption>Undergraduate statistics programmes in Türkiye and Northern Cyprus (most websites are in Turkish)</caption>
-          <thead><tr><th>University</th><th>Department</th></tr></thead>
-          <tbody>
-            {bolumler.maddeler.map((b) => (
-              <tr><td><a href={b.adres} target="_blank" rel="noopener">{b.universite}</a></td><td>{b.bolum}</td></tr>
-            ))}
-          </tbody>
-        </table>
-      </section>
-      <div class="yan">
-        <section>
+    <div class="tuzuk kaynaklar">
+      <nav class="icindekiler" aria-label="Contents">
+        <ol>
+          {icindekiler.map(([no, ad], i) => <li><a href={`#${no}`}><span>{i + 1}</span><span>{ad}</span></a></li>)}
+        </ol>
+      </nav>
+      <div>
+        <section class="bolum" id="sozluk">
+          <h2>Glossary</h2>
+          <p><a href={baglanti('sozluk', 'en')}>Glossary of statistical terms</a></p>
+        </section>
+        <section class="bolum" id="programlar">
+          <h2>Undergraduate programmes</h2>
+          <table class="yigin">
+            <caption class="not">Undergraduate statistics programmes in Türkiye and Northern Cyprus (most websites are in Turkish)</caption>
+            <thead><tr><th>University</th><th>Department</th></tr></thead>
+            <tbody>
+              {bolumler.maddeler.map((b) => (
+                <tr><td><a href={b.adres} target="_blank" rel="noopener">{b.universite}</a></td><td>{b.bolum}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+        <section class="bolum" id="resmi-istatistik">
           <h2>Official statistics and publications</h2>
-          <ul>
+          <ul class="duz">
             {baglantilar.maddeler.map((b) => (
               <li><a href={b.adres} target="_blank" rel="noopener">{b.ad}</a><br><span class="soluk">{b.aciklama}</span></li>
             ))}

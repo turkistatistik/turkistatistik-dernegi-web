@@ -43,7 +43,7 @@ const dergi = defineCollection({
 
 // Tüzük: her bölüm ya paragraf, ya liste, ya da kişi tablosu.
 const tuzuk = defineCollection({
-  loader: glob({ base: './src/content', pattern: 'tr/tuzuk.yaml' }),
+  loader: veri('tuzuk'),
   schema: z.object({
     maddeler: z.array(
       z.object({
@@ -84,6 +84,11 @@ const bolumler = defineCollection({
   }),
 });
 
+const sozluk = defineCollection({
+  loader: glob({ base: './src/content', pattern: 'sozluk.yaml' }),
+  schema: z.object({ maddeler: z.array(z.object({ ad: z.string(), en: z.string(), tanim: z.string(), tanimEn: z.string() })) }),
+});
+
 const iletisim = defineCollection({
   loader: glob({ base: './src/content', pattern: 'iletisim.yaml' }),
   schema: z.object({
@@ -95,4 +100,4 @@ const iletisim = defineCollection({
   }),
 });
 
-export const collections = { etkinlikler, kongreler, dergi, tuzuk, kurullar, baglantilar, bolumler, iletisim };
+export const collections = { etkinlikler, kongreler, dergi, tuzuk, kurullar, baglantilar, bolumler, sozluk, iletisim };

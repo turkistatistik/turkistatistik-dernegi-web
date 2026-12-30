@@ -9,14 +9,16 @@ interface Props {
   /** Sekmede görünen başlık; ana sayfada yazılmaz */
   baslik?: string;
   aciklama: string;
+  /** Menüde yeri olmayan alt sayfaların (sözlük terimleri) iki dildeki adresi */
+  yollar?: { tr: string; en: string };
 }
-const { sayfa, baslik, aciklama } = Astro.props;
+const { sayfa, baslik, aciklama, yollar } = Astro.props;
 const dil = (Astro.currentLocale ?? 'tr') as Dil;
 const tamBaslik = baslik ? `${baslik} | ${metin[dil].dernek}` : metin[dil].dernek;
 const tamAdres = (yol: string) => new URL(yol, Astro.site).href;
-const trYolu = sayfaYolu(sayfa, 'tr')!;
-const enYolu = sayfaYolu(sayfa, 'en');
-const sayfaAdresi = tamAdres(sayfaYolu(sayfa, dil) ?? trYolu);
+const trYolu = yollar?.tr ?? sayfaYolu(sayfa, 'tr')!;
+const enYolu = yollar?.en ?? sayfaYolu(sayfa, 'en');
+const sayfaAdresi = tamAdres((dil === 'en' && enYolu) || trYolu);
 ---
 
 <!DOCTYPE html>
@@ -52,7 +54,7 @@ const sayfaAdresi = tamAdres(sayfaYolu(sayfa, dil) ?? trYolu);
 </head>
 <body>
   <a class="atla" href="#icerik">{metin[dil].icerigeGec}</a>
-  <Header sayfa={sayfa} />
+  <Header sayfa={sayfa} digerYol={dil === 'tr' ? enYolu : trYolu} />
   <main id="icerik" tabindex="-1">
     <slot />
   </main>
