@@ -23,7 +23,7 @@ export const GET: APIRoute = async ({ site }) => {
     ],
     en: [
       ['hakkimizda', 'history, founders, mission, vision and boards'],
-      ['tuzuk', 'unofficial English summary of the statutes'],
+      ['tuzuk', 'unofficial English translation of the statutes; the Turkish text prevails'],
       ['etkinlikler', 'recent events and statistics congresses since 1999'],
       ['dergi', `İstatistik: Journal of the Turkish Statistical Association (ISSN ${issn}), latest issue and archive`],
       ['uyelik', 'types of membership, applications and dues'],

@@ -1,5 +1,6 @@
 ---
 import Sayfa from '../layouts/Sayfa.astro';
+import TerimGrafigi from './TerimGrafigi.astro';
 import { baglanti, type Dil } from '../i18n';
 import type { Terim } from '../i18n/sozluk';
 
@@ -31,14 +32,15 @@ const veri = {
   yollar={dil === 'tr' ? { tr: terim.yol, en: terim.digerYol } : { tr: terim.digerYol, en: terim.yol }}
 >
   <article class="sar terim-sayfasi">
-    <nav aria-label={t.yer}><a href={baglanti('sozluk', dil)}>{t.sozluk}</a></nav>
+    <nav class="yer" aria-label={t.yer}><a href={baglanti('sozluk', dil)}>{t.sozluk}</a></nav>
     <h1>{terim.ad}</h1>
     <p class="soluk">{t.diger}: <a href={terim.digerYol} lang={digerDil} hreflang={digerDil}>{terim.diger}</a></p>
     <p class="tanim">{terim.tanim}</p>
     {terim.ilgili.length > 0 && (
       <section class="bolum">
         <h2>{t.ilgili}</h2>
-        <ul class="duz">
+        <TerimGrafigi terim={terim} baslik={t.ilgili} />
+        <ul class="duz yalniz-dar">
           {terim.ilgili.map((i) => <li><a href={i.yol}>{i.ad}</a></li>)}
         </ul>
       </section>

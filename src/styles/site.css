@@ -103,8 +103,8 @@ h2 .soluk { font-weight: 400; }
   .menu .dil { display: block; }
 }
 
-/* Birim adlı logo en az 292 pikseldir; Logo.astro daha dar pencerede Dernek logosunu gösterir. */
-@media (min-width: 408px) and (max-width: 860px) { .logo--birim img { width: min(330px, calc(100vw - 116px)); } }
+/* Birim adlı logo en az 304, İngilizcesi 336 pikseldir; Logo.astro daha dar pencerede Dernek logosunu gösterir. */
+@media (min-width: 420px) and (max-width: 860px) { .logo.logo--birim img { width: min(350px, calc(100vw - 116px)); } }
 
 /* ---------- Koyu zeminler: motif sağ alt köşede, haritanın tamamı görünür ---------- */
 .acilis, .alt { background: var(--lacivert) url("/assets/img/motif-lacivert.svg") no-repeat right bottom; color: #fff; }
@@ -145,15 +145,6 @@ h1 + .bolum, h1 + .iki { margin-top: 40px; }
 .serit :focus-visible, .kutu :focus-visible { outline-color: var(--lacivert); }
 .serit ul { columns: 2; column-gap: 48px; margin: 0; }
 .serit li { break-inside: avoid; }
-
-/* Grafik: başlığın altında ölçü birimi, en altta kaynak */
-.sekil h2 { border-top: 1px solid var(--lacivert); padding-top: 13px; margin-bottom: 4px; }
-.sekil .birim, .sekil .eksen, figcaption { color: var(--gri); font-size: var(--boy-kucuk); }
-.sekil .cizim { position: relative; padding-left: 32px; }
-.sekil .cizim img { width: 100%; height: 230px; }
-.sekil .cizim span { position: absolute; left: 0; width: 20px; text-align: right; transform: translateY(-50%); }
-.sekil .zaman { display: flex; justify-content: space-between; margin: 2px 9.2% 0 32px; }
-figcaption { margin-top: 12px; }
 
 /* Etkinlikler */
 .etkinlikler { list-style: none; padding: 0; margin: 0 0 26px; }
@@ -209,6 +200,9 @@ h1 + .tuzuk { margin-top: 40px; }
 .madde ol.harf { list-style: lower-alpha; }
 .madde table { margin: 8px 0 4px; }
 
+/* Tüzük çevirisi */
+.giris .ceviri-notu { font-size: 1em; margin-top: 20px; width: fit-content; }
+
 /* Sözlük */
 .giris .derleyen { font-size: 1em; margin-top: 6px; }
 .sozluk-yan { position: sticky; top: 24px; }
@@ -230,12 +224,38 @@ h1 + .tuzuk { margin-top: 40px; }
 .terim dt span { margin-left: .5em; color: var(--gri); font-weight: 400; font-style: italic; }
 .terim dd { margin: 2px 0 0; }
 .terim-sayfasi { max-width: 808px; margin-left: max(0px, calc((100% - 1208px) / 2)); }
-.terim-sayfasi nav { margin-bottom: 22px; }
+.yer { margin-bottom: 22px; }
 .terim-sayfasi h1 { margin-bottom: 10px; }
 .terim-sayfasi .tanim { font-size: 1.15em; margin: 22px 0 0; }
 .terim:target { background: var(--acik); box-shadow: 0 0 0 10px var(--acik); }
 .terim:target dt span { color: var(--lacivert); }
 [hidden] { display: none !important; }
+
+/* İlişki grafikleri: yalnızca bilgisayar ekranında */
+.yalniz-dar { display: none; }
+.terim-grafigi { display: block; width: 100%; margin-top: 8px; font-size: 17px; }
+.terim-grafigi line { stroke: var(--mavi); stroke-width: 1; opacity: .45; }
+.terim-grafigi circle { fill: var(--mavi); }
+.terim-grafigi text { fill: var(--mavi); }
+.terim-grafigi a:hover text { fill: var(--lacivert); text-decoration: underline; }
+.terim-grafigi a:hover circle, .terim-grafigi .merkez { fill: var(--lacivert); }
+.terim-grafigi text.merkez { font-weight: 600; paint-order: stroke; stroke: #fff; stroke-width: 6px; stroke-linejoin: round; }
+.sozluk-grafigi { margin-top: 18px; }
+.sozluk-grafigi canvas { display: block; width: 100%; height: max(520px, calc(100vh - 200px)); margin-top: 16px; border: 1px solid var(--acik); cursor: grab; touch-action: none; }
+.grafik-arac { display: flex; align-items: center; gap: 10px; }
+.grafik-arac input { width: 260px; padding: 8px 12px; border: 1px solid var(--gri); border-radius: 0; font: inherit; }
+@media (max-width: 860px) {
+  .yalniz-dar { display: block; }
+  .yalniz-genis, .terim-grafigi, .sozluk-grafigi { display: none; }
+}
+
+/* Site haritası */
+.sutunlu { columns: 3; column-gap: 48px; }
+.sutunlu li { break-inside: avoid; }
+.harf-listesi summary { padding: 8px 0; color: var(--lacivert); font-weight: 600; cursor: pointer; }
+.harf-listesi summary .soluk { font-weight: 400; }
+.harf-listesi ul { margin: 4px 0 18px; }
+@media (max-width: 860px) { .sutunlu { columns: 1; } }
 
 /* Dergi */
 .makaleler { list-style: none; padding: 0; margin: 0; }
@@ -251,6 +271,10 @@ ul.duz { list-style: none; padding: 0; }
 /* Üyelik */
 .kopyala { background: none; border: 0; padding: 0; margin-left: 12px; font: inherit; color: var(--mavi); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 
+/* PDF başvuru formları */
+.form-pdf { display: inline-block; margin-top: 10px; }
+td .form-pdf { display: block; margin-top: 4px; }
+
 /* İletişim */
 .adresler { margin: 0; }
 .adresler dt { color: var(--gri); }
@@ -260,15 +284,16 @@ ul.duz { list-style: none; padding: 0; }
 .alt { background-size: var(--motif-alt) auto; min-height: 346px; padding: 56px 0 34px; font-size: .95em; }
 .alt a { color: #fff; text-decoration: none; }
 .alt a:hover { text-decoration: underline; }
-.alt-satir { display: grid; grid-template-columns: 300px 330px auto; gap: 32px 56px; justify-content: start; }
+.alt-satir { display: grid; grid-template-columns: minmax(300px, auto) 330px auto; gap: 32px 56px; justify-content: start; }
 .alt-logo img { width: 300px; }
+.alt-logo--birim img { width: 350px; }
 .alt ul { list-style: none; margin: 0; padding: 0; }
 .alt li { margin-bottom: 7px; }
 .alt-menu { columns: 2; }
 .alt .hak { margin: 52px 0 0; font-size: var(--boy-kucuk); }
 .alt .hak p { margin: 0 0 4px; }
 .alt .hak a { text-decoration: underline; }
-@media (max-width: 1100px) { .alt-satir { grid-template-columns: 300px auto; padding-right: 200px; } }
+@media (max-width: 1100px) { .alt-satir { grid-template-columns: minmax(300px, auto) auto; padding-right: 200px; } }
 
 @media (max-width: 860px) {
   main { padding: 32px 0 64px; }
@@ -283,12 +308,12 @@ ul.duz { list-style: none; padding: 0; }
   .satir > :last-child { border-top: 0; padding-top: 10px; }
   .serit .satir { padding-top: 36px; padding-bottom: 28px; }
   .serit ul { columns: 1; }
-  .sekil .cizim img { height: 170px; }
   .icindekiler { position: static; max-height: none; }
   .sozluk-yan { position: static; }
   .alt { padding: 40px 0 190px; }
   .alt-satir { grid-template-columns: minmax(0, 1fr); padding-right: 0; }
   .alt-logo img { width: min(300px, 100%); }
+  .alt-logo--birim img { width: min(350px, 100%); }
   .alt .hak { margin-top: 28px; }
 }
 @media (max-width: 560px) {

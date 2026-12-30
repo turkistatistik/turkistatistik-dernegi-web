@@ -1,0 +1,38 @@
+---
+import { baglanti, dosya, metin, type Dil, type SayfaAdi } from '../i18n';
+import { terimListesi } from '../i18n/sozluk';
+
+const dil = (Astro.currentLocale ?? 'tr') as Dil;
+const t = metin[dil];
+const sayfalar: SayfaAdi[] = ['anasayfa', 'hakkimizda', 'tuzuk', 'etkinlikler', 'dergi', 'uyelik', 'tid-genc', 'kaynaklar', 'iletisim'];
+const y = {
+  tr: { sayfalar: 'Sayfalar', sozluk: 'İstatistik terimleri sözlüğü', belgeler: 'Belgeler', tuzuk: 'Tüzük (PDF)', tuzukDosya: 'tid-tuzuk.pdf', pdf: 'Sözlük (PDF)', dosya: 'tid-sozluk.pdf' },
+  en: { sayfalar: 'Pages', sozluk: 'Glossary of statistical terms', belgeler: 'Documents', tuzuk: 'Statutes, unofficial translation (PDF)', tuzukDosya: 'tid-tuzuk-en.pdf', pdf: 'Glossary (PDF)', dosya: 'tid-sozluk-en.pdf' },
+}[dil];
+const terimler = await terimListesi(dil);
+const harfler = [...new Set(terimler.map((m) => m.harf))];
+---
+
+<div class="sar">
+  <h1>{t.sayfa['site-haritasi']}</h1>
+  <section class="bolum">
+    <h2>{y.sayfalar}</h2>
+    <ul class="duz sutunlu">{sayfalar.map((s) => <li><a href={baglanti(s, dil)}>{t.sayfa[s]}</a></li>)}</ul>
+  </section>
+  <section class="bolum">
+    <h2>{y.belgeler}</h2>
+    <ul class="duz">
+      <li><a href={dosya(`assets/belgeler/${y.tuzukDosya}`)}>{y.tuzuk}</a></li>
+      <li><a href={dosya(`assets/belgeler/${y.dosya}`)}>{y.pdf}</a></li>
+    </ul>
+  </section>
+  <section class="bolum">
+    <h2><a href={baglanti('sozluk', dil)}>{y.sozluk}</a></h2>
+    {harfler.map((h) => (
+      <details class="harf-listesi">
+        <summary>{h} <span class="soluk">({terimler.filter((m) => m.harf === h).length})</span></summary>
+        <ul class="duz sutunlu">{terimler.filter((m) => m.harf === h).map((m) => <li><a href={m.yol}>{m.ad}</a></li>)}</ul>
+      </details>
+    ))}
+  </section>
+</div>

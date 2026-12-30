@@ -5,14 +5,16 @@ interface Props {
   sayfa: SayfaAdi;
   /** Lacivert zemindeki beyaz sürüm */
   beyaz?: boolean;
-  /** Birim adlı logo bundan dar pencerede yerini Dernek logosuna bırakır; en küçük genişliği 292 pikseldir */
-  birimEsigi: number;
+  /** Logonun yanında kalan yer (piksel). Birim adlı logo en küçük genişliğine sığmayınca yerini Dernek logosuna bırakır */
+  yandaki: number;
 }
-const { sayfa, beyaz = false, birimEsigi } = Astro.props;
+const { sayfa, beyaz = false, yandaki } = Astro.props;
 const dil = (Astro.currentLocale ?? 'tr') as Dil;
 const t = metin[dil];
 const ad = (kok: string) => dosya(`assets/img/${kok}${beyaz ? '-beyaz' : ''}${dil === 'en' ? '-en' : ''}.svg`);
 const genislik = dil === 'en' ? 541 : 407;
+// Birim adlı logonun kitaptaki en küçük genişliği
+const birimEsigi = (dil === 'en' ? 336 : 304) + yandaki;
 ---
 
 {sayfa === 'tid-genc' ? (

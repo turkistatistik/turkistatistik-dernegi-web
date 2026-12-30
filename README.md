@@ -17,6 +17,7 @@ Sık değişen bilgiler `src/content/` içinde, kod bilgisi gerektirmeyen dosyal
 | `tr/etkinlikler/*.md` | Etkinlikler, her biri ayrı dosya. En yeni dördü ana sayfada görünür, birincisi büyük başlıkla öne çıkar |
 | `tr/kurullar.yaml` | Yönetim ve denetleme kurulu üyeleri |
 | `tr/tuzuk.yaml` | Tüzüğün tam metni; PDF'i `public/assets/belgeler/tid-tuzuk.pdf` |
+| `en/tuzuk.yaml` | Tüzüğün resmî olmayan İngilizce çevirisi, Türkçesiyle aynı yapıda; PDF'i `tid-tuzuk-en.pdf` |
 | `kongreler.yaml` | 1999'dan beri istatistik kongreleri |
 | `dergi.yaml` | Derginin son sayısı ve arşivi (DergiPark numaralarıyla) |
 | `tr/bolumler.yaml` | Üniversitelerin istatistik bölümleri |
@@ -44,6 +45,21 @@ Kısa açıklama.
 Sayfaların kendi metinleri `src/pages/`, ortak başlık ve alt bilgi `src/components/`, stiller
 `src/styles/site.css`, görseller `public/assets/img/` içindedir. Renkler, yazı boyutları ve motifin ölçüsü
 `site.css` dosyasının başındaki `:root` bölümünde tek yerde tanımlıdır.
+
+## Başvuru formları
+Üyelik ve TİD-Genç sayfalarındaki PDF formlar henüz yoktur, yerlerinde "yakında" yazar. Dosya `public/assets/belgeler/`
+içine şu adla konunca yer tutucu kendiliğinden bağlantıya döner: `asli-uyelik-formu.pdf`, `aday-uyelik-formu.pdf`,
+`yurutme-kurulu-basvuru-formu.pdf`.
+
+## Otomatik denetimler
+`npm run build` siteyi derledikten sonra denetler (`araclar/denetle.mjs`). Hata bulursa derleme durur, site yayımlanmaz:
+- Site haritası sayfalarla birebir aynı mı, `robots.txt` ve `llms.txt` doğru mu
+- Kırık iç bağlantı, eksik başlık, açıklama veya görsel açıklaması var mı
+- Her sayfanın öbür dilde karşılığı var mı
+- Sözlükte yinelenen terim var mı, PDF'ler güncel mi
+
+GitHub bunu her PR'da çalıştırır (`.github/workflows/denetim.yml`). Pazartesi günleri dış bağlantılar da denenir;
+elle denemek için `npm run dis-baglantilar`.
 
 ## İngilizce sürüm
 Türkçe adresler aynı kalır, İngilizce sayfalar `/en/` altında yayımlanır. Bir sayfayı eklemek için:

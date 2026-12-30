@@ -1,0 +1,47 @@
+---
+import { baglanti, type Dil } from '../i18n';
+import { terimListesi } from '../i18n/sozluk';
+import { yerlestir } from '../i18n/grafik';
+
+const dil = (Astro.currentLocale ?? 'tr') as Dil;
+const t = {
+  tr: { baslik: 'Terimlerin ilişki grafiği', sozluk: 'İstatistik terimleri sözlüğü', yer: 'Sayfanın yeri', ara: 'Terim bul', buyut: 'Yakınlaştır', kucult: 'Uzaklaştır', bastan: 'Tamamını göster', aciklama: 'Her nokta bir terim, her çizgi iki terim arasındaki ilişkidir. Bir noktanın üzerine gelince ilişkileri belirir, tıklayınca terimin sayfası açılır.', dar: 'Grafik bilgisayar ekranında görünür.', alt: 'Sözlükteki terimler ve aralarındaki ilişkiler' },
+  en: { baslik: 'Graph of related terms', sozluk: 'Glossary of statistical terms', yer: 'Breadcrumb', ara: 'Find a term', buyut: 'Zoom in', kucult: 'Zoom out', bastan: 'Show all', aciklama: 'Each point is a term and each line a relationship between two terms. Point at a term to see its relationships and click it to open its page.', dar: 'The graph is shown on computer screens.', alt: 'The terms in the glossary and the relationships between them' },
+}[dil];
+// Yerleşim iki dilde aynı olsun diye sıra Türkçe listeden alınır.
+const tr = await terimListesi('tr');
+const sira = new Map(tr.map((m, i) => [m.yol, i]));
+const ciftler = new Map<string, [number, number]>();
+tr.forEach((m, i) => m.ilgili.forEach((o) => {
+  const j = sira.get(o.yol)!;
+  const c: [number, number] = i < j ? [i, j] : [j, i];
+  ciftler.set(c.join('-'), c);
+}));
+const baglar = [...ciftler.values()];
+const yer = yerlestir(tr.length, baglar);
+const veri = {
+  n: tr.map((m, i) => [dil === 'tr' ? m.ad : m.diger, dil === 'tr' ? m.yol : m.digerYol, Math.round(yer[2 * i]! * 1000), Math.round(yer[2 * i + 1]! * 1000)]),
+  b: baglar.flat(),
+};
+---
+
+<div class="sar">
+  <nav class="yer" aria-label={t.yer}><a href={baglanti('sozluk', dil)}>{t.sozluk}</a></nav>
+  <h1>{t.baslik}</h1>
+  <p class="yalniz-dar">{t.dar}</p>
+  <div class="sozluk-grafigi">
+    <p>{t.aciklama}</p>
+    <div class="grafik-arac">
+      <label for="grafik-ara">{t.ara}</label>
+      <input id="grafik-ara" type="search" autocomplete="off" spellcheck="false">
+      <button type="button" class="dugme" data-olcek="1.5" aria-label={t.buyut}>+</button>
+      <button type="button" class="dugme" data-olcek="0.667" aria-label={t.kucult}>−</button>
+      <button type="button" class="dugme" data-olcek="0">{t.bastan}</button>
+    </div>
+    <canvas role="img" aria-label={t.alt}></canvas>
+  </div>
+</div>
+<script is:inline type="application/json" id="grafik-verisi" set:html={JSON.stringify(veri).replaceAll('<', '\\u003c')} />
+<script>
+  import '../scripts/sozluk-grafigi.js';
+</script>

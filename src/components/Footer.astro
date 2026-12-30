@@ -9,13 +9,13 @@ const { sayfa } = Astro.props;
 const dil = (Astro.currentLocale ?? 'tr') as Dil;
 const t = metin[dil];
 const bilgi = await tekVeri('iletisim');
-const menu: SayfaAdi[] = ['hakkimizda', 'tuzuk', 'etkinlikler', 'dergi', 'uyelik', 'tid-genc', 'kaynaklar', 'iletisim'];
+const menu: SayfaAdi[] = ['hakkimizda', 'tuzuk', 'etkinlikler', 'dergi', 'uyelik', 'tid-genc', 'kaynaklar', 'sozluk', 'iletisim', 'site-haritasi'];
 ---
 
 <footer class="alt">
   <div class="sar">
     <div class="alt-satir">
-      <div class="alt-logo"><Logo sayfa={sayfa} beyaz birimEsigi={348} /></div>
+      <div class:list={['alt-logo', { 'alt-logo--birim': sayfa === 'tid-genc' }]}><Logo sayfa={sayfa} beyaz yandaki={48} /></div>
       <ul class="alt-menu">
         {menu.map((ad) => <li><a href={baglanti(ad, dil)}>{t.sayfa[ad]}</a></li>)}
       </ul>

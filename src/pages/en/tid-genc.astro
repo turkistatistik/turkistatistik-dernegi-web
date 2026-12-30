@@ -1,5 +1,6 @@
 ---
 import Sayfa from '../../layouts/Sayfa.astro';
+import FormBaglantisi from '../../components/FormBaglantisi.astro';
 ---
 
 <Sayfa
@@ -19,19 +20,21 @@ import Sayfa from '../../layouts/Sayfa.astro';
         <h2>Become a candidate member</h2>
         <p>Undergraduates who become candidate members can take part in the section's events and move to full membership after graduation.</p>
         <a class="dugme" href="https://docs.google.com/forms/d/e/1FAIpQLScHIO3HM0YAOfz4iB1qPuh_tJzHokOAtBN_eyUJ4E0syJ0twg/viewform" target="_blank" rel="noopener">Membership form (in Turkish)</a>
+        <p><FormBaglantisi dosya="aday-uyelik-formu.pdf" ad="Candidate membership form" /></p>
       </section>
       <section>
         <h2>Join the Executive Committee</h2>
         <p>If you would like to help run the section, you can apply to join its Executive Committee.</p>
         <a class="dugme" href="https://lnkd.in/dxvtEpMQ" target="_blank" rel="noopener">Executive Committee application</a>
+        <p><FormBaglantisi dosya="yurutme-kurulu-basvuru-formu.pdf" ad="Executive Committee application form" /></p>
       </section>
     </div>
     <div class="bolum genc-basvuru">
       <section>
         <h2>Contact</h2>
         <ul class="duz">
-          <li><a href="mailto:genc@turkistatistik.org.tr">genc@turkistatistik.org.tr</a></li>
-          <li><a href="mailto:onder.akkaya@turkistatistik.org.tr">onder.akkaya@turkistatistik.org.tr</a></li>
+          <li><span class="soluk">Section email</span><br><a href="mailto:genc@turkistatistik.org.tr">genc@turkistatistik.org.tr</a></li>
+          <li><span class="soluk">Chair of the Section: Önder Akkaya</span><br><a href="mailto:onder.akkaya@turkistatistik.org.tr">onder.akkaya@turkistatistik.org.tr</a></li>
           <li><a href="https://www.linkedin.com/showcase/tidgenc/" target="_blank" rel="noopener">TİD-Genç on LinkedIn</a></li>
           <li><a href="https://www.instagram.com/tidgenc/" target="_blank" rel="noopener">TİD-Genç on Instagram</a></li>
         </ul>

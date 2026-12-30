@@ -1,11 +1,11 @@
 ---
 import Sayfa from '../layouts/Sayfa.astro';
 import Kurul from '../components/Kurul.astro';
-import { tekVeri, veri } from '../i18n/icerik';
+import { veri } from '../i18n/icerik';
 import { baglanti } from '../i18n';
 
 const kurullar = await veri('kurullar');
-const { maddeler } = await tekVeri('tuzuk');
+const { maddeler } = await veri('tuzuk');
 const kucult = (s: string) =>
   s.split(' ').map((k) => (k.length > 1 && k === k.toLocaleUpperCase('tr') ? k[0] + k.slice(1).toLocaleLowerCase('tr') : k)).join(' ');
 const kurucular = maddeler.flatMap((m) => m.bolum.flatMap((b) => b.kisiler ?? []));

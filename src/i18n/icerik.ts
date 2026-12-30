@@ -1,7 +1,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import type { Dil } from './index';
 
-type VeriAdi = 'kurullar' | 'baglantilar' | 'bolumler';
+type VeriAdi = 'kurullar' | 'baglantilar' | 'bolumler' | 'tuzuk';
 
 /** src/content/<dil>/<ad>.yaml; o dilde dosya yoksa Türkçesi */
 export async function veri<A extends VeriAdi>(ad: A, dil: Dil = 'tr'): Promise<CollectionEntry<A>['data']> {
@@ -11,9 +11,9 @@ export async function veri<A extends VeriAdi>(ad: A, dil: Dil = 'tr'): Promise<C
   return kayit.data as CollectionEntry<A>['data'];
 }
 
-type TekDosya = 'iletisim' | 'dergi' | 'kongreler' | 'tuzuk' | 'sozluk';
+type TekDosya = 'iletisim' | 'dergi' | 'kongreler' | 'sozluk';
 
-/** Tek dosyalık içerik: src/content/<ad>.yaml (tüzük: src/content/tr/tuzuk.yaml) */
+/** Tek dosyalık içerik: src/content/<ad>.yaml */
 export async function tekVeri<A extends TekDosya>(ad: A): Promise<CollectionEntry<A>['data']> {
   const [kayit] = await getCollection(ad);
   if (!kayit) throw new Error(`${ad}.yaml bulunamadı`);

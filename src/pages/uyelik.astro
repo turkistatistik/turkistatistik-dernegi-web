@@ -1,5 +1,6 @@
 ---
 import Sayfa from '../layouts/Sayfa.astro';
+import FormBaglantisi from '../components/FormBaglantisi.astro';
 import HesapBilgileri from '../components/HesapBilgileri.astro';
 import { tekVeri } from '../i18n/icerik';
 import { baglanti } from '../i18n';
@@ -29,7 +30,7 @@ const tuzuk = baglanti('tuzuk');
           <tr>
             <th class="nb">Aday üye</th>
             <td>Lisans öğrencileri</td>
-            <td><a href="https://docs.google.com/forms/d/e/1FAIpQLScHIO3HM0YAOfz4iB1qPuh_tJzHokOAtBN_eyUJ4E0syJ0twg/viewform" target="_blank" rel="noopener">Aday üyelik formunu</a> dolduranların asli üyelik başvurusu, mezun olduklarında başlatılır.</td>
+            <td><a href="https://docs.google.com/forms/d/e/1FAIpQLScHIO3HM0YAOfz4iB1qPuh_tJzHokOAtBN_eyUJ4E0syJ0twg/viewform" target="_blank" rel="noopener">Aday üyelik formunu</a> dolduranların asli üyelik başvurusu, mezun olduklarında başlatılır. <FormBaglantisi dosya="aday-uyelik-formu.pdf" ad="Aday üyelik formu" /></td>
           </tr>
           <tr>
             <th class="nb">Fahri üye</th>
@@ -44,6 +45,7 @@ const tuzuk = baglanti('tuzuk');
       <h2>Asli üyelik başvurusu</h2>
       <p>Asli üyelik başvuruları <span class="nb">e-Devlet'teki</span> "Dernek Üyelik Başvurusu" hizmetinden yapılır. <span class="nb">e-Devlet</span> şifresi tek başına yeterli olmadığından <span class="nb">e-İmzanızın</span> ya da mobil imzanızın olması gerekir.</p>
       <a class="dugme" href="https://www.turkiye.gov.tr/icisleri-dernek-uyelik-basvurusu" target="_blank" rel="noopener">e-Devlet başvurusu</a>
+      <p><FormBaglantisi dosya="asli-uyelik-formu.pdf" ad="Asli üyelik formu" /></p>
     </section>
 
     <section class="bolum" id="aidat">

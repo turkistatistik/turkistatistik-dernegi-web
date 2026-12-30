@@ -1,0 +1,28 @@
+---
+import type { Terim } from '../i18n/sozluk';
+
+interface Props { terim: Terim; baslik: string }
+const { terim, baslik } = Astro.props;
+const SATIR = 58;
+const { ilgili } = terim;
+const sagda = Math.ceil(ilgili.length / 2);
+const yukseklik = Math.max(sagda * SATIR, 110) + 40;
+const orta = yukseklik / 2;
+const noktalar = ilgili.map((i, s) => {
+  const sag = s < sagda;
+  const kacinci = sag ? s : s - sagda, toplam = sag ? sagda : ilgili.length - sagda;
+  return { ...i, x: sag ? 545 : 255, y: orta + (kacinci - (toplam - 1) / 2) * SATIR, sag };
+});
+---
+
+<svg class="terim-grafigi" viewBox={`0 0 800 ${yukseklik}`} role="group" aria-label={baslik}>
+  {noktalar.map((n) => <line x1="400" y1={orta} x2={n.x} y2={n.y} />)}
+  {noktalar.map((n) => (
+    <a href={n.yol}>
+      <circle cx={n.x} cy={n.y} r="6" />
+      <text x={n.x + (n.sag ? 14 : -14)} y={n.y + 6} text-anchor={n.sag ? 'start' : 'end'}>{n.ad}</text>
+    </a>
+  ))}
+  <circle class="merkez" cx="400" cy={orta} r="10" />
+  <text class="merkez" x="400" y={orta - 20} text-anchor="middle">{terim.ad}</text>
+</svg>

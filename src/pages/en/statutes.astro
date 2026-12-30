@@ -1,52 +1,8 @@
 ---
 import Sayfa from '../../layouts/Sayfa.astro';
-import { baglanti, dosya } from '../../i18n';
+import Tuzuk from '../../components/Tuzuk.astro';
 ---
 
-<Sayfa
-  sayfa="tuzuk"
-  baslik="Statutes"
-  aciklama="Summary in English of the statutes of the Turkish Statistical Association, with the full Turkish text."
->
-  <div class="sar iki">
-    <div>
-      <h1>Statutes</h1>
-      <section class="bolum">
-        <p>This page is an unofficial English summary of the statutes, whose 35 articles are in Turkish.</p>
-        <h2>Aims <span class="soluk">(Article 3)</span></h2>
-        <p>The first five aims in the article are:</p>
-        <ul>
-          <li>to advance the disciplines of statistics and probability and extend their reach in Türkiye;</li>
-          <li>to increase the contribution of statistics, probability and statisticians to the country's economy, society and technology;</li>
-          <li>to make the teaching of statistics and probability in secondary and higher education more attractive, effective and efficient, and to raise its level;</li>
-          <li>to ensure professional solidarity among those working in statistics and probability;</li>
-          <li>to cooperate with associations that share these aims and with national and international bodies that compile statistics, and to join such organisations.</li>
-        </ul>
-      </section>
-      <section class="bolum">
-        <h2>Members <span class="soluk">(Articles 6 to 11)</span></h2>
-        <p>There are two kinds of member: full and honorary. The Board of Directors decides on applications for full membership within 30 days. Honorary members are proposed by the Board of Directors and accepted by the General Assembly; they do not vote. <a href={baglanti('uyelik', 'en')}>Membership conditions</a></p>
-      </section>
-      <section class="bolum">
-        <h2>Governing bodies <span class="soluk">(Articles 12 to 23)</span></h2>
-        <table class="yigin">
-          <thead><tr><th class="dar">Body</th><th>Composition and duties</th></tr></thead>
-          <tbody>
-            <tr><th class="nb">General Assembly</th><td>All full members. Meets every three years in October, elects the boards, and decides on the statutes and the budget.</td></tr>
-            <tr><th class="nb">Board of Directors</th><td>Nine full and nine substitute members, elected for three years. Represents and runs the association.</td></tr>
-            <tr><th class="nb">Board of Auditors</th><td>Three full and three substitute members, elected for three years. Audits the association at intervals of no more than six months.</td></tr>
-          </tbody>
-        </table>
-      </section>
-    </div>
-    <aside class="yan">
-      <section class="kutu">
-        <h2>Full text in Turkish</h2>
-        <ul>
-          <li><a href={baglanti('tuzuk', 'tr')} hreflang="tr">Read the statutes</a></li>
-          <li><a href={dosya('assets/belgeler/tid-tuzuk.pdf')} hreflang="tr">Download the PDF</a> (14 pages)</li>
-        </ul>
-      </section>
-    </aside>
-  </div>
+<Sayfa sayfa="tuzuk" baslik="Statutes" aciklama="Unofficial English translation of the 35 articles of the statutes of the Turkish Statistical Association. The Turkish text prevails.">
+  <Tuzuk />
 </Sayfa>

@@ -43,7 +43,7 @@ const dergi = defineCollection({
 
 // Tüzük: her bölüm ya paragraf, ya liste, ya da kişi tablosu.
 const tuzuk = defineCollection({
-  loader: glob({ base: './src/content', pattern: 'tr/tuzuk.yaml' }),
+  loader: veri('tuzuk'),
   schema: z.object({
     maddeler: z.array(
       z.object({

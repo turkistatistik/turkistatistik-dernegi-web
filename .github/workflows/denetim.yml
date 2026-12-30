@@ -1,0 +1,27 @@
+# Her PR'da siteyi derler ve denetler. Haftada bir dış bağlantıları da dener.
+# Denetimler: araclar/denetle.mjs (derlemenin parçası) ve araclar/dis-baglantilar.mjs
+name: Denetim
+
+on:
+  pull_request:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Dış bağlantılar
+        if: github.event_name != 'pull_request'
+        run: npm run dis-baglantilar
