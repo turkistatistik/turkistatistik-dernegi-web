@@ -218,6 +218,10 @@ ul.duz { list-style: none; padding: 0; }
 /* Üyelik */
 .kopyala { background: none; border: 0; padding: 0; margin-left: 12px; font: inherit; color: var(--mavi); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 
+/* PDF başvuru formları */
+.form-pdf { display: inline-block; margin-top: 10px; }
+td .form-pdf { display: block; margin-top: 4px; }
+
 /* İletişim */
 .adresler { margin: 0; }
 .adresler dt { color: var(--gri); }
