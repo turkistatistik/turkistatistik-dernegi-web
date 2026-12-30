@@ -3,8 +3,10 @@ import Sayfa from '../../layouts/Sayfa.astro';
 import FormBaglantisi from '../../components/FormBaglantisi.astro';
 import HesapBilgileri from '../../components/HesapBilgileri.astro';
 import { tekVeri } from '../../i18n/icerik';
+import { baglanti } from '../../i18n';
 
 const { eposta } = await tekVeri('iletisim');
+const tuzuk = baglanti('tuzuk', 'en');
 ---
 
 <Sayfa
@@ -28,7 +30,7 @@ const { eposta } = await tekVeri('iletisim');
           <tr>
             <th class="nb">Candidate</th>
             <td>Anyone. People without a bachelor's degree can apply only for candidate membership.</td>
-            <td>Fill in the <a href="https://docs.google.com/forms/d/e/1FAIpQLScHIO3HM0YAOfz4iB1qPuh_tJzHokOAtBN_eyUJ4E0syJ0twg/viewform" target="_blank" rel="noopener">online form</a> (in Turkish), or send the PDF form to {eposta} with your student certificate or diploma. Candidate members who later meet the conditions for full membership apply for it separately. <FormBaglantisi dosya="aday-uyelik-formu.pdf" ad="Candidate membership form" /></td>
+            <td>Applications made with the <a href="#candidate-membership">candidate membership form</a> are decided by the Board of Directors.</td>
           </tr>
           <tr>
             <th class="nb">Honorary</th>
@@ -45,6 +47,14 @@ const { eposta } = await tekVeri('iletisim');
       <a class="dugme" href="https://www.turkiye.gov.tr/icisleri-dernek-uyelik-basvurusu" target="_blank" rel="noopener">e-Devlet application</a>
       <p>To apply with the form, fill it in, sign it by hand, and email a scan of it with your diploma to {eposta}.</p>
       <p><FormBaglantisi dosya="asli-uyelik-formu.pdf" ad="Full membership form" /></p>
+    </section>
+
+    <section class="bolum" id="candidate-membership">
+      <h2>Applying for candidate membership</h2>
+      <p>You can fill in the online form, which is in Turkish, or complete and sign the PDF form and email it to {eposta}. In either case, email your student certificate, or your diploma if you have graduated, to the same address. You may cover the Turkish ID number on the document.</p>
+      <a class="dugme" href="https://docs.google.com/forms/d/e/1FAIpQLScHIO3HM0YAOfz4iB1qPuh_tJzHokOAtBN_eyUJ4E0syJ0twg/viewform" target="_blank" rel="noopener">Online candidate membership form</a>
+      <p><FormBaglantisi dosya="aday-uyelik-formu.pdf" ad="Candidate membership form" /></p>
+      <p>Candidate members who have a bachelor's degree and meet the conditions in <a href={`${tuzuk}#madde-7`}>Article 7 of the statutes</a> apply for full membership separately.</p>
     </section>
 
     <section class="bolum" id="personal-data">
