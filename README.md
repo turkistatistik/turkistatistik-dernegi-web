@@ -43,6 +43,10 @@ Sayfaların kendi metinleri `src/pages/`, ortak başlık ve alt bilgi `src/compo
 `src/styles/site.css`, görseller `public/assets/img/` içindedir. Renkler, yazı boyutları ve motifin ölçüsü
 `site.css` dosyasının başındaki `:root` bölümünde tek yerde tanımlıdır.
 
+## Başvuru formları
+Üyelik ve TİD-Genç sayfalarındaki belgeler `public/assets/belgeler/` içindedir: `asli-uyelik-formu.pdf`, `aday-uyelik-formu.pdf`,
+`uyelik-kvkk-aydinlatma-metni.pdf`. Yeni sürüm aynı adla üzerine yazılır.
+
 ## İngilizce sürüm
 Türkçe adresler aynı kalır, İngilizce sayfalar `/en/` altında yayımlanır. Bir sayfayı eklemek için:
 1. `src/pages/en/` içine sayfayı yazın (ör. `about.astro`).

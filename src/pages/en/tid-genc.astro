@@ -1,5 +1,6 @@
 ---
 import Sayfa from '../../layouts/Sayfa.astro';
+import FormBaglantisi from '../../components/FormBaglantisi.astro';
 ---
 
 <Sayfa
@@ -17,8 +18,10 @@ import Sayfa from '../../layouts/Sayfa.astro';
     <div class="bolum genc-basvuru">
       <section>
         <h2>Become a candidate member</h2>
-        <p>Undergraduates who become candidate members can take part in the section's events and move to full membership after graduation.</p>
+        <p>Candidate members can take part in the section's events and apply for full membership once they meet the conditions in the statutes.</p>
         <a class="dugme" href="https://docs.google.com/forms/d/e/1FAIpQLScHIO3HM0YAOfz4iB1qPuh_tJzHokOAtBN_eyUJ4E0syJ0twg/viewform" target="_blank" rel="noopener">Membership form (in Turkish)</a>
+        <p><FormBaglantisi dosya="aday-uyelik-formu.pdf" ad="Candidate membership form" /></p>
+        <p><FormBaglantisi dosya="uyelik-kvkk-aydinlatma-metni.pdf" ad="Membership privacy notice" /></p>
       </section>
       <section>
         <h2>Join the Executive Committee</h2>
