@@ -1,0 +1,25 @@
+---
+import { dosya, metin, type Dil, type SayfaAdi } from '../i18n';
+
+interface Props {
+  sayfa: SayfaAdi;
+  /** Lacivert zemindeki beyaz sürüm */
+  beyaz?: boolean;
+  /** Birim adlı logo bundan dar pencerede yerini Dernek logosuna bırakır; en küçük genişliği 292 pikseldir */
+  birimEsigi: number;
+}
+const { sayfa, beyaz = false, birimEsigi } = Astro.props;
+const dil = (Astro.currentLocale ?? 'tr') as Dil;
+const t = metin[dil];
+const ad = (kok: string) => dosya(`assets/img/${kok}${beyaz ? '-beyaz' : ''}${dil === 'en' ? '-en' : ''}.svg`);
+const genislik = dil === 'en' ? 541 : 407;
+---
+
+{sayfa === 'tid-genc' ? (
+  <picture>
+    <source media={`(min-width: ${birimEsigi}px)`} srcset={ad('logo-genc')} width="514" height="57">
+    <img src={ad('logo-yatay')} width={genislik} height="61" alt={t.birim}>
+  </picture>
+) : (
+  <img src={ad('logo-yatay')} width={genislik} height="61" alt={t.dernek}>
+)}

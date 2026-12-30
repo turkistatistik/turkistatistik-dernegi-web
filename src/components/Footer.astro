@@ -1,19 +1,21 @@
 ---
+import Logo from './Logo.astro';
 import SosyalBaglantilar from './SosyalBaglantilar.astro';
 import { tekVeri } from '../i18n/icerik';
-import { baglanti, dosya, metin, type Dil, type SayfaAdi } from '../i18n';
+import { baglanti, metin, type Dil, type SayfaAdi } from '../i18n';
 
+interface Props { sayfa: SayfaAdi }
+const { sayfa } = Astro.props;
 const dil = (Astro.currentLocale ?? 'tr') as Dil;
 const t = metin[dil];
 const bilgi = await tekVeri('iletisim');
-const logo = dil === 'en' ? { dosya: 'logo-dikey-beyaz-en.svg', genislik: 110 } : { dosya: 'logo-dikey-beyaz.svg', genislik: 83 };
 const menu: SayfaAdi[] = ['hakkimizda', 'tuzuk', 'etkinlikler', 'dergi', 'uyelik', 'tid-genc', 'kaynaklar', 'iletisim'];
 ---
 
 <footer class="alt">
   <div class="sar">
     <div class="alt-satir">
-      <img class="alt-logo" src={dosya(`assets/img/${logo.dosya}`)} width={logo.genislik} height="128" alt={t.dernek}>
+      <div class="alt-logo"><Logo sayfa={sayfa} beyaz birimEsigi={348} /></div>
       <ul class="alt-menu">
         {menu.map((ad) => <li><a href={baglanti(ad, dil)}>{t.sayfa[ad]}</a></li>)}
       </ul>
