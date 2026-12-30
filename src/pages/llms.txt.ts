@@ -63,6 +63,7 @@ ${liste('en')}
 - [Asli üyelik formu (PDF)](${tam(dosya('assets/belgeler/asli-uyelik-formu.pdf'))}): asli üyelik başvuru formu
 - [Aday üyelik formu (PDF)](${tam(dosya('assets/belgeler/aday-uyelik-formu.pdf'))}): aday üyelik başvuru formu
 - [Üyelik KVKK aydınlatma metni (PDF)](${tam(dosya('assets/belgeler/uyelik-kvkk-aydinlatma-metni.pdf'))}): üyelik başvurularında kişisel verilerin işlenmesi
+- [Yürütme Kurulu başvurusu KVKK aydınlatma metni (PDF)](${tam(dosya('assets/belgeler/yurutme-kurulu-kvkk-aydinlatma-metni.pdf'))}): TİD-Genç Yürütme Kurulu başvurularında kişisel verilerin işlenmesi
 - [Site haritası](${tam(dosya('sitemap.xml'))}): bütün sayfaların adresleri
 `,
     { headers: { 'Content-Type': 'text/plain; charset=utf-8' } },
