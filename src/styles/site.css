@@ -197,12 +197,45 @@ table + p { margin-top: 14px; }
 .icindekiler a span:first-child { color: var(--mavi); }
 .icindekiler a:hover { text-decoration: underline; }
 .icindekiler a:focus-visible { outline-offset: -3px; }
+h1 + .tuzuk { margin-top: 40px; }
+.kaynaklar .bolum { max-width: 760px; scroll-margin-top: 20px; }
+.kaynaklar .bolum:first-child { margin-top: 0; }
+.kaynaklar li { margin-bottom: 10px; }
+.kaynaklar .icindekiler li { margin: 0; }
 .madde { scroll-margin-top: 20px; max-width: 760px; }
 .madde + .madde { margin-top: 38px; }
 .madde h2 { font-size: var(--boy-h3); margin-bottom: 8px; }
 .madde h2 span { display: block; color: var(--mavi); font-size: var(--boy-kucuk); font-weight: 400; }
 .madde ol.harf { list-style: lower-alpha; }
 .madde table { margin: 8px 0 4px; }
+
+/* Sözlük */
+.giris .derleyen { font-size: 1em; margin-top: 6px; }
+.sozluk-yan { position: sticky; top: 24px; }
+.arama label { display: block; margin-bottom: 6px; }
+.arama input { width: 100%; padding: 9px 12px; border: 1px solid var(--gri); border-radius: 0; background: #fff; color: var(--metin); font: inherit; }
+.arama p { margin: 8px 0 20px; font-size: var(--boy-kucuk); }
+.harfler { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 4px; }
+.harfler li { margin: 0; }
+.harfler a { display: block; min-width: 34px; padding: 3px 6px; text-align: center; text-decoration: none; }
+.harfler a:hover { background: var(--acik); }
+.harf-bolumu { max-width: 760px; scroll-margin-top: 20px; }
+.harf-bolumu + .harf-bolumu { margin-top: 44px; }
+.harf-bolumu h2 { border-top: 1px solid var(--lacivert); padding-top: 13px; }
+.harf-bolumu dl { margin: 0; }
+.terim { margin-bottom: 20px; scroll-margin-top: 20px; }
+.terim dt { color: var(--lacivert); font-weight: 600; }
+.terim dt a { color: inherit; text-decoration: none; }
+.terim dt a:hover { text-decoration: underline; }
+.terim dt span { margin-left: .5em; color: var(--gri); font-weight: 400; font-style: italic; }
+.terim dd { margin: 2px 0 0; }
+.terim-sayfasi { max-width: 808px; margin-left: max(0px, calc((100% - 1208px) / 2)); }
+.terim-sayfasi nav { margin-bottom: 22px; }
+.terim-sayfasi h1 { margin-bottom: 10px; }
+.terim-sayfasi .tanim { font-size: 1.15em; margin: 22px 0 0; }
+.terim:target { background: var(--acik); box-shadow: 0 0 0 10px var(--acik); }
+.terim:target dt span { color: var(--lacivert); }
+[hidden] { display: none !important; }
 
 /* Dergi */
 .makaleler { list-style: none; padding: 0; margin: 0; }
@@ -252,6 +285,7 @@ ul.duz { list-style: none; padding: 0; }
   .serit ul { columns: 1; }
   .sekil .cizim img { height: 170px; }
   .icindekiler { position: static; max-height: none; }
+  .sozluk-yan { position: static; }
   .alt { padding: 40px 0 190px; }
   .alt-satir { grid-template-columns: minmax(0, 1fr); padding-right: 0; }
   .alt-logo img { width: min(300px, 100%); }

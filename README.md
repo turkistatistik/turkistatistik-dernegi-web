@@ -20,6 +20,8 @@ Sık değişen bilgiler `src/content/` içinde, kod bilgisi gerektirmeyen dosyal
 | `kongreler.yaml` | 1999'dan beri istatistik kongreleri |
 | `dergi.yaml` | Derginin son sayısı ve arşivi (DergiPark numaralarıyla) |
 | `tr/bolumler.yaml` | Üniversitelerin istatistik bölümleri |
+| `sozluk.yaml` | İstatistik terimleri sözlüğü, iki dilde; PDF'leri `public/assets/belgeler/tid-sozluk.pdf` ve `tid-sozluk-en.pdf`, terimler değişince onlar da yeniden üretilir |
+| | Her terimin iki dilde kendi sayfası da bu dosyadan oluşur (`/sozluk/…`, `/en/glossary/…`). `sitemap.xml` ve `llms.txt` derlemede kendiliğinden güncellenir |
 | `tr/baglantilar.yaml` | Kaynaklar sayfasındaki bağlantılar |
 | `iletisim.yaml` | E-posta, sosyal medya, banka hesabı |
 

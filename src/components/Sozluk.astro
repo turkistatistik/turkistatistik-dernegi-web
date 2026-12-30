@@ -1,0 +1,51 @@
+---
+import { terimListesi } from '../i18n/sozluk';
+import { dosya, type Dil } from '../i18n';
+
+const dil = (Astro.currentLocale ?? 'tr') as Dil;
+const t = {
+  tr: { derleyen: 'Derleyen: Önder Akkaya', baslik: 'İstatistik terimleri sözlüğü', pdf: 'Sözlüğü PDF olarak indirin', dosya: 'tid-sozluk.pdf', sayfa: '87 sayfa', ara: 'Türkçe veya İngilizce terim ara', harfler: 'Harfler', terim: 'terim', yok: 'Bu aramaya uyan terim yok.' },
+  en: { derleyen: 'Compiled by Önder Akkaya', baslik: 'Glossary of statistical terms', pdf: 'Download the glossary as a PDF', dosya: 'tid-sozluk-en.pdf', sayfa: '89 pages', ara: 'Search for a term in English or Turkish', harfler: 'Letters', terim: 'terms', yok: 'No terms match this search.' },
+}[dil];
+
+const digerDil: Dil = dil === 'tr' ? 'en' : 'tr';
+const terimler = await terimListesi(dil);
+const harfler = [...new Set(terimler.map((m) => m.harf))];
+---
+
+<div class="sar">
+  <div class="giris">
+    <h1>{t.baslik}</h1>
+    <p><a href={dosya(`assets/belgeler/${t.dosya}`)}>{t.pdf}</a> <span class="soluk">({t.sayfa})</span></p>
+    <p class="soluk derleyen">{t.derleyen}</p>
+  </div>
+  <div class="tuzuk">
+    <div class="sozluk-yan">
+      <div class="arama" hidden>
+        <label for="ara">{t.ara}</label>
+        <input id="ara" type="search" autocomplete="off" spellcheck="false">
+        <p class="soluk" id="sonuc" role="status" data-terim={t.terim} data-yok={t.yok}>{terimler.length} {t.terim}</p>
+      </div>
+      <nav aria-label={t.harfler}>
+        <ul class="harfler">
+          {harfler.map((h) => <li><a href={`#harf-${h}`}>{h}</a></li>)}
+        </ul>
+      </nav>
+    </div>
+    <div>
+      {harfler.map((h) => (
+        <section class="harf-bolumu" id={`harf-${h}`}>
+          <h2>{h}</h2>
+          <dl>
+            {terimler.filter((m) => m.harf === h).map((m) => (
+              <div class="terim" id={m.no}>
+                <dt><a href={m.yol}>{m.ad}</a> <span lang={digerDil}>{m.diger}</span></dt>
+                <dd>{m.tanim}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      ))}
+    </div>
+  </div>
+</div>

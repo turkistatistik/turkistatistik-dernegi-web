@@ -11,7 +11,7 @@ export async function veri<A extends VeriAdi>(ad: A, dil: Dil = 'tr'): Promise<C
   return kayit.data as CollectionEntry<A>['data'];
 }
 
-type TekDosya = 'iletisim' | 'dergi' | 'kongreler' | 'tuzuk';
+type TekDosya = 'iletisim' | 'dergi' | 'kongreler' | 'tuzuk' | 'sozluk';
 
 /** Tek dosyalık içerik: src/content/<ad>.yaml (tüzük: src/content/tr/tuzuk.yaml) */
 export async function tekVeri<A extends TekDosya>(ad: A): Promise<CollectionEntry<A>['data']> {

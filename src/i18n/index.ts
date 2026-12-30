@@ -12,6 +12,7 @@ export const sayfalar = {
   uyelik: { tr: 'uyelik.html', en: 'membership.html' },
   iletisim: { tr: 'iletisim.html', en: 'contact.html' },
   kaynaklar: { tr: 'kaynaklar.html', en: 'resources.html' },
+  sozluk: { tr: 'sozluk.html', en: 'glossary.html' },
 } satisfies Record<string, { tr: string; en: string | null }>;
 
 export type SayfaAdi = keyof typeof sayfalar;
@@ -56,6 +57,7 @@ export const metin = {
       uyelik: 'Üyelik',
       iletisim: 'İletişim',
       kaynaklar: 'Kaynaklar',
+      sozluk: 'Sözlük',
     },
   },
   en: {
@@ -79,6 +81,7 @@ export const metin = {
       uyelik: 'Membership',
       iletisim: 'Contact',
       kaynaklar: 'Resources',
+      sozluk: 'Glossary',
     },
   },
 } satisfies Record<Dil, { sayfa: Record<SayfaAdi, string> } & Record<string, unknown>>;

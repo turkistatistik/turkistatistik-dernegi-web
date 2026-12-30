@@ -1,0 +1,11 @@
+---
+import TerimSayfasi from '../../../components/TerimSayfasi.astro';
+import { terimListesi } from '../../../i18n/sozluk';
+
+export async function getStaticPaths() {
+  return (await terimListesi('en')).map((terim) => ({ params: { terim: terim.no }, props: { terim } }));
+}
+const { terim } = Astro.props;
+---
+
+<TerimSayfasi terim={terim} />

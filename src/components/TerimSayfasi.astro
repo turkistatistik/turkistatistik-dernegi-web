@@ -1,0 +1,48 @@
+---
+import Sayfa from '../layouts/Sayfa.astro';
+import { baglanti, type Dil } from '../i18n';
+import type { Terim } from '../i18n/sozluk';
+
+interface Props { terim: Terim }
+const { terim } = Astro.props;
+const dil = (Astro.currentLocale ?? 'tr') as Dil;
+const t = {
+  tr: { sozluk: 'İstatistik terimleri sözlüğü', diger: 'İngilizcesi', ilgili: 'İlgili terimler', yer: 'Sayfanın yeri' },
+  en: { sozluk: 'Glossary of statistical terms', diger: 'In Turkish', ilgili: 'Related terms', yer: 'Breadcrumb' },
+}[dil];
+const digerDil: Dil = dil === 'tr' ? 'en' : 'tr';
+const tam = (yol: string) => new URL(yol, Astro.site).href;
+const veri = {
+  '@context': 'https://schema.org',
+  '@type': 'DefinedTerm',
+  name: terim.ad,
+  alternateName: terim.diger,
+  description: terim.tanim,
+  inLanguage: dil,
+  url: tam(terim.yol),
+  inDefinedTermSet: { '@type': 'DefinedTermSet', name: t.sozluk, url: tam(baglanti('sozluk', dil)) },
+};
+---
+
+<Sayfa
+  sayfa="sozluk"
+  baslik={`${terim.ad} (${terim.diger})`}
+  aciklama={terim.tanim}
+  yollar={dil === 'tr' ? { tr: terim.yol, en: terim.digerYol } : { tr: terim.digerYol, en: terim.yol }}
+>
+  <article class="sar terim-sayfasi">
+    <nav aria-label={t.yer}><a href={baglanti('sozluk', dil)}>{t.sozluk}</a></nav>
+    <h1>{terim.ad}</h1>
+    <p class="soluk">{t.diger}: <a href={terim.digerYol} lang={digerDil} hreflang={digerDil}>{terim.diger}</a></p>
+    <p class="tanim">{terim.tanim}</p>
+    {terim.ilgili.length > 0 && (
+      <section class="bolum">
+        <h2>{t.ilgili}</h2>
+        <ul class="duz">
+          {terim.ilgili.map((i) => <li><a href={i.yol}>{i.ad}</a></li>)}
+        </ul>
+      </section>
+    )}
+  </article>
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(veri).replaceAll('<', '\\u003c')} />
+</Sayfa>
