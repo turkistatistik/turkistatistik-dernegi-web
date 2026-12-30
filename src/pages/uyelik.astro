@@ -30,7 +30,7 @@ const tuzuk = baglanti('tuzuk');
           <tr>
             <th class="nb">Aday üye</th>
             <td>Herkes. Lisans mezunu olmayanlar derneğe yalnızca aday üye olarak başvurabilir.</td>
-            <td><a href="https://docs.google.com/forms/d/e/1FAIpQLScHIO3HM0YAOfz4iB1qPuh_tJzHokOAtBN_eyUJ4E0syJ0twg/viewform" target="_blank" rel="noopener">Çevrim içi form</a> doldurularak ya da PDF form, öğrenci belgesi veya diplomayla birlikte {eposta} adresine gönderilerek başvurulur. Asli üyelik şartlarını sonradan taşıyan aday üyeler, asli üyelik için ayrıca başvurur. <FormBaglantisi dosya="aday-uyelik-formu.pdf" ad="Aday üyelik formu" /></td>
+            <td><a href="#aday-uyelik">Aday üyelik formuyla</a> yapılan başvurular yönetim kurulunca karara bağlanır.</td>
           </tr>
           <tr>
             <th class="nb">Fahri üye</th>
@@ -47,6 +47,14 @@ const tuzuk = baglanti('tuzuk');
       <a class="dugme" href="https://www.turkiye.gov.tr/icisleri-dernek-uyelik-basvurusu" target="_blank" rel="noopener">e-Devlet başvurusu</a>
       <p>Formla başvuranlar, doldurup ıslak imzayla imzaladıkları formu diplomalarıyla birlikte tarayıp {eposta} adresine gönderir.</p>
       <p><FormBaglantisi dosya="asli-uyelik-formu.pdf" ad="Asli üyelik formu" /></p>
+    </section>
+
+    <section class="bolum" id="aday-uyelik">
+      <h2>Aday üyelik başvurusu</h2>
+      <p>Aday üyelik için çevrim içi formu doldurabilir ya da PDF formu doldurup imzaladıktan sonra {eposta} adresine gönderebilirsiniz. İki durumda da öğrenci belgenizi, mezunsanız diplomanızı aynı adrese e-postayla göndermeniz gerekir. Belgedeki T.C. kimlik numarasını kapatabilirsiniz.</p>
+      <a class="dugme" href="https://docs.google.com/forms/d/e/1FAIpQLScHIO3HM0YAOfz4iB1qPuh_tJzHokOAtBN_eyUJ4E0syJ0twg/viewform" target="_blank" rel="noopener">Çevrim içi aday üyelik formu</a>
+      <p><FormBaglantisi dosya="aday-uyelik-formu.pdf" ad="Aday üyelik formu" /></p>
+      <p>Lisans derecesini alıp <a href={`${tuzuk}#madde-7`}>tüzüğün 7. maddesindeki</a> şartları taşıyan aday üyeler, asli üyeliğe ayrıca başvurur.</p>
     </section>
 
     <section class="bolum" id="kvkk">
