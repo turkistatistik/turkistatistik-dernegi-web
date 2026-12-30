@@ -35,7 +35,7 @@ const kurucular = maddeler.flatMap((m) => m.bolum.flatMap((b) => b.kisiler ?? []
       <section class="bolum">
         <h2>Kurucular</h2>
         <table class="yigin">
-          <caption>Kuruluş tarihindeki görevleriyle, <a href={`${baglanti('tuzuk')}#madde-5`}>tüzüğün 5. maddesinden</a></caption>
+          <caption class="not">Kuruluş tarihindeki görevleriyle, <a href={`${baglanti('tuzuk')}#madde-5`}>tüzüğün 5. maddesinden</a></caption>
           <thead><tr><th>Ad</th><th>Görev</th></tr></thead>
           <tbody>
             {kurucular.map((k) => <tr><td class="nb">{kucult(k.ad)}</td><td>{k.gorev}</td></tr>)}

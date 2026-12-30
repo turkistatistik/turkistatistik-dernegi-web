@@ -16,6 +16,7 @@ const tamBaslik = baslik ? `${baslik} | ${metin[dil].dernek}` : metin[dil].derne
 const tamAdres = (yol: string) => new URL(yol, Astro.site).href;
 const trYolu = sayfaYolu(sayfa, 'tr')!;
 const enYolu = sayfaYolu(sayfa, 'en');
+const sayfaAdresi = tamAdres(sayfaYolu(sayfa, dil) ?? trYolu);
 ---
 
 <!DOCTYPE html>
@@ -25,7 +26,7 @@ const enYolu = sayfaYolu(sayfa, 'en');
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{tamBaslik}</title>
   <meta name="description" content={aciklama}>
-  <link rel="canonical" href={tamAdres(sayfaYolu(sayfa, dil) ?? trYolu)}>
+  <link rel="canonical" href={sayfaAdresi}>
   {enYolu && (
     <>
       <link rel="alternate" hreflang="tr" href={tamAdres(trYolu)}>
@@ -35,16 +36,27 @@ const enYolu = sayfaYolu(sayfa, 'en');
   <link rel="icon" href={dosya('assets/img/favicon.ico')} sizes="any">
   <link rel="icon" type="image/svg+xml" href={dosya('assets/img/amblem.svg')}>
   <link rel="apple-touch-icon" href={dosya('assets/img/apple-touch-icon.png')}>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="preload" href={dosya('assets/yazi/libertinus-serif-regular.woff2')} as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href={dosya('assets/yazi/libertinus-serif-semibold.woff2')} as="font" type="font/woff2" crossorigin>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content={metin[dil].dernek}>
+  <meta property="og:locale" content={dil === 'en' ? 'en_GB' : 'tr_TR'}>
+  <meta property="og:title" content={baslik ?? metin[dil].dernek}>
+  <meta property="og:description" content={aciklama}>
+  <meta property="og:url" content={sayfaAdresi}>
+  <meta property="og:image" content={tamAdres(dosya(`assets/img/paylasim-${dil}.png`))}>
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta property="og:image:alt" content={metin[dil].dernek}>
+  <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
+  <a class="atla" href="#icerik">{metin[dil].icerigeGec}</a>
   <Header sayfa={sayfa} />
-  <main>
+  <main id="icerik" tabindex="-1">
     <slot />
   </main>
-  <Footer />
+  <Footer sayfa={sayfa} />
   <script>
     import '../scripts/site.js';
   </script>

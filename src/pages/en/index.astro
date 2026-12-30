@@ -1,9 +1,10 @@
 ---
 import Sayfa from '../../layouts/Sayfa.astro';
+import BrownHareketi from '../../components/BrownHareketi.astro';
 import Etkinlikler from '../../components/Etkinlikler.astro';
 import SonSayi from '../../components/SonSayi.astro';
 import { etkinlikListesi, tekVeri } from '../../i18n/icerik';
-import { baglanti, dosya } from '../../i18n';
+import { baglanti } from '../../i18n';
 
 const etkinlikler = (await etkinlikListesi('en')).slice(0, 4);
 const { sonSayi } = await tekVeri('dergi');
@@ -13,40 +14,46 @@ const { sonSayi } = await tekVeri('dergi');
   sayfa="anasayfa"
   aciklama="The Turkish Statistical Association is a scientific and professional association, founded in 1990, that has held statistics congresses since 1999."
 >
-  <div class="sar">
-    <div class="soz">
+  <div class="acilis">
+    <div class="sar">
       <h1>Statistics without statisticians is not reliable.</h1>
       <p>Founded in 1990, the <a href={baglanti('hakkimizda', 'en')}>Turkish Statistical Association</a> is the scientific and professional association of people working in statistics and probability in Türkiye, and has held statistics congresses since 1999.</p>
-      <a class="dugme yalniz-telefon" href={baglanti('uyelik', 'en')}>Become a member</a>
-    </div>
-    <figure class="sekil">
-      <img src={dosya('assets/img/brown-hareketi.svg')} width="1160" height="220" alt="Nine Brownian motion paths that start at one point and spread out over time, with the normal density at the end">
-      <figcaption>Brownian motion, which the lines in the association's emblem also represent: nine paths, their 95% envelope and the distribution of the end points</figcaption>
-    </figure>
-
-    <div class="iki ana-govde">
-      <section>
-        <h2>Recent events</h2>
-        <Etkinlikler etkinlikler={etkinlikler} oneCikar />
-        <p><a href={baglanti('etkinlikler', 'en')}>Congresses since 1999</a></p>
-      </section>
-      <div class="yan">
-        <section class="kutu">
-          <h2>Membership</h2>
-          <ul>
-            <li><a href={baglanti('uyelik', 'en')}>Conditions and how to apply</a></li>
-            <li><a href={`${baglanti('uyelik', 'en')}#foreign-nationals`}>Foreign nationals</a></li>
-            <li><a href={`${baglanti('uyelik', 'en')}#dues`}>Dues and bank details</a></li>
-            <li><a href={baglanti('tid-genc', 'en')}>TİD-Genç, for students</a></li>
-          </ul>
-        </section>
-        <section>
-          <h2>From the journal</h2>
-          <p class="soluk">Volume {sonSayi.cilt}, issue {sonSayi.sayi} ({sonSayi.tarih.en})</p>
-          <SonSayi />
-          <p><a href={baglanti('dergi', 'en')}>All issues</a></p>
-        </section>
-      </div>
+      <a class="dugme dugme--beyaz yalniz-telefon" href={baglanti('uyelik', 'en')}>Become a member</a>
     </div>
   </div>
+
+  <section class="sar satir">
+    <div><h2>Recent events</h2></div>
+    <div>
+      <Etkinlikler etkinlikler={etkinlikler} oneCikar />
+      <p><a href={baglanti('etkinlikler', 'en')}>Congresses since 1999</a></p>
+    </div>
+  </section>
+
+  <div class="serit">
+    <section class="sar satir">
+      <div><h2>Membership</h2></div>
+      <div>
+        <ul>
+          <li><a href={baglanti('uyelik', 'en')}>Conditions and how to apply</a></li>
+          <li><a href={`${baglanti('uyelik', 'en')}#foreign-nationals`}>Foreign nationals</a></li>
+          <li><a href={`${baglanti('uyelik', 'en')}#dues`}>Dues and bank details</a></li>
+          <li><a href={baglanti('tid-genc', 'en')}>TİD-Genç, for students</a></li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+  <section class="sar satir">
+    <div>
+      <h2>From the journal</h2>
+      <p class="soluk">Volume {sonSayi.cilt}, issue {sonSayi.sayi} ({sonSayi.tarih.en})</p>
+    </div>
+    <div>
+      <SonSayi />
+      <p><a href={baglanti('dergi', 'en')}>All issues</a></p>
+    </div>
+  </section>
+
+  <BrownHareketi />
 </Sayfa>

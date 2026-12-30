@@ -14,7 +14,7 @@ Sık değişen bilgiler `src/content/` içinde, kod bilgisi gerektirmeyen dosyal
 
 | Dosya | İçerik |
 |---|---|
-| `tr/etkinlikler/*.md` | Etkinlikler, her biri ayrı dosya. En yeni dördü ana sayfada görünür, birincisi mavi kutuda öne çıkar |
+| `tr/etkinlikler/*.md` | Etkinlikler, her biri ayrı dosya. En yeni dördü ana sayfada görünür, birincisi büyük başlıkla öne çıkar |
 | `tr/kurullar.yaml` | Yönetim ve denetleme kurulu üyeleri |
 | `tr/tuzuk.yaml` | Tüzüğün tam metni; PDF'i `public/assets/belgeler/tid-tuzuk.pdf` |
 | `kongreler.yaml` | 1999'dan beri istatistik kongreleri |
@@ -40,7 +40,8 @@ Kısa açıklama.
 - Açıklama "18. İstatistik..." gibi sayı ve noktayla başlıyorsa `18\.` yazılır, yoksa liste sanılır.
 
 Sayfaların kendi metinleri `src/pages/`, ortak başlık ve alt bilgi `src/components/`, stiller
-`src/styles/site.css` (marka rengi #007CBA), görseller `public/assets/img/` içindedir.
+`src/styles/site.css`, görseller `public/assets/img/` içindedir. Renkler, yazı boyutları ve motifin ölçüsü
+`site.css` dosyasının başındaki `:root` bölümünde tek yerde tanımlıdır.
 
 ## İngilizce sürüm
 Türkçe adresler aynı kalır, İngilizce sayfalar `/en/` altında yayımlanır. Bir sayfayı eklemek için:
@@ -70,8 +71,16 @@ yayımlar. Depoda *Settings → Pages → Source* bir kez **GitHub Actions** yap
   edilmesi önerilir.
 
 ## Logolar
-`public/assets/img/` içindeki SVG'ler (`logo-yatay`, `logo-yatay-en`, `logo-dikey-beyaz`, `logo-dikey-beyaz-en`, `amblem`) derneğin
-resmî PDF logolarındaki çizimlerden üretilmiştir. Yazılar çizime çevrilmiştir; ayrıca font gerekmez.
+`public/assets/img/` içindeki logolar ve motifler Kurumsal Kimlik klasöründeki SVG'lerin aynısıdır, değiştirilmez:
+- `logo-yatay`: Dernek logosu, tek satırlı yatay. `-beyaz` lacivert zemin, `-en` İngilizce sayfalar içindir.
+- `logo-genc`: birim adlı logo, yalnızca TİD-Genç sayfasında kullanılır.
+- `motif-lacivert`, `motif-mavi`: köşe motifi, sağ alt köşede durur.
+- `paylasim-tr.png`, `paylasim-en.png`: bağlantı paylaşılınca görünen görsel (1200 × 627).
+
+## Yazı tipi
+Libertinus Serif `public/assets/yazi/` içinden yüklenir (normal, yarı kalın, italik). Dosyalar Latin harflerine
+indirgenmiş WOFF2'dir, lisansı aynı klasördeki `OFL.txt` dosyasındadır. ₺ işareti bu yazı tipinde yoktur,
+yedek yazı tipinden gelir.
 
 ---
 

@@ -37,6 +37,8 @@ export const baglanti = (sayfa: SayfaAdi, dil: Dil = 'tr') =>
 export const metin = {
   tr: {
     dernek: 'Türk İstatistik Derneği',
+    birim: 'Türk İstatistik Derneği, Genç İstatistikçiler Birimi',
+    icerigeGec: 'İçeriğe geç',
     anaMenu: 'Ana menü',
     menuDugmesi: 'Menüyü aç/kapat',
     digerDil: 'English',
@@ -58,6 +60,8 @@ export const metin = {
   },
   en: {
     dernek: 'Turkish Statistical Association',
+    birim: 'Turkish Statistical Association, Young Statisticians Section',
+    icerigeGec: 'Skip to content',
     anaMenu: 'Main menu',
     menuDugmesi: 'Open or close the menu',
     digerDil: 'Türkçe',
