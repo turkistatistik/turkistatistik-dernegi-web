@@ -1,0 +1,29 @@
+---
+import Logo from './Logo.astro';
+import SosyalBaglantilar from './SosyalBaglantilar.astro';
+import { tekVeri } from '../i18n/icerik';
+import { baglanti, metin, type Dil, type SayfaAdi } from '../i18n';
+
+interface Props { sayfa: SayfaAdi }
+const { sayfa } = Astro.props;
+const dil = (Astro.currentLocale ?? 'tr') as Dil;
+const t = metin[dil];
+const bilgi = await tekVeri('iletisim');
+const menu: SayfaAdi[] = ['hakkimizda', 'tuzuk', 'etkinlikler', 'dergi', 'uyelik', 'tid-genc', 'kaynaklar', 'iletisim'];
+---
+
+<footer class="alt">
+  <div class="sar">
+    <div class="alt-satir">
+      <div class="alt-logo"><Logo sayfa={sayfa} beyaz birimEsigi={348} /></div>
+      <ul class="alt-menu">
+        {menu.map((ad) => <li><a href={baglanti(ad, dil)}>{t.sayfa[ad]}</a></li>)}
+      </ul>
+      <ul>
+        <li><a href={`mailto:${bilgi.eposta}`}>{bilgi.eposta}</a></li>
+        <SosyalBaglantilar />
+      </ul>
+    </div>
+    <p class="hak">© {new Date().getFullYear()} {t.haklar}</p>
+  </div>
+</footer>

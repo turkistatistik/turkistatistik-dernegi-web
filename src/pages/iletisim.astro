@@ -1,0 +1,34 @@
+---
+import Sayfa from '../layouts/Sayfa.astro';
+import SosyalBaglantilar from '../components/SosyalBaglantilar.astro';
+import { tekVeri } from '../i18n/icerik';
+
+const { eposta } = await tekVeri('iletisim');
+---
+
+<Sayfa
+  sayfa="iletisim"
+  baslik="İletişim"
+  aciklama="Türk İstatistik Derneğinin e-posta adresleri ve sosyal medya hesapları."
+>
+  <div class="sar">
+    <h1>İletişim</h1>
+    <div class="iki">
+      <dl class="adresler">
+        <dt>Üyelik, etkinlik, basın ve diğer konular</dt>
+        <dd><a href={`mailto:${eposta}`}>{eposta}</a></dd>
+        <dt>TİD-Genç</dt>
+        <dd><a href="mailto:genc@turkistatistik.org.tr">genc@turkistatistik.org.tr</a></dd>
+      </dl>
+      <div class="yan">
+        <section>
+          <h2>Sosyal medya</h2>
+          <ul>
+            <SosyalBaglantilar />
+            <li><a href="https://www.linkedin.com/showcase/tidgenc/" target="_blank" rel="noopener">TİD-Genç LinkedIn</a></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </div>
+</Sayfa>

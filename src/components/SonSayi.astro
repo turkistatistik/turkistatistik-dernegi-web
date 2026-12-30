@@ -1,0 +1,26 @@
+---
+import { tekVeri } from '../i18n/icerik';
+import type { Dil } from '../i18n';
+
+interface Props { ayrintili?: boolean }
+const { ayrintili = false } = Astro.props;
+const dil = (Astro.currentLocale ?? 'tr') as Dil;
+const { sonSayi } = await tekVeri('dergi');
+const adres = (no: number) => `https://dergipark.org.tr/${dil}/pub/ijtsa/article/${no}`;
+---
+
+{ayrintili ? (
+  <ol class="makaleler">
+    {sonSayi.makaleler.map((m) => (
+      <li>
+        <a href={adres(m.no)} target="_blank" rel="noopener" lang="en">{m.baslik}</a>
+        <span class="sayfa">{m.sayfa}</span>
+        <span class="yazar">{m.yazarlar}</span>
+      </li>
+    ))}
+  </ol>
+) : (
+  <ul>
+    {sonSayi.makaleler.map((m) => <li><a href={adres(m.no)} target="_blank" rel="noopener" lang="en">{m.baslik}</a></li>)}
+  </ul>
+)}

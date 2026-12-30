@@ -1,0 +1,58 @@
+---
+import Sayfa from '../../layouts/Sayfa.astro';
+import HesapBilgileri from '../../components/HesapBilgileri.astro';
+import { tekVeri } from '../../i18n/icerik';
+
+const { eposta } = await tekVeri('iletisim');
+---
+
+<Sayfa
+  sayfa="uyelik"
+  baslik="Membership"
+  aciklama="Membership conditions of the Turkish Statistical Association, applying through e-Devlet, foreign nationals, dues and bank details."
+>
+  <div class="sar">
+    <h1>Membership</h1>
+
+    <section class="bolum">
+      <h2>Types of membership</h2>
+      <table class="yigin">
+        <thead><tr><th class="dar">Membership</th><th>Who can join</th><th>How to join</th></tr></thead>
+        <tbody>
+          <tr>
+            <th class="nb">Full</th>
+            <td>People aged 18 or over with full civil rights who have a higher education qualification in statistics or probability, or who have a degree in science, engineering, the humanities, administrative or social sciences and use statistics in their profession</td>
+            <td>The Board of Directors decides on applications within 30 days.</td>
+          </tr>
+          <tr>
+            <th class="nb">Candidate</th>
+            <td>Undergraduate students</td>
+            <td><a href="https://docs.google.com/forms/d/e/1FAIpQLScHIO3HM0YAOfz4iB1qPuh_tJzHokOAtBN_eyUJ4E0syJ0twg/viewform" target="_blank" rel="noopener">Candidates who fill in the form</a> (in Turkish) have their application for full membership started when they graduate.</td>
+          </tr>
+          <tr>
+            <th class="nb">Honorary</th>
+            <td>People who have supported the association and worked for its aims</td>
+            <td>Honorary members, who do not vote, are proposed by the Board of Directors and accepted by the General Assembly.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="bolum">
+      <h2>Applying for full membership</h2>
+      <p>To apply through Türkiye's online government portal, which is in Turkish, you need a Turkish <span class="nb">e-signature</span> or mobile signature as well as your password.</p>
+      <a class="dugme" href="https://www.turkiye.gov.tr/icisleri-dernek-uyelik-basvurusu" target="_blank" rel="noopener">e-Devlet application</a>
+    </section>
+
+    <section class="bolum" id="foreign-nationals">
+      <h2>Foreign nationals</h2>
+      <p>Under Turkish law, foreign nationals can become members only if they have the right to reside in Türkiye. If you do not, you can still <a href={`mailto:${eposta}?subject=Mailing%20list`}>join our mailing list by email</a>.</p>
+    </section>
+
+    <section class="bolum" id="dues">
+      <h2>Dues</h2>
+      <p>The General Assembly sets the dues. Write to {eposta} for the current amount, and send your receipt to the same address.</p>
+      <HesapBilgileri />
+    </section>
+  </div>
+</Sayfa>

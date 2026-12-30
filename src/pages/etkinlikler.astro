@@ -1,0 +1,28 @@
+---
+import Sayfa from '../layouts/Sayfa.astro';
+import Etkinlikler from '../components/Etkinlikler.astro';
+import Kongreler from '../components/Kongreler.astro';
+import { etkinlikListesi } from '../i18n/icerik';
+
+const etkinlikler = await etkinlikListesi();
+---
+
+<Sayfa
+  sayfa="etkinlikler"
+  baslik="Etkinlikler"
+  aciklama="Türk İstatistik Derneğinin düzenlediği ve desteklediği kongreler ve öğrenci kolokyumları; 1999'dan bugüne istatistik kongreleri."
+>
+  <div class="sar">
+    <h1>Etkinlikler</h1>
+    <div class="iki iki--esit">
+      <section>
+        <h2>Son etkinlikler</h2>
+        <Etkinlikler etkinlikler={etkinlikler} />
+      </section>
+      <section class="tablo-sar">
+        <Kongreler />
+        <p class="soluk">Kongreler 2011'den beri uluslararası düzenleniyor.</p>
+      </section>
+    </div>
+  </div>
+</Sayfa>

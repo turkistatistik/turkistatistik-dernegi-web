@@ -1,0 +1,20 @@
+---
+import { tekVeri } from '../i18n/icerik';
+import type { Dil } from '../i18n';
+
+const dil = (Astro.currentLocale ?? 'tr') as Dil;
+const { banka, eposta } = await tekVeri('iletisim');
+const t = {
+  tr: { ad: 'Hesap adı', sube: 'Banka ve şube', dekont: 'Dekont', kopyala: 'Kopyala', tamam: 'Kopyalandı' },
+  en: { ad: 'Account name', sube: 'Bank and branch', dekont: 'Receipts', kopyala: 'Copy', tamam: 'Copied' },
+}[dil];
+---
+
+<table class="basliksiz yigin">
+  <tbody>
+    <tr><th class="dar">{t.ad}</th><td>{banka.hesapAdi}</td></tr>
+    <tr><th class="dar">{t.sube}</th><td>{banka.sube}</td></tr>
+    <tr><th class="dar">IBAN</th><td><span class="nb">{banka.iban}</span> <button class="kopyala" type="button" data-kopyala={banka.iban.replaceAll(' ', '')} data-tamam={t.tamam}>{t.kopyala}</button></td></tr>
+    <tr><th class="dar">{t.dekont}</th><td><a href={`mailto:${eposta}`}>{eposta}</a></td></tr>
+  </tbody>
+</table>

@@ -1,0 +1,32 @@
+---
+import Sayfa from '../layouts/Sayfa.astro';
+import SonSayi from '../components/SonSayi.astro';
+import DergiArsivi from '../components/DergiArsivi.astro';
+import { tekVeri } from '../i18n/icerik';
+
+const { issn, sonSayi } = await tekVeri('dergi');
+---
+
+<Sayfa
+  sayfa="dergi"
+  baslik="Dergi"
+  aciklama="İstatistik: Journal of the Turkish Statistical Association. Son sayı ve 2002'den 2022'ye bütün sayılar."
+>
+  <div class="sar">
+    <div class="giris">
+      <h1><span lang="en">İstatistik: Journal of the Turkish Statistical Association</span></h1>
+      <p>Derneğin 1998'de yayına başlayan hakemli dergisi (ISSN {issn}) şu anda yayına ara vermiş durumda.</p>
+    </div>
+    <div class="iki">
+      <section>
+        <h2>Cilt {sonSayi.cilt}, sayı {sonSayi.sayi} <span class="soluk">({sonSayi.tarih.tr})</span></h2>
+        <SonSayi ayrintili />
+      </section>
+      <section>
+        <h2>Arşiv</h2>
+        <DergiArsivi />
+        <p>Makaleleri <a href="https://dergipark.org.tr/tr/pub/ijtsa" target="_blank" rel="noopener">DergiPark'tan</a> ücretsiz okuyabilirsiniz.</p>
+      </section>
+    </div>
+  </div>
+</Sayfa>

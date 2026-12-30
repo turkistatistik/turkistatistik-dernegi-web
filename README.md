@@ -1,69 +1,94 @@
 # Türk İstatistik Derneği — Web Sitesi
 
-Statik (HTML/CSS/JS) kurumsal web sitesi. Build/derleme gerektirmez; dosyalar olduğu gibi
-Turhost (veya herhangi bir) paylaşımlı hosting'e yüklenir.
+Astro ile derlenen statik kurumsal web sitesi. Node.js 22.23.4 ya da üstü gerekir.
 
-## Dosya yapısı
+## Çalıştırma
 ```
-turk-istatistik-dernegi/
-├── index.html          Anasayfa
-├── hakkimizda.html     Hakkımızda (tarihçe, resmî misyon/vizyon, kurullar)
-├── tuzuk.html          Amaç & Tüzük (amaç maddeleri)
-├── dergi.html          İstatistik: Journal of TSA (güncel sayı bilgisi)
-├── etkinlikler.html    Etkinlikler / Haberler (18. Öğrenci Kolokyumu vb.)
-├── uyelik.html         Üyelik (asil/aday üye, başvuru adımları, aidat)
-├── iletisim.html       İletişim (adres, e-posta, web, sosyal medya, harita, form)
-└── assets/
-    ├── css/style.css   Tüm stiller (marka rengi #3070C0)
-    ├── js/main.js      Mobil menü + footer yılı
-    └── img/            Logolar (amblemden üretildi) + favicon
+npm install        ilk seferde
+npm run dev        önizleme: http://localhost:4321
+npm run build      denetler ve dist/ klasörüne derler
 ```
+
+## İçerik nerede?
+Sık değişen bilgiler `src/content/` içinde, kod bilgisi gerektirmeyen dosyalarda durur.
+
+| Dosya | İçerik |
+|---|---|
+| `tr/etkinlikler/*.md` | Etkinlikler, her biri ayrı dosya. En yeni dördü ana sayfada görünür, birincisi büyük başlıkla öne çıkar |
+| `tr/kurullar.yaml` | Yönetim ve denetleme kurulu üyeleri |
+| `tr/tuzuk.yaml` | Tüzüğün tam metni; PDF'i `public/assets/belgeler/tid-tuzuk.pdf` |
+| `kongreler.yaml` | 1999'dan beri istatistik kongreleri |
+| `dergi.yaml` | Derginin son sayısı ve arşivi (DergiPark numaralarıyla) |
+| `tr/bolumler.yaml` | Üniversitelerin istatistik bölümleri |
+| `tr/baglantilar.yaml` | Kaynaklar sayfasındaki bağlantılar |
+| `iletisim.yaml` | E-posta, sosyal medya, banka hesabı |
+
+Yeni etkinlik için `src/content/tr/etkinlikler/` içine bir dosya eklenir:
+```
+---
+baslik: "Etkinliğin adı"
+baslangic: 2027-03-12
+bitis: 2027-03-13
+yer: "Üniversite ya da şehir"
+baglanti: "https://..."
+---
+
+Kısa açıklama.
+```
+- `bitis` ve `baglanti` isteğe bağlı. Günü belli değilse `yalnizAy: true` eklenir, yalnızca ay ve yıl görünür.
+- Sıralama yeniden eskiyedir.
+- Açıklama "18. İstatistik..." gibi sayı ve noktayla başlıyorsa `18\.` yazılır, yoksa liste sanılır.
+
+Sayfaların kendi metinleri `src/pages/`, ortak başlık ve alt bilgi `src/components/`, stiller
+`src/styles/site.css`, görseller `public/assets/img/` içindedir. Renkler, yazı boyutları ve motifin ölçüsü
+`site.css` dosyasının başındaki `:root` bölümünde tek yerde tanımlıdır.
+
+## İngilizce sürüm
+Türkçe adresler aynı kalır, İngilizce sayfalar `/en/` altında yayımlanır. Bir sayfayı eklemek için:
+1. `src/pages/en/` içine sayfayı yazın (ör. `about.astro`).
+2. `src/i18n/index.ts` içindeki sayfa listesinde `en` adresini girin (ör. `'about.html'`).
+3. Varsa içeriğini `src/content/en/` altına, Türkçesiyle aynı dosya adıyla koyun.
+
+Dil bağlantısı, hreflang etiketleri ve İngilizce logo bundan sonra kendiliğinden görünür.
 
 ## İletişim & sosyal medya (resmî bilgilerle dolu)
 Tüm bilgiler derneğin resmî sitesinden (turkistatistik.org.tr) alınarak işlenmiştir:
-- **E-posta:** info@turkistatistik.org
+- **E-posta:** info@turkistatistik.org.tr
 - **Web:** www.turkistatistik.org.tr
 - **Facebook (grup):** https://www.facebook.com/groups/5666664966
 - **Instagram:** https://www.instagram.com/turkistatistikdernk/
 - **LinkedIn:** https://www.linkedin.com/company/türk-istatistik-derneği/
-- **Adres:** Dr. Mediha Eldem Sok. No: 56/12, Kültür Mah. 06640 Kızılay, Çankaya/Ankara
 
-> Artık zorunlu placeholder yoktur; site yayına hazırdır.
+## Yayımlama
+**GitHub Pages:** `.github/workflows/deploy.yml`, `main` dalına gelen her değişiklikte siteyi derleyip
+yayımlar. Depoda *Settings → Pages → Source* bir kez **GitHub Actions** yapılmalıdır.
 
-## Turhost'a yükleme
-1. Turhost **cPanel → Dosya Yöneticisi**'ni açın.
-2. `public_html` klasörüne girin (alan adının kök dizini).
-3. Bu klasördeki **tüm dosya ve klasörleri** (`index.html`, diğer `.html`'ler, `assets/`)
-   `public_html` içine yükleyin. *(Bu README'yi yüklemenize gerek yok.)*
-   - Alternatif: FileZilla gibi bir FTP istemcisiyle de aynı dosyaları aktarabilirsiniz.
-4. Tarayıcıdan alan adınızı açın — site `index.html` ile açılır.
-
-## Yerel önizleme (yayınlamadan önce bilgisayarda görmek için)
-Proje klasöründe terminal açıp:
-```
-python3 -m http.server 8000
-```
-ardından tarayıcıda **http://localhost:8000** adresini açın.
+**Paylaşımlı hosting (Turhost vb.):** `npm run build` çalıştırın, `dist/` klasörünün **içindekileri**
+`public_html` içine yükleyin.
 
 ## İçerik notları
 - Metinler kamuya açık kaynaklardan derlenmiştir; yayın öncesi dernek tarafından teyit
   edilmesi önerilir.
-- `etkinlikler.html` içindeki etkinlikler **örnek** içeriktir; gerçek program ile güncelleyin.
-- İletişim formu varsayılan olarak `mailto:` ile çalışır (ziyaretçinin e-posta uygulamasını
-  açar). Doğrudan sunucudan e-posta göndermek isterseniz, basit bir PHP handler (`gonder.php`,
-  PHP `mail()`) ekleyip formun `action` değerini ona yönlendirebilirsiniz.
 
 ## Logolar
-`assets/img/` içindeki PNG'ler, Downloads klasöründeki kaynak PDF'lerden (amblem + yatay/dikey
-logo) yüksek çözünürlükte üretilmiş, arka planı şeffaf hâle getirilmiştir.
+`public/assets/img/` içindeki logolar ve motifler Kurumsal Kimlik klasöründeki SVG'lerin aynısıdır, değiştirilmez:
+- `logo-yatay`: Dernek logosu, tek satırlı yatay. `-beyaz` lacivert zemin, `-en` İngilizce sayfalar içindir.
+- `logo-genc`: birim adlı logo, yalnızca TİD-Genç sayfasında kullanılır.
+- `motif-lacivert`, `motif-mavi`: köşe motifi, sağ alt köşede durur.
+- `paylasim-tr.png`, `paylasim-en.png`: bağlantı paylaşılınca görünen görsel (1200 × 627).
+
+## Yazı tipi
+Libertinus Serif `public/assets/yazi/` içinden yüklenir (normal, yarı kalın, italik). Dosyalar Latin harflerine
+indirgenmiş WOFF2'dir, lisansı aynı klasördeki `OFL.txt` dosyasındadır. ₺ işareti bu yazı tipinde yoktur,
+yedek yazı tipinden gelir.
 
 ---
 
 ## Güncellemeler (TİD-Genç, Kaynaklar, formlar)
 
 **Yeni sayfalar**
-- `tid-genc.html` — Genç İstatistikçiler Birimi: kuruluş duyurusu, başvuru çağrısı.
-- `kaynaklar.html` — 24 üniversitenin İstatistik Bölümleri tablosu + faydalı bağlantılar (TÜİK, EuroStat, Resmî İstatistik Portalı, DergiPark). Footer'dan erişilir.
+- `tid-genc` — Genç İstatistikçiler Birimi: kuruluş duyurusu, başvuru çağrısı.
+- `kaynaklar` — 24 üniversitenin İstatistik Bölümleri tablosu + faydalı bağlantılar (TÜİK, EuroStat, Resmî İstatistik Portalı, DergiPark). Footer'dan erişilir.
 
 > Not: WhatsApp grubu duyurusu/katılım formu, grup TİD'e ait olmadığı için kaldırılmıştır.
 

@@ -1,0 +1,65 @@
+# Kaynak: https://dergipark.org.tr/tr/pub/ijtsa (makale ve sayı numaraları DergiPark adreslerinden)
+issn: "1300-4077"
+sonSayi:
+  cilt: 14
+  sayi: 2
+  tarih: { tr: "Aralık 2022", en: "December 2022" }
+  makaleler:
+    - baslik: "A Graphical Tool for Extreme Value Copula Selection Based on the Pickands Dependence Function"
+      yazarlar: "Selim Orhun Susam"
+      sayfa: "38–50"
+      no: 885200
+    - baslik: "A Lifetime Regression Analysis with Unit Lindley-Weibull Distribution"
+      yazarlar: "Ahmet Pekgör, Coşkun Kuş, Kadir Karakaya, Buğra Saraçoğlu, İsmail Kınacı"
+      sayfa: "51–73"
+      no: 839370
+    - baslik: "Generalized Fiducial Inference for the Chen Distribution"
+      yazarlar: "Çağatay Çetinkaya"
+      sayfa: "74–86"
+      no: 1118062
+    - baslik: "A New Computational Approach Based on Density Clustering for Outlier Problems in Linear Models"
+      yazarlar: "Fatma Yerlikaya Özkurt"
+      sayfa: "87–96"
+      no: 1090218
+arsiv:
+  - yil: 2022
+    sayilar:
+      - { ad: "14 (1)", no: 72526 }
+      - { ad: "14 (2)", no: 76710 }
+  - yil: 2021
+    sayilar:
+      - { ad: "13 (1)", no: 62665 }
+      - { ad: "13 (2)", no: 66285 }
+      - { ad: "13 (3)", no: 70103 }
+  - yil: 2019
+    sayilar:
+      - { ad: "12 (1)", no: 52037 }
+  - yil: 2018
+    sayilar:
+      - { ad: "11 (1-2)", no: 38356 }
+      - { ad: "11 (3)", no: 42850 }
+  - yil: 2017
+    sayilar:
+      - { ad: "10 (1)", no: 42413 }
+      - { ad: "10 (2)", no: 42415 }
+  - yil: 2016
+    sayilar:
+      - { ad: "9 (2)", no: 40954 }
+      - { ad: "9 (3)", no: 40955 }
+  - yil: 2015
+    sayilar:
+      - { ad: "8 (1)", no: 40952 }
+      - { ad: "8 (2)", no: 40953 }
+  - yil: 2014
+    sayilar:
+      - { ad: "7 (1)", no: 39090 }
+      - { ad: "7 (2)", no: 40948 }
+      - { ad: "7 (3)", no: 40951 }
+  - yil: 2013
+    sayilar:
+      - { ad: "6 (1)", no: 39066 }
+      - { ad: "6 (2)", no: 39079 }
+      - { ad: "6 (3)", no: 39087 }
+  - yil: 2002
+    sayilar:
+      - { ad: "5 (1)", no: 40947 }

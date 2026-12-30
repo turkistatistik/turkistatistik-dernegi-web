@@ -1,0 +1,7 @@
+# Yönetim kurulu boşken sayfada "Güncel üye listesi için bize yazın" görünür.
+# Üye eklemek için: - ad: "Ad Soyad"  ve altına  gorev: "Başkan" (isteğe bağlı)
+yonetim: []
+denetleme:
+  - ad: "Süzülay Hazar"
+  - ad: "İsmet Temel"
+  - ad: "Tuncay Bilmez"

@@ -1,0 +1,8 @@
+---
+import { tekVeri } from '../i18n/icerik';
+
+const { facebook, instagram, linkedin } = await tekVeri('iletisim');
+const hesaplar = { Facebook: facebook, Instagram: instagram, LinkedIn: linkedin };
+---
+
+{Object.entries(hesaplar).map(([ad, adres]) => <li><a href={adres} target="_blank" rel="noopener">{ad}</a></li>)}
