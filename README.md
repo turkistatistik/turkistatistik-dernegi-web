@@ -47,9 +47,9 @@ Sayfaların kendi metinleri `src/pages/`, ortak başlık ve alt bilgi `src/compo
 `site.css` dosyasının başındaki `:root` bölümünde tek yerde tanımlıdır.
 
 ## Başvuru formları
-Üyelik ve TİD-Genç sayfalarındaki PDF formlar henüz yoktur, yerlerinde "yakında" yazar. Dosya `public/assets/belgeler/`
-içine şu adla konunca yer tutucu kendiliğinden bağlantıya döner: `asli-uyelik-formu.pdf`, `aday-uyelik-formu.pdf`,
-`yurutme-kurulu-basvuru-formu.pdf`.
+Üyelik ve TİD-Genç sayfalarındaki belgeler `public/assets/belgeler/` içindedir: `asli-uyelik-formu.pdf`, `aday-uyelik-formu.pdf`,
+`uyelik-kvkk-aydinlatma-metni.pdf`. Yeni sürüm aynı adla üzerine yazılır. Yürütme Kurulu başvuru formunun PDF'i henüz yoktur,
+yerinde "yakında" yazar; `yurutme-kurulu-basvuru-formu.pdf` adıyla konunca kendiliğinden bağlantıya döner.
 
 ## Otomatik denetimler
 `npm run build` siteyi derledikten sonra denetler (`araclar/denetle.mjs`). Hata bulursa derleme durur, site yayımlanmaz:

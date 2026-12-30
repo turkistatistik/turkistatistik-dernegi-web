@@ -13,5 +13,5 @@ const var_ = existsSync(`public/assets/belgeler/${dosya}`);
 ---
 
 {var_
-  ? <a class="form-pdf" href={adres(`assets/belgeler/${dosya}`)}>{ad} (PDF)</a>
+  ? <a class="form-pdf" href={adres(`assets/belgeler/${dosya}`)}>{ad} ({dil === 'tr' ? 'PDF' : 'PDF, in Turkish'})</a>
   : <span class="form-pdf soluk">{ad} (PDF), {dil === 'tr' ? 'yakında' : 'coming soon'}</span>}

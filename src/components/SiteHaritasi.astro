@@ -6,8 +6,8 @@ const dil = (Astro.currentLocale ?? 'tr') as Dil;
 const t = metin[dil];
 const sayfalar: SayfaAdi[] = ['anasayfa', 'hakkimizda', 'tuzuk', 'etkinlikler', 'dergi', 'uyelik', 'tid-genc', 'kaynaklar', 'iletisim'];
 const y = {
-  tr: { sayfalar: 'Sayfalar', sozluk: 'İstatistik terimleri sözlüğü', belgeler: 'Belgeler', tuzuk: 'Tüzük (PDF)', tuzukDosya: 'tid-tuzuk.pdf', pdf: 'Sözlük (PDF)', dosya: 'tid-sozluk.pdf' },
-  en: { sayfalar: 'Pages', sozluk: 'Glossary of statistical terms', belgeler: 'Documents', tuzuk: 'Statutes, unofficial translation (PDF)', tuzukDosya: 'tid-tuzuk-en.pdf', pdf: 'Glossary (PDF)', dosya: 'tid-sozluk-en.pdf' },
+  tr: { sayfalar: 'Sayfalar', sozluk: 'İstatistik terimleri sözlüğü', belgeler: 'Belgeler', tuzuk: 'Tüzük (PDF)', tuzukDosya: 'tid-tuzuk.pdf', pdf: 'Sözlük (PDF)', dosya: 'tid-sozluk.pdf', aday: 'Aday üyelik formu (PDF)', asli: 'Asli üyelik formu (PDF)', kvkk: 'Üyelik KVKK aydınlatma metni (PDF)' },
+  en: { sayfalar: 'Pages', sozluk: 'Glossary of statistical terms', belgeler: 'Documents', tuzuk: 'Statutes, unofficial translation (PDF)', tuzukDosya: 'tid-tuzuk-en.pdf', pdf: 'Glossary (PDF)', dosya: 'tid-sozluk-en.pdf', aday: 'Candidate membership form (PDF, in Turkish)', asli: 'Full membership form (PDF, in Turkish)', kvkk: 'Membership privacy notice (PDF, in Turkish)' },
 }[dil];
 const terimler = await terimListesi(dil);
 const harfler = [...new Set(terimler.map((m) => m.harf))];
@@ -24,6 +24,9 @@ const harfler = [...new Set(terimler.map((m) => m.harf))];
     <ul class="duz">
       <li><a href={dosya(`assets/belgeler/${y.tuzukDosya}`)}>{y.tuzuk}</a></li>
       <li><a href={dosya(`assets/belgeler/${y.dosya}`)}>{y.pdf}</a></li>
+      <li><a href={dosya('assets/belgeler/asli-uyelik-formu.pdf')}>{y.asli}</a></li>
+      <li><a href={dosya('assets/belgeler/aday-uyelik-formu.pdf')}>{y.aday}</a></li>
+      <li><a href={dosya('assets/belgeler/uyelik-kvkk-aydinlatma-metni.pdf')}>{y.kvkk}</a></li>
     </ul>
   </section>
   <section class="bolum">

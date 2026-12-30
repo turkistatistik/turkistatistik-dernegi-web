@@ -12,7 +12,7 @@ const tuzuk = baglanti('tuzuk');
 <Sayfa
   sayfa="uyelik"
   baslik="Üyelik"
-  aciklama="Türk İstatistik Derneğine üyelik koşulları, e-Devlet'ten başvuru, aidat ve hesap bilgileri."
+  aciklama="Türk İstatistik Derneğine üyelik koşulları, başvuru formları, e-Devlet'ten başvuru, aidat ve hesap bilgileri."
 >
   <div class="sar">
     <h1>Üyelik</h1>
@@ -29,8 +29,8 @@ const tuzuk = baglanti('tuzuk');
           </tr>
           <tr>
             <th class="nb">Aday üye</th>
-            <td>Lisans öğrencileri</td>
-            <td><a href="https://docs.google.com/forms/d/e/1FAIpQLScHIO3HM0YAOfz4iB1qPuh_tJzHokOAtBN_eyUJ4E0syJ0twg/viewform" target="_blank" rel="noopener">Aday üyelik formunu</a> dolduranların asli üyelik başvurusu, mezun olduklarında başlatılır. <FormBaglantisi dosya="aday-uyelik-formu.pdf" ad="Aday üyelik formu" /></td>
+            <td>Herkes. Lisans mezunu olmayanlar derneğe yalnızca aday üye olarak başvurabilir.</td>
+            <td><a href="https://docs.google.com/forms/d/e/1FAIpQLScHIO3HM0YAOfz4iB1qPuh_tJzHokOAtBN_eyUJ4E0syJ0twg/viewform" target="_blank" rel="noopener">Çevrim içi form</a> doldurularak ya da PDF form, öğrenci belgesi veya diplomayla birlikte {eposta} adresine gönderilerek başvurulur. Asli üyelik şartlarını sonradan taşıyan aday üyeler, asli üyelik için ayrıca başvurur. <FormBaglantisi dosya="aday-uyelik-formu.pdf" ad="Aday üyelik formu" /></td>
           </tr>
           <tr>
             <th class="nb">Fahri üye</th>
@@ -43,9 +43,16 @@ const tuzuk = baglanti('tuzuk');
 
     <section class="bolum">
       <h2>Asli üyelik başvurusu</h2>
-      <p>Asli üyelik başvuruları <span class="nb">e-Devlet'teki</span> "Dernek Üyelik Başvurusu" hizmetinden yapılır. <span class="nb">e-Devlet</span> şifresi tek başına yeterli olmadığından <span class="nb">e-İmzanızın</span> ya da mobil imzanızın olması gerekir.</p>
+      <p>Asli üyelik başvuruları <span class="nb">e-Devlet'teki</span> "Dernek Üyelik Başvurusu" hizmetinden ya da imzalı formla yapılır. <span class="nb">e-Devlet</span> başvurusunda şifre tek başına yeterli olmadığından <span class="nb">e-İmzanızın</span> ya da mobil imzanızın olması gerekir.</p>
       <a class="dugme" href="https://www.turkiye.gov.tr/icisleri-dernek-uyelik-basvurusu" target="_blank" rel="noopener">e-Devlet başvurusu</a>
+      <p>Formla başvuranlar, doldurup ıslak imzayla imzaladıkları formu diplomalarıyla birlikte tarayıp {eposta} adresine gönderir.</p>
       <p><FormBaglantisi dosya="asli-uyelik-formu.pdf" ad="Asli üyelik formu" /></p>
+    </section>
+
+    <section class="bolum" id="kvkk">
+      <h2>Kişisel verilerin korunması</h2>
+      <p>Üyelik başvurularında alınan kişisel verilerin hangi amaçla işlendiği, kimlere aktarıldığı ve ne kadar saklandığı aydınlatma metninde açıklanmıştır.</p>
+      <p><FormBaglantisi dosya="uyelik-kvkk-aydinlatma-metni.pdf" ad="Üyelik KVKK aydınlatma metni" /></p>
     </section>
 
     <section class="bolum" id="aidat">

@@ -60,6 +60,9 @@ ${liste('en')}
 - [Tüzük (PDF)](${tam(dosya('assets/belgeler/tid-tuzuk.pdf'))}): tüzüğün Türkçe tam metni
 - [Sözlük (PDF)](${tam(dosya('assets/belgeler/tid-sozluk.pdf'))}): sözlüğün Türkçe sürümü
 - [Glossary (PDF)](${tam(dosya('assets/belgeler/tid-sozluk-en.pdf'))}): the glossary in English
+- [Asli üyelik formu (PDF)](${tam(dosya('assets/belgeler/asli-uyelik-formu.pdf'))}): asli üyelik başvuru formu
+- [Aday üyelik formu (PDF)](${tam(dosya('assets/belgeler/aday-uyelik-formu.pdf'))}): aday üyelik başvuru formu
+- [Üyelik KVKK aydınlatma metni (PDF)](${tam(dosya('assets/belgeler/uyelik-kvkk-aydinlatma-metni.pdf'))}): üyelik başvurularında kişisel verilerin işlenmesi
 - [Site haritası](${tam(dosya('sitemap.xml'))}): bütün sayfaların adresleri
 `,
     { headers: { 'Content-Type': 'text/plain; charset=utf-8' } },

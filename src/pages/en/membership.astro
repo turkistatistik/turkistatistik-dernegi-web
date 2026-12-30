@@ -10,7 +10,7 @@ const { eposta } = await tekVeri('iletisim');
 <Sayfa
   sayfa="uyelik"
   baslik="Membership"
-  aciklama="Membership conditions of the Turkish Statistical Association, applying through e-Devlet, foreign nationals, dues and bank details."
+  aciklama="Membership conditions of the Turkish Statistical Association, application forms, applying through e-Devlet, foreign nationals, dues and bank details."
 >
   <div class="sar">
     <h1>Membership</h1>
@@ -27,8 +27,8 @@ const { eposta } = await tekVeri('iletisim');
           </tr>
           <tr>
             <th class="nb">Candidate</th>
-            <td>Undergraduate students</td>
-            <td><a href="https://docs.google.com/forms/d/e/1FAIpQLScHIO3HM0YAOfz4iB1qPuh_tJzHokOAtBN_eyUJ4E0syJ0twg/viewform" target="_blank" rel="noopener">Candidates who fill in the form</a> (in Turkish) have their application for full membership started when they graduate. <FormBaglantisi dosya="aday-uyelik-formu.pdf" ad="Candidate membership form" /></td>
+            <td>Anyone. People without a bachelor's degree can apply only for candidate membership.</td>
+            <td>Fill in the <a href="https://docs.google.com/forms/d/e/1FAIpQLScHIO3HM0YAOfz4iB1qPuh_tJzHokOAtBN_eyUJ4E0syJ0twg/viewform" target="_blank" rel="noopener">online form</a> (in Turkish), or send the PDF form to {eposta} with your student certificate or diploma. Candidate members who later meet the conditions for full membership apply for it separately. <FormBaglantisi dosya="aday-uyelik-formu.pdf" ad="Candidate membership form" /></td>
           </tr>
           <tr>
             <th class="nb">Honorary</th>
@@ -41,9 +41,16 @@ const { eposta } = await tekVeri('iletisim');
 
     <section class="bolum">
       <h2>Applying for full membership</h2>
-      <p>To apply through Türkiye's online government portal, which is in Turkish, you need a Turkish <span class="nb">e-signature</span> or mobile signature as well as your password.</p>
+      <p>You can apply online or with a signed form. To apply through Türkiye's online government portal, which is in Turkish, you need a Turkish <span class="nb">e-signature</span> or mobile signature as well as your password.</p>
       <a class="dugme" href="https://www.turkiye.gov.tr/icisleri-dernek-uyelik-basvurusu" target="_blank" rel="noopener">e-Devlet application</a>
+      <p>To apply with the form, fill it in, sign it by hand, and email a scan of it with your diploma to {eposta}.</p>
       <p><FormBaglantisi dosya="asli-uyelik-formu.pdf" ad="Full membership form" /></p>
+    </section>
+
+    <section class="bolum" id="personal-data">
+      <h2>Personal data</h2>
+      <p>The privacy notice explains why the personal data in membership applications is processed, who receives it and how long it is kept.</p>
+      <p><FormBaglantisi dosya="uyelik-kvkk-aydinlatma-metni.pdf" ad="Membership privacy notice" /></p>
     </section>
 
     <section class="bolum" id="foreign-nationals">
