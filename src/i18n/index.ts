@@ -49,6 +49,7 @@ export const metin = {
     etkinlikSitesi: 'Etkinliğin sitesi',
     tanim: "1990'da kurulan bilimsel meslek derneği.",
     haklar: 'Türk İstatistik Derneği. Tüm hakları saklıdır.',
+    tasarim: 'Tasarım',
     sayfa: {
       anasayfa: 'Anasayfa',
       hakkimizda: 'Hakkımızda',
@@ -75,6 +76,7 @@ export const metin = {
     etkinlikSitesi: 'Event website',
     tanim: 'Scientific and professional association, founded in 1990.',
     haklar: 'Turkish Statistical Association. All rights reserved.',
+    tasarim: 'Design',
     sayfa: {
       anasayfa: 'Home',
       hakkimizda: 'About',
